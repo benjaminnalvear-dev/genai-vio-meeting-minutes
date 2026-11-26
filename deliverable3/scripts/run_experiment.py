@@ -10,7 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
 import requests  # noqa: E402
 
 from minutes_agents.data import extract_dataset, load_split  # noqa: E402
-from minutes_agents.experiment import CONDITIONS, run_experiment  # noqa: E402
+from minutes_agents.experiment import CONDITIONS, load_config, run_experiment  # noqa: E402
 from minutes_agents.llm import MODEL, CachedLLM, OllamaError, OllamaLLM, preflight  # noqa: E402
 
 
@@ -53,9 +53,13 @@ def main(argv=None):
     if n is not None:
         ids = ids[:n]
     transcripts, gold = {m: transcripts[m] for m in ids}, {m: gold[m] for m in ids}
+    extra_models = sorted({load_config(c).decisions_model for c in conds if c not in ('baseline', 'd2')}
+                          - {None})
     print('Verificando Ollama (servidor, modelo y una llamada de prueba)...', flush=True)
     try:
         preflight(a.host)
+        for m in extra_models:  # Entregable 4: modelo afinado del Agente de Decisiones
+            preflight(a.host, m)
     except OllamaError as exc:
         print('!' * 70)
         print(f'!!! OLLAMA NO ESTÁ LISTO: {exc}')
@@ -67,7 +71,10 @@ def main(argv=None):
     summary = run_experiment(conds, transcripts, gold, llm, a.out, a.traces,
                              meta_extra={'ollama_version': ollama_version(a.host),
                                          'model_digest': model_digest(a.host), 'split': a.split,
-                                         'demo': a.demo, 'limit': a.limit})
+                                         'demo': a.demo, 'limit': a.limit,
+                                         'decisions_model_digests': {m: model_digest(a.host, m)
+                                                                     for m in extra_models}},
+                             llm_for_model=lambda m: CachedLLM(OllamaLLM(host=a.host, model=m), a.cache))
     for c in conds:
         if c not in summary:
             print(f'{c}: NO RESULTS (every meeting failed)')

@@ -19,7 +19,7 @@ from minutes_agents.metrics import extended_metrics, paired_comparison
 from minutes_agents.prompts import PROMPTS_DIR
 
 CONDITIONS = ['baseline', 'd2', 'full', 'no_react', 'no_auditor', 'no_fewshot', 'no_cot',
-              'no_guards']
+              'no_guards', 'prompt_only', 'ft']
 PACKAGE_ROOT = Path(__file__).resolve().parents[2]  # deliverable3/
 CONFIGS_DIR = PACKAGE_ROOT / 'configs'
 PAIRED_KEYS = ('decisions_f1', 'tasks_f1', 'strict_f1')
@@ -73,7 +73,8 @@ def _write_atomic(path: Path, obj: dict) -> None:
 
 def run_experiment(conditions: list[str], transcripts: dict, gold: dict, llm: LLM,
                    out_dir: Path, trace_dir: Path, *, meta_extra: dict | None = None,
-                   log: Callable[[str], None] = print) -> dict:
+                   log: Callable[[str], None] = print,
+                   llm_for_model: Callable[[str], LLM] | None = None) -> dict:
     unknown = [c for c in conditions if c not in CONDITIONS]
     if unknown:
         raise ValueError(f'Unknown conditions: {unknown}; valid: {CONDITIONS}')
@@ -103,7 +104,12 @@ def run_experiment(conditions: list[str], transcripts: dict, gold: dict, llm: LL
                 else:
                     tdir = trace_dir / cond
                     tdir.mkdir(parents=True, exist_ok=True)
-                    res = run_meeting(tr, llm, cfg, tdir / f'{mid}.jsonl')
+                    dec_llm = None
+                    if cfg.decisions_model is not None:
+                        if llm_for_model is None:
+                            raise ValueError(f'{cond} needs llm_for_model for {cfg.decisions_model}')
+                        dec_llm = llm_for_model(cfg.decisions_model)
+                    res = run_meeting(tr, llm, cfg, tdir / f'{mid}.jsonl', decisions_llm=dec_llm)
             except Exception as e:  # one bad meeting must not abort the whole run
                 failed.append({'condition': cond, 'meeting_id': mid, 'error': f'{type(e).__name__}: {e}'})
                 log(f'[{cond}] {mid}  FAILED {type(e).__name__}: {e}')

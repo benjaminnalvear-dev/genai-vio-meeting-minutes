@@ -92,12 +92,13 @@ def normalize_ids(items: list[dict], kind: str) -> tuple[list[dict], list[str]]:
     return out, actions
 
 
-def build_graph(llm: LLM, tracer: Tracer, cfg: RunConfig):
+def build_graph(llm: LLM, tracer: Tracer, cfg: RunConfig, decisions_llm: LLM | None = None):
+    dec_llm = decisions_llm or llm  # Entregable 4: modelo propio del Agente de Decisiones
     dec, tsk, aud = decisions_mod.build(cfg), tasks_mod.build(cfg), auditor_mod.build(cfg)
 
     def decisions_node(state: MeetingState):
         tr = state['transcript']
-        r = run_react(dec, tr, user_message(tr), llm, tracer, cfg, {'items': _items(state)})
+        r = run_react(dec, tr, user_message(tr), dec_llm, tracer, cfg, {'items': _items(state)})
         items, actions = normalize_ids(r['output']['decisions'], 'decisions')
         return {'decisions': items, 'calls': state['calls'] + r['calls'],
                 'mechanical_actions': state['mechanical_actions'] + actions}
@@ -132,7 +133,7 @@ def build_graph(llm: LLM, tracer: Tracer, cfg: RunConfig):
                 'audit_round': state['audit_round'] + (1 if revising else 0),
                 'calls': state['calls'] + r['calls']}
 
-    def _revise(kind: str, spec, state: MeetingState):
+    def _revise(kind: str, spec, state: MeetingState, agent_llm: LLM):
         tr = state['transcript']
         verdicts, items, flagged = _mine(state, kind)
         if not verdicts:  # ningún veredicto le toca: no se gasta una llamada
@@ -140,7 +141,7 @@ def build_graph(llm: LLM, tracer: Tracer, cfg: RunConfig):
                        reason='sin veredictos para este especialista')
             return {'calls': state['calls']}
         feedback = [{k: x for k, x in v.items() if k != 'kind_hint'} for v in verdicts]
-        r = run_react(spec, tr, user_message(tr, feedback=feedback, items=items), llm, tracer, cfg,
+        r = run_react(spec, tr, user_message(tr, feedback=feedback, items=items), agent_llm, tracer, cfg,
                       {'items': _items(state)})
         merged = merge(state[kind], r['output'][kind], flagged, prefix=kind[0])
         if cfg.audit_guards:  # G7: un ítem nuevo que repite la evidencia de uno existente es duplicado
@@ -155,10 +156,10 @@ def build_graph(llm: LLM, tracer: Tracer, cfg: RunConfig):
                 'mechanical_actions': state['mechanical_actions'] + actions}
 
     def revise_decisions(state: MeetingState):
-        return _revise('decisions', dec, state)
+        return _revise('decisions', dec, state, dec_llm)
 
     def revise_tasks(state: MeetingState):
-        return _revise('tasks', tsk, state)
+        return _revise('tasks', tsk, state, llm)
 
     def finalize_node(state: MeetingState):
         out = finalize(state['transcript'], state['decisions'], state['tasks'])
@@ -193,11 +194,12 @@ def build_graph(llm: LLM, tracer: Tracer, cfg: RunConfig):
     return g.compile()
 
 
-def run_meeting(tr: dict, llm: LLM, cfg: RunConfig, trace_path: Path | None) -> dict:
+def run_meeting(tr: dict, llm: LLM, cfg: RunConfig, trace_path: Path | None,
+                decisions_llm: LLM | None = None) -> dict:
     if trace_path is not None and Path(trace_path).exists():
         Path(trace_path).unlink()  # una traza por ejecución
     tracer = Tracer(trace_path)
-    graph = build_graph(llm, tracer, cfg)
+    graph = build_graph(llm, tracer, cfg, decisions_llm)
     state: MeetingState = {'transcript': tr, 'decisions': [], 'tasks': [], 'verdicts': [], 'route': None,
                            'audit_round': 0, 'flagged': [], 'trace_events': [], 'calls': 0,
                            'mechanical_actions': []}

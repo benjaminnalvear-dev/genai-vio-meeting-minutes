@@ -44,8 +44,16 @@ def test_load_config(name):
     cfg = load_config(name)
     assert cfg.name == name
     defaults = load_config('full')
-    changed = [k for k in ('react', 'auditor_rounds', 'fewshot', 'cot', 'audit_guards') if getattr(cfg, k) != getattr(defaults, k)]
-    assert len(changed) == (0 if name == 'full' else 1)
+    keys = ('react', 'auditor_rounds', 'fewshot', 'cot', 'audit_guards',
+            'decisions_model', 'decisions_prompt', 'decisions_fewshot')
+    changed = {k for k in keys if getattr(cfg, k) != getattr(defaults, k)}
+    # Entregable 4: prompt_only cambia el prompt de Decisiones; ft además su modelo.
+    expected = {'full': set(), 'prompt_only': {'decisions_prompt', 'decisions_fewshot'},
+                'ft': {'decisions_prompt', 'decisions_fewshot', 'decisions_model'}}
+    if name in expected:
+        assert changed == expected[name]
+    else:
+        assert len(changed) == 1
 
 
 def test_cli_help():
@@ -196,5 +204,5 @@ def test_cli_survives_condition_with_no_results(monkeypatch, tmp_path, capsys, d
 
 def test_conditions_include_no_guards():
     assert CONDITIONS == ['baseline', 'd2', 'full', 'no_react', 'no_auditor', 'no_fewshot', 'no_cot',
-                          'no_guards']
+                          'no_guards', 'prompt_only', 'ft']
     assert load_config('no_guards').audit_guards is False and load_config('full').audit_guards is True

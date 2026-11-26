@@ -30,3 +30,16 @@ Cada archivo `*.vN.md` es inmutable una vez usado en una corrida; un cambio crea
 
 - `auditor.v3` — Copia de `auditor.v2` con tres reglas nuevas: "Ante la duda, ok = true" (marcar solo si se puede citar en `detail` el turno que lo contradice), "un tema pendiente es una decisión pending, nunca una tarea faltante" y "en missing_item, `detail` incluye el ID del turno no cubierto". Motivo: en la corrida de validación (VA01, VA02; `full`) el Auditor propuso problemas falsos, los especialistas los obedecieron y agregaron ítems duplicados o falsos: el F1 antes de la auditoría superó al F1 después de la auditoría en 4 de 4 casos (decisiones y tareas × 2 reuniones).
 - Las barandas determinísticas (G0–G7) que verifican cada veredicto con las herramientas antes de que llegue a un especialista son **código** (`src/minutes_agents/guards.py`, cableadas en `graph.py`), no prompt; se activan con `RunConfig.audit_guards` y la condición `no_guards` las apaga para medir su efecto. La regla de `detail` con el ID del turno es la que permite a la baranda G1 validar un `missing_item`.
+
+## 2026-11-26 (Entregable 4)
+
+- `decisions.v3` — Copia de `decisions.v2` sin few-shot (condiciones `prompt_only` y `ft`). Cambios dirigidos a las causas que midió el D3 en test (F1 de decisiones 0,673 → 0,556):
+  - `statement` pasa a ser una frase completa de 6 a 20 palabras. El D3 producía 7 palabras en promedio, contra 16 del D2, y el emparejador por similitud las castigaba.
+  - Una condición nunca descarta el ítem. Se habían encontrado 2 de 10 condicionales.
+  - Un tema abierto es `pending`, aun con condición. Se había encontrado 1 de 8 pendientes.
+  - "Queda fijado X" es una decisión aunque después haya una tarea (caso de falla del D3).
+  - Una frase vaga no es una decisión.
+  - Un tema es una sola cadena.
+  - Un rechazo explícito seguido de otra opción deja esa nueva opción como `final` con `supersedes = null`.
+  - Se quita el few-shot porque, según la ablación `no_fewshot`, empujaba a enunciados cortos.
+  - `prompt_only` usa este prompt con el modelo base, y `ft` lo usa con el modelo afinado: la diferencia entre ambos aísla el efecto de los pesos.
