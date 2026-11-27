@@ -1,0 +1,26 @@
+{
+  "meeting_id": "SY020",
+  "evaluation_notes": [
+    "La propuesta de 95 UF (u07) se deja abierta en u12 ('por ahora no cerremos el monto') y se reemplaza en u30 por 102 UF a tres años. El reajuste por IPC es final con condición (u20) y Quilicura queda pendiente con condición (u35). La bodega 3 se descarta en u16.",
+    "u32 'queda fijado' el plazo de respuesta y u33 es una tarea relacionada. La consulta a don Ignacio se compromete en u22 y se resume en u23 (una tarea). u14 ('habría que ver') es vago y no es decisión."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Monto del arriendo mensual", "statement": "Proponer al dueño bajar el arriendo mensual de las bodegas a 95 UF", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u07"},
+    {"id": "d02", "topic": "Monto del arriendo mensual", "statement": "Ofrecer al dueño 102 UF mensuales a cambio de un contrato a tres años", "state": "final", "condition": null, "supersedes": "d01", "evidence_id": "u30"},
+    {"id": "d03", "topic": "Devolución de la bodega 3", "statement": "Devolver la bodega 3 al dueño para ahorrar unas veinte UF mensuales", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u16"},
+    {"id": "d04", "topic": "Reajuste anual del contrato", "statement": "Aceptar el reajuste anual del arriendo por IPC en el nuevo contrato", "state": "final", "condition": "Si el dueño elimina la multa por término anticipado", "supersedes": null, "evidence_id": "u20"},
+    {"id": "d05", "topic": "Plazo de respuesta al dueño", "statement": "Responder al señor Becerra con la contrapropuesta el viernes 4 de diciembre", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u32"},
+    {"id": "d06", "topic": "Traslado a bodegas en Quilicura", "statement": "Trasladar la operación a las bodegas más grandes y baratas ofrecidas en Quilicura", "state": "pending", "condition": "Después de conocer la respuesta del dueño a la contrapropuesta", "supersedes": null, "evidence_id": "u35"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Pedir a don Ignacio que revise la cláusula sin la multa por término anticipado", "assignee": "Speaker 03", "deadline": "2026-12-02", "condition": null, "state": "final", "evidence_id": "u22"},
+    {"id": "t02", "description": "Redactar el correo con la contrapropuesta y pasarlo al equipo para revisión", "assignee": "Speaker 02", "deadline": "2026-12-03", "condition": null, "state": "final", "evidence_id": "u33"}
+  ],
+  "topic_plan": [
+    {"topic": "Monto del arriendo mensual", "evidence_ids": ["u04", "u05", "u06", "u07", "u08", "u09", "u10", "u11", "u12", "u27", "u28", "u29", "u30"]},
+    {"topic": "Devolución de la bodega 3", "evidence_ids": ["u13", "u14", "u15", "u16", "u17"]},
+    {"topic": "Reajuste anual del contrato", "evidence_ids": ["u18", "u19", "u20", "u21", "u22", "u23", "u24"]},
+    {"topic": "Plazo de respuesta al dueño", "evidence_ids": ["u31", "u32", "u33"]},
+    {"topic": "Traslado a bodegas en Quilicura", "evidence_ids": ["u34", "u35", "u36"]}
+  ]
+}

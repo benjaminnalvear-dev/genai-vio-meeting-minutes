@@ -1,0 +1,24 @@
+{
+  "meeting_id": "SY080",
+  "evaluation_notes": [
+    "El tipo de tarjeta queda abierto en u19 ('por ahora no cerremos esto') y se cierra en u33 con las MIFARE, que reemplazan la propuesta de 125 kHz de u15; u10 fija las puertas y u11 es la tarea derivada.",
+    "u28 ('habría que ver lo del horario de acceso de los guardias') es vago y no se registra; la orden de compra se compromete en u34 y se resume en u35 (una sola tarea)."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Puertas con lector", "statement": "Instalar lectores de tarjeta en la entrada principal, la sala de servidores y la bodega", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u10"},
+    {"id": "d02", "topic": "Tipo de tarjeta", "statement": "Usar tarjetas de proximidad de 125 kilohertz, las más baratas del proveedor", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u15"},
+    {"id": "d03", "topic": "Tipo de tarjeta", "statement": "Usar tarjetas MIFARE con encriptación para las doscientas credenciales del personal", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u33"},
+    {"id": "d04", "topic": "Huella digital", "statement": "Reemplazar las tarjetas por control de acceso con huella digital", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u23"},
+    {"id": "d05", "topic": "Reposición de tarjetas", "statement": "Cobrar cinco mil pesos por la reposición de tarjetas perdidas", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u27"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Pedir al proveedor el plano de cableado de las tres puertas", "assignee": "Speaker 03", "deadline": "2026-12-04", "condition": null, "state": "final", "evidence_id": "u11"},
+    {"id": "t02", "description": "Confirmar al proveedor el cambio a tarjetas MIFARE y pedir la orden de compra", "assignee": "Speaker 02", "deadline": "2026-12-03", "condition": null, "state": "final", "evidence_id": "u34"}
+  ],
+  "topic_plan": [
+    {"topic": "Puertas con lector", "evidence_ids": ["u06", "u07", "u08", "u09", "u10", "u11", "u12", "u13", "u14"]},
+    {"topic": "Tipo de tarjeta", "evidence_ids": ["u15", "u16", "u17", "u18", "u19", "u31", "u32", "u33", "u34", "u35"]},
+    {"topic": "Huella digital", "evidence_ids": ["u20", "u21", "u22", "u23"]},
+    {"topic": "Reposición de tarjetas", "evidence_ids": ["u25", "u26", "u27"]}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "meeting_id": "SY025",
+  "evaluation_notes": [
+    "El corte de pedidos se deja abierto en u06 ('por ahora no cerremos') y se acuerda en u26 con condición de aviso a clientes; 'queda fijado' el picking por olas en u14, seguido de la configuración del WMS (u15) como tarea.",
+    "El tercer turno se descarta explícitamente en u20; 'habría que ver cómo andan los andenes' (u31) es vaga; el KPI semanal se dice en u29 y se resume en u30, es una sola tarea."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Picking por olas", "statement": "Implementar picking por olas cada dos horas en la nave norte desde el lunes 20", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u14"},
+    {"id": "d02", "topic": "Tercer turno de despacho", "statement": "Contratar un tercer turno nocturno para despachar los pedidos atrasados", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u20"},
+    {"id": "d03", "topic": "Horario de corte de pedidos", "statement": "Adelantar a las 14:00 el corte de pedidos para despacho del mismo día", "state": "final", "condition": "Si comercial avisa a los clientes con una semana de anticipación", "supersedes": null, "evidence_id": "u26"},
+    {"id": "d04", "topic": "Segunda grúa horquilla", "statement": "Comprar una segunda grúa horquilla para la zona de carga", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u33"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Configurar las olas de picking en el WMS", "assignee": "Speaker 02", "deadline": "2026-07-17", "condition": null, "state": "final", "evidence_id": "u15"},
+    {"id": "t02", "description": "Enviar cada lunes el KPI semanal de tiempo de despacho", "assignee": "Speaker 03", "deadline": "2026-07-20", "condition": null, "state": "final", "evidence_id": "u29"}
+  ],
+  "topic_plan": [
+    {"topic": "Picking por olas", "evidence_ids": ["u07", "u08", "u09", "u10", "u11", "u12", "u13", "u14", "u15", "u16", "u17"]},
+    {"topic": "Tercer turno de despacho", "evidence_ids": ["u18", "u19", "u20", "u21"]},
+    {"topic": "Horario de corte de pedidos", "evidence_ids": ["u04", "u06", "u24", "u25", "u26", "u27"]},
+    {"topic": "Segunda grúa horquilla", "evidence_ids": ["u32", "u33"]}
+  ]
+}

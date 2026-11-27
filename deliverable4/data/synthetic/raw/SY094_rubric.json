@@ -11,7 +11,7 @@
     {"id": "d04", "topic": "Remuneración de los practicantes", "statement": "Pagar a cada practicante doscientos cincuenta mil pesos mensuales más colación diaria", "state": "final", "condition": null, "supersedes": "d03", "evidence_id": "u14"},
     {"id": "d05", "topic": "Duración de la práctica", "statement": "Extender la práctica profesional a seis meses de duración", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u19"},
     {"id": "d06", "topic": "Seguro complementario", "statement": "Contratar un seguro complementario de accidentes para todos los practicantes", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u22"},
-    {"id": "d07", "topic": "Mentores de obra", "statement": "Asignar a cada practicante un mentor en obra entre los ingenieros de terreno", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u32"}
+    {"id": "d07", "topic": "Mentores de obra", "statement": "Asignar a cada practicante un mentor de obra, idealmente un ingeniero de terreno", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u32"}
   ],
   "tasks": [
     {"id": "t01", "description": "Pedir tres cotizaciones del seguro complementario a la corredora de seguros", "assignee": "Speaker 04", "deadline": "2026-03-27", "condition": null, "state": "final", "evidence_id": "u23"},

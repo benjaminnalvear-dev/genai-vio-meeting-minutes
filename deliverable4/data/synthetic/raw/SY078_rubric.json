@@ -1,0 +1,25 @@
+{
+  "meeting_id": "SY078",
+  "evaluation_notes": [
+    "El medio día libre por cumpleaños queda abierto en u20 ('por ahora no cerremos esto') y se cierra en u36; u08 fija las pausas activas y u09 es la tarea derivada; el convenio psicológico queda pendiente con condición en u15.",
+    "u31 ('habría que ver también lo de los horarios flexibles') es vago y no se registra; el comunicado se compromete en u37 y se resume en u38 (una sola tarea)."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Pausas activas", "statement": "Hacer una pausa activa diaria de diez minutos a las once, con rotación en producción", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u08"},
+    {"id": "d02", "topic": "Atención psicológica", "statement": "Firmar un convenio con un centro psicológico de cinco sesiones anuales por trabajador", "state": "pending", "condition": "Hasta tener la cotización de Javiera", "supersedes": null, "evidence_id": "u15"},
+    {"id": "d03", "topic": "Día libre por cumpleaños", "statement": "Otorgar media jornada libre el día del cumpleaños de cada trabajador", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u36"},
+    {"id": "d04", "topic": "Sala de siesta", "statement": "Habilitar una sala de siesta con sillones reclinables en la bodega del tercer piso", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u26"},
+    {"id": "d05", "topic": "Encuesta de clima", "statement": "Aplicar una nueva encuesta de clima laboral como línea base del programa", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u30"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Llamar a la mutual para pedir un instructor de pausas activas las primeras dos semanas", "assignee": "Speaker 04", "deadline": "2026-10-13", "condition": null, "state": "final", "evidence_id": "u09"},
+    {"id": "t02", "description": "Preparar y enviar a todo el personal el comunicado del medio día libre por cumpleaños", "assignee": "Speaker 05", "deadline": "2026-10-15", "condition": null, "state": "final", "evidence_id": "u37"}
+  ],
+  "topic_plan": [
+    {"topic": "Pausas activas", "evidence_ids": ["u04", "u05", "u06", "u07", "u08", "u09"]},
+    {"topic": "Atención psicológica", "evidence_ids": ["u10", "u11", "u12", "u13", "u14", "u15", "u16"]},
+    {"topic": "Día libre por cumpleaños", "evidence_ids": ["u17", "u18", "u19", "u20", "u34", "u35", "u36", "u37", "u38"]},
+    {"topic": "Sala de siesta", "evidence_ids": ["u21", "u22", "u23", "u24", "u25", "u26", "u27"]},
+    {"topic": "Encuesta de clima", "evidence_ids": ["u28", "u29", "u30"]}
+  ]
+}

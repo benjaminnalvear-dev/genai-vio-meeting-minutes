@@ -1,0 +1,27 @@
+{
+  "meeting_id": "SY029",
+  "evaluation_notes": [
+    "'Queda fijado' Concepción en u14, seguido de la tarea del estudio de mercado (u15); u17 solo confirma. El local de Barros Arana (u18) queda abierto en u22 ('por ahora no cerremos') y se reemplaza en u37 por el del Trébol; comprar el local se descarta en u25.",
+    "El traslado de ejecutivos se rechaza en u30 y luego se acuerda contratar personal local (u33), final sin supersedes; 'habría que ver lo de las patentes' (u27) y 'después vemos lo otro' (u28) son vagas; la visita al mall se dice en u39 y se resume en u40, es una sola tarea."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Ciudad de la nueva sucursal", "statement": "Abrir la nueva sucursal regional en la ciudad de Concepción", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u14"},
+    {"id": "d02", "topic": "Local de la sucursal", "statement": "Arrendar el local de ciento veinte metros en calle Barros Arana", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u18"},
+    {"id": "d03", "topic": "Local de la sucursal", "statement": "Comprar el local de la sucursal en lugar de arrendarlo", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u25"},
+    {"id": "d04", "topic": "Local de la sucursal", "statement": "Arrendar el local de ciento treinta metros con estacionamiento en el mall del Trébol", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u37"},
+    {"id": "d05", "topic": "Personal de la sucursal", "statement": "Trasladar a cuatro ejecutivos de Santiago para partir la nueva sucursal", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u30"},
+    {"id": "d06", "topic": "Personal de la sucursal", "statement": "Contratar seis ejecutivos locales a través de una consultora de Concepción", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u33"},
+    {"id": "d07", "topic": "Fecha de inauguración", "statement": "Inaugurar la sucursal de Concepción en la primera quincena de marzo", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u43"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Preparar la presentación del estudio de mercado de Concepción y enviarla al directorio", "assignee": "Speaker 03", "deadline": "2026-11-20", "condition": null, "state": "final", "evidence_id": "u15"},
+    {"id": "t02", "description": "Contactar a la consultora de Concepción y pedirle una propuesta de selección", "assignee": "Speaker 05", "deadline": "2026-11-18", "condition": null, "state": "final", "evidence_id": "u34"},
+    {"id": "t03", "description": "Agendar la visita al local del mall del Trébol", "assignee": "Speaker 04", "deadline": "2026-11-23T10:00", "condition": null, "state": "final", "evidence_id": "u39"}
+  ],
+  "topic_plan": [
+    {"topic": "Ciudad de la nueva sucursal", "evidence_ids": ["u04", "u05", "u06", "u07", "u08", "u09", "u10", "u11", "u12", "u13", "u14", "u15", "u16", "u17"]},
+    {"topic": "Local de la sucursal", "evidence_ids": ["u18", "u19", "u20", "u21", "u22", "u23", "u24", "u25", "u26", "u35", "u36", "u37", "u38", "u39", "u40"]},
+    {"topic": "Personal de la sucursal", "evidence_ids": ["u28", "u29", "u30", "u31", "u32", "u33", "u34"]},
+    {"topic": "Fecha de inauguración", "evidence_ids": ["u41", "u42", "u43"]}
+  ]
+}

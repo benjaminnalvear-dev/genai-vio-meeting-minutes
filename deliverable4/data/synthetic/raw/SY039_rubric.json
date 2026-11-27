@@ -1,0 +1,26 @@
+{
+  "meeting_id": "SY039",
+  "evaluation_notes": [
+    "El umbral de treinta mil (u06) queda abierto con 'por ahora no cerremos esto' en u08 y se reemplaza en u22 por cuarenta mil. La baja de electrónica (u12) y el traspaso de la comisión (u28) son rechazos explícitos; los precios en dólares quedan pendientes sin condición (u35); u36 ('después vemos lo otro') es vago.",
+    "u17 'queda fijado' (descuento del Cyber) es final y u18 es la tarea asociada; el compromiso de u24 se resume en u25 y es una sola tarea."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Umbral de despacho gratis", "statement": "Bajar el umbral de despacho gratis de cincuenta mil a treinta mil pesos", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u06"},
+    {"id": "d02", "topic": "Umbral de despacho gratis", "statement": "Ofrecer despacho gratis en compras sobre cuarenta mil pesos desde el lunes", "state": "final", "condition": null, "supersedes": "d01", "evidence_id": "u22"},
+    {"id": "d03", "topic": "Precios de electrónica", "statement": "Bajar un diez por ciento el precio de toda la categoría electrónica", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u12"},
+    {"id": "d04", "topic": "Descuento del Cyber", "statement": "Aplicar en el Cyber un veinticinco por ciento en la línea hogar, sin electrodomésticos", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u17"},
+    {"id": "d05", "topic": "Comisión por pago con tarjeta", "statement": "Traspasar al cliente la comisión de casi tres por ciento del pago con tarjeta", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u28"},
+    {"id": "d06", "topic": "Precios en dólares", "statement": "Mostrar precios en dólares para los clientes de Perú y Argentina", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u35"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Cargar los descuentos del Cyber en la plataforma y dejar las fichas listas", "assignee": "Speaker 04", "deadline": "2026-11-20", "condition": null, "state": "final", "evidence_id": "u18"},
+    {"id": "t02", "description": "Cambiar el banner de despacho gratis en la página", "assignee": "Speaker 04", "deadline": "2026-11-09", "condition": null, "state": "final", "evidence_id": "u24"}
+  ],
+  "topic_plan": [
+    {"topic": "Umbral de despacho gratis", "evidence_ids": ["u03", "u04", "u05", "u06", "u07", "u08", "u21", "u22", "u23", "u24", "u25", "u26"]},
+    {"topic": "Precios de electrónica", "evidence_ids": ["u09", "u10", "u11", "u12"]},
+    {"topic": "Descuento del Cyber", "evidence_ids": ["u13", "u14", "u15", "u16", "u17", "u18"]},
+    {"topic": "Comisión por pago con tarjeta", "evidence_ids": ["u27", "u28", "u29"]},
+    {"topic": "Precios en dólares", "evidence_ids": ["u32", "u33", "u34", "u35"]}
+  ]
+}

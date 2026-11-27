@@ -1,0 +1,24 @@
+{
+  "meeting_id": "SY027",
+  "evaluation_notes": [
+    "El nombre 'Voces de la Casa' (u06) queda abierto en u09 ('por ahora no cerremos') y se reemplaza implícitamente en u22 ('vamos con lo de Al Pasillo'); 'queda acordado' la periodicidad en u13, seguido del calendario de Speaker 03 (u14) como tarea.",
+    "El video se descarta en u17; 'habría que ver lo de la música' (u19) es vaga; el piloto se dice en u25 y se resume en u26, es una sola tarea."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Nombre del podcast", "statement": "Llamar al podcast institucional 'Voces de la Casa'", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u06"},
+    {"id": "d02", "topic": "Nombre del podcast", "statement": "Llamar al podcast institucional 'Al Pasillo' por las conversaciones de pasillo", "state": "final", "condition": null, "supersedes": "d01", "evidence_id": "u22"},
+    {"id": "d03", "topic": "Periodicidad del podcast", "statement": "Publicar un episodio cada dos semanas, los jueves en la mañana", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u13"},
+    {"id": "d04", "topic": "Formato en video", "statement": "Grabar los episodios también en video para publicarlos en YouTube", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u17"},
+    {"id": "d05", "topic": "Invitado del primer episodio", "statement": "Invitar al gerente general como invitado del primer episodio del podcast", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u30"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Armar el calendario de episodios hasta diciembre y enviarlo a todos", "assignee": "Speaker 03", "deadline": "2026-09-14", "condition": null, "state": "final", "evidence_id": "u14"},
+    {"id": "t02", "description": "Grabar el episodio piloto en la sala de reuniones chica", "assignee": "Speaker 04", "deadline": "2026-09-17", "condition": null, "state": "final", "evidence_id": "u25"}
+  ],
+  "topic_plan": [
+    {"topic": "Nombre del podcast", "evidence_ids": ["u05", "u06", "u08", "u09", "u21", "u22", "u23", "u24"]},
+    {"topic": "Periodicidad del podcast", "evidence_ids": ["u10", "u11", "u12", "u13", "u14"]},
+    {"topic": "Formato en video", "evidence_ids": ["u15", "u16", "u17", "u18"]},
+    {"topic": "Invitado del primer episodio", "evidence_ids": ["u27", "u28", "u29", "u30"]}
+  ]
+}

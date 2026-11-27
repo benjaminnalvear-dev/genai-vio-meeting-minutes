@@ -1,0 +1,30 @@
+{
+  "meeting_id": "SY100",
+  "evaluation_notes": [
+    "'Queda fijado' el público objetivo (u09) va seguido del compromiso de contactar a los liceos (u10): tarea, la decisión se mantiene. El formato presencial (u11) se reemplaza por el híbrido en u16. Los créditos universitarios y la alianza con el banco son rechazos explícitos; 'eso después lo vemos' de la imagen gráfica (u23-u24) es vago.",
+    "El cobro de inscripción queda pending sin condición. La fecha de inicio queda en 'por ahora no cerremos' (u38) y se cierra en u43 con un comentario fuera de tema en medio. La entrega de las cápsulas se compromete en u44 y se resume en u45: una sola tarea."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Público objetivo", "statement": "Dirigir el programa a jóvenes de dieciocho a veinticinco años egresados de liceos técnicos", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u09"},
+    {"id": "d02", "topic": "Formato del programa", "statement": "Dictar el programa de forma presencial en las sedes de los liceos, en ocho sesiones", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u11"},
+    {"id": "d03", "topic": "Formato del programa", "statement": "Usar formato híbrido con cápsulas online de quince minutos y tres sesiones presenciales", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u16"},
+    {"id": "d04", "topic": "Certificación con créditos", "statement": "Entregar un diploma con créditos universitarios en convenio con la universidad", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u21"},
+    {"id": "d05", "topic": "Alianza con un banco", "statement": "Aceptar el financiamiento de un banco a cambio de su logo en los materiales", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u28"},
+    {"id": "d06", "topic": "Cobro de inscripción", "statement": "Cobrar una inscripción simbólica de tres mil pesos a cada participante", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u36"},
+    {"id": "d07", "topic": "Fecha de inicio", "statement": "Iniciar el programa de educación financiera el lunes 15 de marzo de 2027", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u43"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Contactar a los liceos técnicos de la red y presentarles el programa", "assignee": "Speaker 04", "deadline": "2026-12-18", "condition": null, "state": "final", "evidence_id": "u10"},
+    {"id": "t02", "description": "Armar un prototipo de la primera cápsula online para la próxima reunión", "assignee": "Speaker 05", "deadline": null, "condition": null, "state": "final", "evidence_id": "u17"},
+    {"id": "t03", "description": "Responder al banco que se rechaza la alianza de financiamiento", "assignee": "Speaker 04", "deadline": null, "condition": null, "state": "final", "evidence_id": "u29"},
+    {"id": "t04", "description": "Entregar las ocho cápsulas online terminadas", "assignee": "Speaker 05", "deadline": "2027-02-26", "condition": null, "state": "final", "evidence_id": "u44"}
+  ],
+  "topic_plan": [
+    {"topic": "Público objetivo", "evidence_ids": ["u04", "u05", "u06", "u07", "u08", "u09", "u10"]},
+    {"topic": "Formato del programa", "evidence_ids": ["u11", "u12", "u13", "u14", "u15", "u16", "u17"]},
+    {"topic": "Certificación con créditos", "evidence_ids": ["u18", "u19", "u20", "u21", "u22"]},
+    {"topic": "Alianza con un banco", "evidence_ids": ["u25", "u26", "u27", "u28", "u29", "u30", "u31", "u32"]},
+    {"topic": "Cobro de inscripción", "evidence_ids": ["u33", "u34", "u35", "u36"]},
+    {"topic": "Fecha de inicio", "evidence_ids": ["u37", "u38", "u39", "u42", "u43", "u44", "u45"]}
+  ]
+}

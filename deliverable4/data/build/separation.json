@@ -1,0 +1,18 @@
+{
+ "vs_test": {
+  "n": 8,
+  "train_meetings": 80,
+  "eval_meetings": 10,
+  "shared_ids": [],
+  "max_ngram_overlap": 0.0,
+  "worst_pair": null
+ },
+ "vs_validation": {
+  "n": 8,
+  "train_meetings": 80,
+  "eval_meetings": 10,
+  "shared_ids": [],
+  "max_ngram_overlap": 0.0,
+  "worst_pair": null
+ }
+}

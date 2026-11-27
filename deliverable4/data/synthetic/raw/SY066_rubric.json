@@ -2,7 +2,7 @@
   "meeting_id": "SY066",
   "evaluation_notes": [
     "MedSur se propone en u05 e incluso se acepta en u06, pero en u15 se reemplaza por Distribuidora Andes: MedSur es superseded y cita u05. El monitor reacondicionado se descarta en u13. El autoclave queda pending con condición (aprobación del directorio) en u30.",
-    "La reserva de N95 se deja abierta con 'por ahora no cerremos esto' (u09) y se cierra en u27. Tras el 'queda fijado' del pedido quincenal (u23) viene la tarea del inventario. 'Habría que ver lo de las batas' (u25) no es decisión. La orden de compra a Andes se dice en u19 y se resume en u20: una sola tarea."
+    "La reserva de N95 se deja abierta con 'dejémoslo abierto por ahora' (u09) y se cierra en u27. Tras el 'queda fijado' del pedido quincenal (u23) viene la tarea del inventario. 'Habría que ver lo de las batas' (u25) no es decisión. La orden de compra a Andes se dice en u19 y se resume en u20: una sola tarea."
   ],
   "decisions": [
     {"id": "d01", "topic": "Proveedor de guantes", "statement": "Comprar los guantes de nitrilo a MedSur a cinco mil doscientos la caja", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u05"},

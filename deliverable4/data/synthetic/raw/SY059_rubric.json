@@ -1,0 +1,25 @@
+{
+  "meeting_id": "SY059",
+  "evaluation_notes": [
+    "'Queda acordado' la entrevista por competencias (u07) y las pautas de u08 son tarea; 'habría que ver, hay tantos' (u20) es vago y el ATS queda pendiente sin condición en u22.",
+    "El plazo de diez días (u15) se deja abierto en u17 ('por ahora no cerremos esto') y se reemplaza por cinco días hábiles en u26; la presentación al comité se dice en u28 y se repite en u29 (una sola tarea)."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Formato de entrevista", "statement": "Aplicar entrevistas estructuradas por competencias con una pauta común por nivel de cargo", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u07"},
+    {"id": "d02", "topic": "Prueba psicométrica", "statement": "Usar una plataforma psicométrica online gratuita sin baremos chilenos en la selección", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u14"},
+    {"id": "d03", "topic": "Plazo de respuesta a candidatos", "statement": "Responder a todos los candidatos en un plazo de diez días hábiles", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u15"},
+    {"id": "d04", "topic": "Plazo de respuesta a candidatos", "statement": "Responder a todos los candidatos en un plazo máximo de cinco días hábiles", "state": "final", "condition": null, "supersedes": "d03", "evidence_id": "u26"},
+    {"id": "d05", "topic": "Software de seguimiento de postulaciones", "statement": "Contratar un software ATS para gestionar las postulaciones de los candidatos", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u22"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Elaborar las pautas de entrevista para los tres niveles de cargo", "assignee": "Speaker 02", "deadline": "2026-11-18", "condition": null, "state": "final", "evidence_id": "u08"},
+    {"id": "t02", "description": "Redactar el correo tipo de respuesta para los candidatos no seleccionados", "assignee": "Speaker 03", "deadline": "2026-11-06", "condition": null, "state": "final", "evidence_id": "u27"},
+    {"id": "t03", "description": "Presentar el nuevo plazo de respuesta a los gerentes en el comité", "assignee": "Speaker 01", "deadline": "2026-11-09", "condition": null, "state": "final", "evidence_id": "u28"}
+  ],
+  "topic_plan": [
+    {"topic": "Formato de entrevista", "evidence_ids": ["u04", "u06", "u07", "u08", "u09"]},
+    {"topic": "Prueba psicométrica", "evidence_ids": ["u10", "u11", "u12", "u13", "u14"]},
+    {"topic": "Plazo de respuesta a candidatos", "evidence_ids": ["u05", "u15", "u16", "u17", "u18", "u23", "u24", "u25", "u26", "u27", "u28", "u29"]},
+    {"topic": "Software de seguimiento de postulaciones", "evidence_ids": ["u19", "u20", "u21", "u22"]}
+  ]
+}

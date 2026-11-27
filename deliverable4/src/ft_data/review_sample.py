@@ -63,7 +63,8 @@ def main(argv=None):
     data = {m: (trs[m], fix_rubric(trs[m], gold[m], rewrites)) for m in trs}
     sy_trs, sy_rubs, _ = load_synthetic(a.synthetic)
     data.update({m: (sy_trs[m], sy_rubs[m]) for m in sy_trs})
-    ids = pick_sample(list(sy_trs), list(trs))
+    # Solo datos que entran al entrenamiento: las reuniones sintéticas (train se excluye, ver build.py).
+    ids = pick_sample(list(sy_trs), [], n_syn=25, n_train=0)
     md, rows = render_sample(ids, data)
     a.out.mkdir(parents=True, exist_ok=True)
     (a.out / 'sample.md').write_text(md, encoding='utf-8')

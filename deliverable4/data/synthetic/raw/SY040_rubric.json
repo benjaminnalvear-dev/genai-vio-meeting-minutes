@@ -1,0 +1,27 @@
+{
+  "meeting_id": "SY040",
+  "evaluation_notes": [
+    "El Hotel Centro (u05) queda abierto con 'por ahora no cerremos esto' en u08 y se reemplaza por el campus en u19. El plazo del 15 de enero (u27) se reemplaza de forma implícita en u34 ('mejor el 31 de enero, movámoslo ahí'). El formato híbrido se descarta en u24; el conferencista queda pendiente sin condición (u40); u21 ('habría que verlo') es vago.",
+    "u14 'queda acordado' (cuota de inscripción) es final y u15 es la tarea asociada; el compromiso de u35 se repite en u36 y es una sola tarea."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Sede del congreso", "statement": "Realizar el congreso en el Hotel Centro por treinta y dos millones los tres días", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u05"},
+    {"id": "d02", "topic": "Sede del congreso", "statement": "Realizar el congreso en el campus central de la universidad, pagando unos seis millones", "state": "final", "condition": null, "supersedes": "d01", "evidence_id": "u19"},
+    {"id": "d03", "topic": "Cuota de inscripción", "statement": "Cobrar ciento veinte mil pesos a profesionales y cuarenta mil a estudiantes por la inscripción", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u14"},
+    {"id": "d04", "topic": "Formato híbrido", "statement": "Realizar el congreso en formato híbrido con transmisión de las seis salas paralelas", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u24"},
+    {"id": "d05", "topic": "Plazo de recepción de resúmenes", "statement": "Cerrar la recepción de resúmenes el 15 de enero", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u27"},
+    {"id": "d06", "topic": "Plazo de recepción de resúmenes", "statement": "Cerrar la recepción de resúmenes el 31 de enero y evaluarlos en febrero", "state": "final", "condition": null, "supersedes": "d05", "evidence_id": "u34"},
+    {"id": "d07", "topic": "Conferencista internacional", "statement": "Invitar como conferencista internacional al investigador de Barcelona contactado por la doctora Riquelme", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u40"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Configurar el formulario de inscripción con pago en línea", "assignee": "Speaker 05", "deadline": "2026-12-08", "condition": null, "state": "final", "evidence_id": "u15"},
+    {"id": "t02", "description": "Publicar el llamado a resúmenes con el plazo del 31 de enero en la página y redes", "assignee": "Speaker 04", "deadline": "2026-12-07", "condition": null, "state": "final", "evidence_id": "u35"}
+  ],
+  "topic_plan": [
+    {"topic": "Sede del congreso", "evidence_ids": ["u02", "u03", "u04", "u05", "u06", "u07", "u08", "u11", "u18", "u19", "u20", "u21"]},
+    {"topic": "Cuota de inscripción", "evidence_ids": ["u09", "u11", "u12", "u13", "u14", "u15"]},
+    {"topic": "Formato híbrido", "evidence_ids": ["u22", "u23", "u24", "u25"]},
+    {"topic": "Plazo de recepción de resúmenes", "evidence_ids": ["u26", "u27", "u28", "u29", "u30", "u32", "u33", "u34", "u35", "u36", "u37"]},
+    {"topic": "Conferencista internacional", "evidence_ids": ["u38", "u39", "u40"]}
+  ]
+}

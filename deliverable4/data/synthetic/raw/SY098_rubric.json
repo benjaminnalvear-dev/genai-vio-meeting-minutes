@@ -1,0 +1,27 @@
+{
+  "meeting_id": "SY098",
+  "evaluation_notes": [
+    "La cuota de quince mil se rechaza (u07) y la de doce mil queda final con condición de ratificación por la asamblea (u10), sin supersedes porque viene tras un rechazo. 'Queda acordado' la reparación de camarines (u15) va seguido de la llamada al maestro (u16): tarea, la decisión se mantiene.",
+    "'Habría que ver si el municipio las financia' (u20) es vago; las camisetas quedan pending sin condición, y las dos cotizaciones se comprometen en u23 y se resumen en u24 (una tarea). El reajuste del entrenador queda en 'por ahora no cerremos' (u30) y se cierra en u33."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Cuota social", "statement": "Subir la cuota social de diez mil a quince mil pesos mensuales", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u07"},
+    {"id": "d02", "topic": "Cuota social", "statement": "Subir la cuota social a doce mil pesos mensuales", "state": "final", "condition": "Si la asamblea de socios lo ratifica", "supersedes": null, "evidence_id": "u10"},
+    {"id": "d03", "topic": "Reparación de camarines", "statement": "Reparar los camarines con un millón ochocientos mil pesos del fondo de reserva", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u15"},
+    {"id": "d04", "topic": "Camisetas de las series infantiles", "statement": "Comprar camisetas nuevas para las series infantiles por cuatrocientos mil pesos", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u22"},
+    {"id": "d05", "topic": "Viaje al torneo de Temuco", "statement": "Financiar el viaje de la serie sub-14 al torneo de Temuco en enero", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u27"},
+    {"id": "d06", "topic": "Sueldo del entrenador", "statement": "Reajustar en un diez por ciento el sueldo del profe Iván desde enero", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u33"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Llamar al maestro para que empiece la reparación de los camarines en diciembre", "assignee": "Speaker 03", "deadline": "2026-11-18", "condition": null, "state": "final", "evidence_id": "u16"},
+    {"id": "t02", "description": "Conseguir otras dos cotizaciones de camisetas para las series infantiles", "assignee": "Speaker 03", "deadline": "2026-11-20", "condition": null, "state": "final", "evidence_id": "u23"},
+    {"id": "t03", "description": "Hablar con el profe Iván para explicarle que se descarta el viaje a Temuco", "assignee": "Speaker 03", "deadline": null, "condition": null, "state": "final", "evidence_id": "u28"}
+  ],
+  "topic_plan": [
+    {"topic": "Cuota social", "evidence_ids": ["u05", "u06", "u07", "u08", "u09", "u10", "u11"]},
+    {"topic": "Reparación de camarines", "evidence_ids": ["u12", "u13", "u14", "u15", "u16", "u17"]},
+    {"topic": "Camisetas de las series infantiles", "evidence_ids": ["u18", "u19", "u20", "u21", "u22", "u23", "u24"]},
+    {"topic": "Viaje al torneo de Temuco", "evidence_ids": ["u25", "u26", "u27", "u28"]},
+    {"topic": "Sueldo del entrenador", "evidence_ids": ["u29", "u30", "u31", "u32", "u33", "u34"]}
+  ]
+}
