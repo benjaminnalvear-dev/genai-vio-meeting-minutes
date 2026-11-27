@@ -1,0 +1,27 @@
+{
+  "meeting_id": "SY013",
+  "evaluation_notes": [
+    "Cadena de tres precios: 8.990 (u07) se reemplaza por 9.990 (u15), que se reemplaza por 10.490 (u29) de forma implícita ('dejémoslo en'). La fecha se deja abierta en u10 ('por ahora no cerremos') y se fija en u32.",
+    "u22 'queda acordado' el origen y u23 es una tarea relacionada; la etiqueta se compromete en u26 y se resume en u27 (una tarea). La cafetera de degustación (u17) es una frase vaga y no es decisión."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Precio de la bolsa de 250 gramos", "statement": "Vender la bolsa de 250 gramos a $8.990", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u07"},
+    {"id": "d02", "topic": "Precio de la bolsa de 250 gramos", "statement": "Subir el precio de la bolsa de 250 gramos a $9.990", "state": "superseded", "condition": null, "supersedes": "d01", "evidence_id": "u15"},
+    {"id": "d03", "topic": "Precio de la bolsa de 250 gramos", "statement": "Fijar el precio de la bolsa de 250 gramos en $10.490", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u29"},
+    {"id": "d04", "topic": "Envases de la línea", "statement": "Comprar bolsas compostables con válvula al proveedor extranjero con mínimo de veinte mil unidades", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u13"},
+    {"id": "d05", "topic": "Origen del primer microlote", "statement": "Lanzar la línea con el microlote Huila lavado de Colombia", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u22"},
+    {"id": "d06", "topic": "Fecha de lanzamiento", "statement": "Lanzar la línea el sábado 13 de junio en la tienda y en la web", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u32"},
+    {"id": "d07", "topic": "Venta en supermercados", "statement": "Vender la línea de especialidad en una cadena de supermercados", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u35"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Llamar al importador para asegurar los sesenta kilos de Huila", "assignee": "Speaker 03", "deadline": "2026-05-22", "condition": null, "state": "final", "evidence_id": "u23"},
+    {"id": "t02", "description": "Preparar dos o tres versiones de la propuesta de etiqueta", "assignee": "Speaker 02", "deadline": "2026-05-26", "condition": null, "state": "final", "evidence_id": "u26"}
+  ],
+  "topic_plan": [
+    {"topic": "Precio de la bolsa de 250 gramos", "evidence_ids": ["u06", "u07", "u08", "u15", "u16", "u28", "u29", "u30"]},
+    {"topic": "Fecha de lanzamiento", "evidence_ids": ["u09", "u10", "u31", "u32", "u33"]},
+    {"topic": "Envases de la línea", "evidence_ids": ["u11", "u12", "u13", "u14"]},
+    {"topic": "Origen del primer microlote", "evidence_ids": ["u18", "u19", "u20", "u21", "u22", "u23"]},
+    {"topic": "Venta en supermercados", "evidence_ids": ["u34", "u35"]}
+  ]
+}

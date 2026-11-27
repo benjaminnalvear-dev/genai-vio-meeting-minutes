@@ -1,0 +1,27 @@
+{
+  "meeting_id": "SY084",
+  "evaluation_notes": [
+    "El público objetivo queda abierto en u08 ('por ahora no cerremos esto') y se cierra en u30; el eslogan 'Maneja con cabeza' (u12) se reemplaza implícitamente por el de Tomás en u28 ('vamos con lo de Tomás'); imágenes reales (u11) e influencer (u17) se descartan, y 'lo de las radios habría que verlo' (u18) es vago.",
+    "u22 'queda acordado' el lanzamiento y u25 es la tarea de coordinar con Carabineros; el envío del brief se dice en u31 y se resume en u32 (una sola tarea)."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Uso de imágenes de accidentes", "statement": "Usar imágenes de accidentes reales y autos destrozados en la campaña", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u11"},
+    {"id": "d02", "topic": "Eslogan de la campaña", "statement": "Usar el eslogan Maneja con cabeza para la campaña de prevención vial", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u12"},
+    {"id": "d03", "topic": "Contratación de influencer", "statement": "Contratar a un influencer local de videos de autos para difundir la campaña", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u17"},
+    {"id": "d04", "topic": "Fecha de lanzamiento", "statement": "Lanzar la campaña de prevención vial el lunes 3 de agosto", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u22"},
+    {"id": "d05", "topic": "Eslogan de la campaña", "statement": "Usar el eslogan Llegar es lo primero propuesto por Tomás", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u28"},
+    {"id": "d06", "topic": "Público objetivo de la campaña", "statement": "Enfocar la campaña en conductores jóvenes de 18 a 25 años", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u30"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Coordinar con Carabineros su participación con control preventivo en el lanzamiento", "assignee": "Speaker 03", "deadline": "2026-06-19", "condition": null, "state": "final", "evidence_id": "u25"},
+    {"id": "t02", "description": "Enviar a Tomás el brief completo con el público y el eslogan", "assignee": "Speaker 04", "deadline": "2026-06-16", "condition": null, "state": "final", "evidence_id": "u31"},
+    {"id": "t03", "description": "Revisar el presupuesto de impresión con la dirección de tránsito", "assignee": "Speaker 01", "deadline": "2026-06-18", "condition": null, "state": "final", "evidence_id": "u34"}
+  ],
+  "topic_plan": [
+    {"topic": "Uso de imágenes de accidentes", "evidence_ids": ["u09", "u10", "u11"]},
+    {"topic": "Eslogan de la campaña", "evidence_ids": ["u04", "u12", "u13", "u14", "u26", "u27", "u28"]},
+    {"topic": "Contratación de influencer", "evidence_ids": ["u15", "u16", "u17"]},
+    {"topic": "Fecha de lanzamiento", "evidence_ids": ["u04", "u20", "u21", "u22", "u24", "u25"]},
+    {"topic": "Público objetivo de la campaña", "evidence_ids": ["u04", "u05", "u06", "u07", "u08", "u29", "u30"]}
+  ]
+}

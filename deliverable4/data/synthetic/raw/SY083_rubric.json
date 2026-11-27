@@ -1,0 +1,28 @@
+{
+  "meeting_id": "SY083",
+  "evaluation_notes": [
+    "Cadena A-B-C de aseguradora: renovar con Andina (u07) se reemplaza por Cordillera (u14, aceptada en u15) y esta por Austral, cerrada en u33; la cobertura dental queda rechazada en u19 y 'habría que ver lo de las licencias médicas' (u21) es vago.",
+    "u24 'queda fijado' lo de las cargas y u25 es la tarea del listado; la cotización escrita se compromete en u35 y se resume en u36 (una sola tarea); el copago queda abierto en u11 ('por ahora no cerremos esto') y se cierra en u38; la vigencia queda pendiente en u28."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Aseguradora del seguro colectivo", "statement": "Renovar el seguro colectivo con Aseguradora Andina pese al alza de doce por ciento", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u07"},
+    {"id": "d02", "topic": "Aseguradora del seguro colectivo", "statement": "Contratar el seguro colectivo con Seguros Cordillera, ocho por ciento más barata que Andina", "state": "superseded", "condition": null, "supersedes": "d01", "evidence_id": "u14"},
+    {"id": "d03", "topic": "Aseguradora del seguro colectivo", "statement": "Contratar el seguro colectivo con Seguros Austral, que incluye la clínica de Rancagua", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u33"},
+    {"id": "d04", "topic": "Cobertura dental", "statement": "Agregar la cobertura dental al plan del seguro colectivo de este contrato", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u19"},
+    {"id": "d05", "topic": "Cobertura de cargas familiares", "statement": "Cubrir a las cargas familiares desde el primer día del contrato sin período de carencia", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u24"},
+    {"id": "d06", "topic": "Fecha de inicio de vigencia", "statement": "Iniciar la vigencia del nuevo seguro colectivo el primero de julio", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u28"},
+    {"id": "d07", "topic": "Copago de la prima", "statement": "Pagar la empresa el setenta por ciento de la prima y el trabajador el treinta", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u38"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Levantar el listado de cargas familiares de cada trabajador", "assignee": "Speaker 04", "deadline": "2026-05-29", "condition": null, "state": "final", "evidence_id": "u25"},
+    {"id": "t02", "description": "Pedir a la corredora la cotización final de Seguros Austral por escrito con la red de prestadores", "assignee": "Speaker 02", "deadline": "2026-05-25", "condition": null, "state": "final", "evidence_id": "u35"},
+    {"id": "t03", "description": "Armar la presentación para explicar el plan nuevo a los trabajadores", "assignee": "Speaker 03", "deadline": null, "condition": null, "state": "final", "evidence_id": "u39"}
+  ],
+  "topic_plan": [
+    {"topic": "Aseguradora del seguro colectivo", "evidence_ids": ["u04", "u06", "u07", "u08", "u10", "u12", "u13", "u14", "u15", "u29", "u30", "u31", "u32", "u33", "u34", "u35", "u36"]},
+    {"topic": "Cobertura dental", "evidence_ids": ["u16", "u17", "u18", "u19", "u20"]},
+    {"topic": "Cobertura de cargas familiares", "evidence_ids": ["u05", "u22", "u23", "u24", "u25"]},
+    {"topic": "Fecha de inicio de vigencia", "evidence_ids": ["u26", "u27", "u28"]},
+    {"topic": "Copago de la prima", "evidence_ids": ["u04", "u10", "u11", "u12", "u37", "u38"]}
+  ]
+}

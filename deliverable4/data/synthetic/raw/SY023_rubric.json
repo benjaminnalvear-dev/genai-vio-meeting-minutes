@@ -1,0 +1,28 @@
+{
+  "meeting_id": "SY023",
+  "evaluation_notes": [
+    "Cadena de proveedor GestaPro (u06) → Talentia (u15) → NómiNet, que queda pendiente con condición en u38; el desarrollo propio se descarta explícitamente en u10. 'Queda fijado' el liderazgo en u28, seguido de la tarea de la carta Gantt (u29).",
+    "La fecha de inicio se deja abierta en u20 ('por ahora no cerremos') y se acuerda en u42; 'habría que ver qué pasa con los finiquitos' (u35) es vaga; la cotización a NómiNet se dice en u39 y se resume en u40, es una sola tarea."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Software de recursos humanos", "statement": "Contratar GestaPro como software de recursos humanos de la empresa", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u06"},
+    {"id": "d02", "topic": "Software de recursos humanos", "statement": "Contratar Talentia por su integración con los relojes control y su portal del trabajador", "state": "superseded", "condition": null, "supersedes": "d01", "evidence_id": "u15"},
+    {"id": "d03", "topic": "Software de recursos humanos", "statement": "Contratar NómiNet a veintiocho UF mensuales con integración de relojes control", "state": "pending", "condition": "Hasta recibir la cotización formal de NómiNet con el módulo de asistencia incluido", "supersedes": "d02", "evidence_id": "u38"},
+    {"id": "d04", "topic": "Desarrollo propio del sistema", "statement": "Desarrollar un sistema de recursos humanos propio con el equipo de TI", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u10"},
+    {"id": "d05", "topic": "Liderazgo del proyecto", "statement": "Asignar el liderazgo del proyecto al área de remuneraciones con TI como apoyo técnico", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u28"},
+    {"id": "d06", "topic": "Migración de datos históricos", "statement": "Migrar solo los últimos cinco años de remuneraciones y dejar lo anterior en consulta", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u34"},
+    {"id": "d07", "topic": "Fecha de marcha blanca", "statement": "Iniciar la marcha blanca del nuevo software el lunes 3 de agosto", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u42"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Armar la carta Gantt de la implementación y enviarla a todos", "assignee": "Speaker 04", "deadline": "2026-05-29", "condition": null, "state": "final", "evidence_id": "u29"},
+    {"id": "t02", "description": "Depurar la base de fichas de trabajadores antes de la migración", "assignee": "Speaker 03", "deadline": null, "condition": null, "state": "final", "evidence_id": "u36"},
+    {"id": "t03", "description": "Pedir a NómiNet la cotización formal con el módulo de asistencia", "assignee": "Speaker 02", "deadline": "2026-05-25", "condition": null, "state": "final", "evidence_id": "u39"}
+  ],
+  "topic_plan": [
+    {"topic": "Software de recursos humanos", "evidence_ids": ["u04", "u05", "u06", "u07", "u12", "u13", "u14", "u15", "u16", "u17", "u18", "u37", "u38", "u39", "u40"]},
+    {"topic": "Desarrollo propio del sistema", "evidence_ids": ["u08", "u09", "u10", "u11"]},
+    {"topic": "Liderazgo del proyecto", "evidence_ids": ["u22", "u23", "u24", "u25", "u26", "u27", "u28", "u29"]},
+    {"topic": "Migración de datos históricos", "evidence_ids": ["u30", "u31", "u32", "u33", "u34", "u36"]},
+    {"topic": "Fecha de marcha blanca", "evidence_ids": ["u19", "u20", "u41", "u42"]}
+  ]
+}

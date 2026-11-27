@@ -1,0 +1,27 @@
+{
+  "meeting_id": "SY088",
+  "evaluation_notes": [
+    "La ubicación queda abierta en u08 ('por ahora no cerremos esto') tras la propuesta del centro (u06) y se cierra en u22 con la distribución en tres zonas, que reemplaza a la primera; los sensores de bajo costo (u13) y los datos crudos en tiempo real (u27) se descartan, y 'habría que ver lo del informe de medio año' (u18) es vago.",
+    "u16 'queda fijado' el intervalo de quince minutos y u17 es la tarea de configurar los equipos; el permiso del colegio se compromete en u23 y se resume en u24 (una sola tarea); el tesista queda pendiente en u31 sin condición."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Ubicación de las estaciones de monitoreo", "statement": "Instalar las tres estaciones de monitoreo en el centro, cerca de la facultad", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u06"},
+    {"id": "d02", "topic": "Tipo de equipos de medición", "statement": "Comprar diez sensores de bajo costo en lugar de tres equipos certificados", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u13"},
+    {"id": "d03", "topic": "Frecuencia de medición", "statement": "Medir cada quince minutos en las tres estaciones de monitoreo", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u16"},
+    {"id": "d04", "topic": "Ubicación de las estaciones de monitoreo", "statement": "Ubicar las estaciones en el centro, la zona industrial norte y el colegio de la población", "state": "final", "condition": null, "supersedes": "d01", "evidence_id": "u22"},
+    {"id": "d05", "topic": "Publicación de los datos", "statement": "Publicar los datos crudos en tiempo real en las redes sociales del municipio", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u27"},
+    {"id": "d06", "topic": "Incorporación de un tesista", "statement": "Sumar un tesista de magíster para la mantención de las tres estaciones", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u31"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Configurar los equipos con medición cada quince minutos y dejar un protocolo escrito", "assignee": "Speaker 04", "deadline": "2026-10-15", "condition": null, "state": "final", "evidence_id": "u17"},
+    {"id": "t02", "description": "Pedir al colegio el permiso para instalar la estación en el techo", "assignee": "Speaker 02", "deadline": "2026-10-09", "condition": null, "state": "final", "evidence_id": "u23"},
+    {"id": "t03", "description": "Enviar a la profe Verónica el resumen de lo decidido", "assignee": "Speaker 03", "deadline": "2026-10-06", "condition": null, "state": "final", "evidence_id": "u33"}
+  ],
+  "topic_plan": [
+    {"topic": "Ubicación de las estaciones de monitoreo", "evidence_ids": ["u04", "u06", "u07", "u08", "u19", "u20", "u21", "u22", "u23", "u24"]},
+    {"topic": "Tipo de equipos de medición", "evidence_ids": ["u04", "u09", "u10", "u11", "u12", "u13", "u34"]},
+    {"topic": "Frecuencia de medición", "evidence_ids": ["u04", "u14", "u15", "u16", "u17"]},
+    {"topic": "Publicación de los datos", "evidence_ids": ["u05", "u25", "u26", "u27"]},
+    {"topic": "Incorporación de un tesista", "evidence_ids": ["u28", "u29", "u30", "u31"]}
+  ]
+}

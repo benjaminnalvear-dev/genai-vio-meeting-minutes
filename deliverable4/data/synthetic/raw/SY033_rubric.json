@@ -1,0 +1,27 @@
+{
+  "meeting_id": "SY033",
+  "evaluation_notes": [
+    "Cadena de tres tarifas (15 % parejo en u06 -> 20 % fin de semana en u14 -> 18 % diario cerrado en u35); u17 'por ahora no cerremos esto' no cierra nada y el estado lo fija u35. La contratación de garzones es final con condición (u21). El cierre del spa se descarta en u24 y u26 ('habría que ver') es vago.",
+    "u29 'queda fijado' (turnos de recepción) es final y u30 es la tarea asociada; el compromiso de u36 se resume en u37 y es una sola tarea; el paquete de la viña queda pendiente sin condición (u41)."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Tarifas de temporada alta", "statement": "Subir un quince por ciento parejo todas las habitaciones durante toda la temporada", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u06"},
+    {"id": "d02", "topic": "Tarifas de temporada alta", "statement": "Subir un veinte por ciento solo viernes y sábado, manteniendo la tarifa actual entre semana", "state": "superseded", "condition": null, "supersedes": "d01", "evidence_id": "u14"},
+    {"id": "d03", "topic": "Tarifas de temporada alta", "statement": "Subir un dieciocho por ciento todos los días de diciembre a febrero", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u35"},
+    {"id": "d04", "topic": "Contratación de garzones", "statement": "Contratar seis garzones temporales para el comedor de diciembre a febrero", "state": "final", "condition": "Si la ocupación proyectada supera el 85 %", "supersedes": null, "evidence_id": "u21"},
+    {"id": "d05", "topic": "Mantención del spa", "statement": "Cerrar el spa dos semanas en enero para cambiar las bombas de la piscina", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u24"},
+    {"id": "d06", "topic": "Turnos de recepción", "statement": "Organizar la recepción en tres turnos de ocho horas durante toda la temporada alta", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u29"},
+    {"id": "d07", "topic": "Paquete con la viña Los Robles", "statement": "Ofrecer a los huéspedes un paquete con tour y cena maridaje de viña Los Robles", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u41"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Armar la planilla de turnos de recepción con los nombres y enviarla al grupo", "assignee": "Speaker 04", "deadline": "2026-05-25", "condition": null, "state": "final", "evidence_id": "u30"},
+    {"id": "t02", "description": "Cargar las nuevas tarifas de temporada alta en el channel manager", "assignee": "Speaker 02", "deadline": "2026-05-21T10:00", "condition": null, "state": "final", "evidence_id": "u36"}
+  ],
+  "topic_plan": [
+    {"topic": "Tarifas de temporada alta", "evidence_ids": ["u05", "u06", "u07", "u08", "u10", "u11", "u12", "u13", "u14", "u15", "u16", "u17", "u32", "u33", "u34", "u35", "u36", "u37"]},
+    {"topic": "Contratación de garzones", "evidence_ids": ["u18", "u19", "u20", "u21"]},
+    {"topic": "Mantención del spa", "evidence_ids": ["u22", "u23", "u24", "u25", "u26"]},
+    {"topic": "Turnos de recepción", "evidence_ids": ["u27", "u28", "u29", "u30"]},
+    {"topic": "Paquete con la viña Los Robles", "evidence_ids": ["u39", "u40", "u41"]}
+  ]
+}

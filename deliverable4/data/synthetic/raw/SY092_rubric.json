@@ -1,0 +1,27 @@
+{
+  "meeting_id": "SY092",
+  "evaluation_notes": [
+    "HostaPro se propone en u07 y se reemplaza por ReservaFácil con 'queda fijado' en u14; el traspaso de reservas (u15) es una tarea y no altera la decisión. 'Habría que ver' (u10) es vago y no se registra. Booking queda pending con condición (la comisión).",
+    "La capacitación queda en 'por ahora no cerremos' (u24) y se cierra en u29; el envío del link se dice en u30 y se repite en u31, es una sola tarea. El anticipo y la planilla en paralelo son rechazos explícitos."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Software de reservas", "statement": "Contratar el sistema HostaPro a cuarenta y cinco dólares mensuales por sus funciones completas", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u07"},
+    {"id": "d02", "topic": "Software de reservas", "statement": "Contratar el sistema ReservaFácil en su plan de dieciocho mil pesos mensuales", "state": "final", "condition": null, "supersedes": "d01", "evidence_id": "u14"},
+    {"id": "d03", "topic": "Integración con Booking", "statement": "Conectar el sistema de reservas con Booking mediante su integración de canal", "state": "pending", "condition": "Hasta conocer la comisión que cobra Booking por la conexión", "supersedes": null, "evidence_id": "u19"},
+    {"id": "d04", "topic": "Pago anticipado", "statement": "Cobrar un treinta por ciento de anticipo al confirmar cada reserva", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u21"},
+    {"id": "d05", "topic": "Respaldo en planilla Excel", "statement": "Mantener la planilla Excel en paralelo durante el primer mes como respaldo", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u27"},
+    {"id": "d06", "topic": "Capacitación del personal", "statement": "Realizar la capacitación online el sábado 13 de junio a las diez de la mañana", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u29"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Crear la cuenta en ReservaFácil y traspasar las reservas del cuaderno al sistema", "assignee": "Speaker 03", "deadline": "2026-06-08", "condition": null, "state": "final", "evidence_id": "u15"},
+    {"id": "t02", "description": "Enviar el link de la videollamada para la capacitación", "assignee": "Speaker 03", "deadline": "2026-06-12", "condition": null, "state": "final", "evidence_id": "u30"},
+    {"id": "t03", "description": "Avisar a don Hernán del pago mensual del sistema para la contabilidad", "assignee": "Speaker 01", "deadline": null, "condition": null, "state": "final", "evidence_id": "u32"}
+  ],
+  "topic_plan": [
+    {"topic": "Software de reservas", "evidence_ids": ["u03", "u05", "u06", "u07", "u08", "u09", "u10", "u11", "u12", "u13", "u14", "u15"]},
+    {"topic": "Integración con Booking", "evidence_ids": ["u16", "u17", "u18", "u19"]},
+    {"topic": "Pago anticipado", "evidence_ids": ["u20", "u21", "u22"]},
+    {"topic": "Respaldo en planilla Excel", "evidence_ids": ["u25", "u26", "u27"]},
+    {"topic": "Capacitación del personal", "evidence_ids": ["u23", "u24", "u28", "u29", "u30", "u31"]}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "meeting_id": "SY067",
+  "evaluation_notes": [
+    "El CRM propio se descarta en u09. Pipedrive se plantea en u11 pero se deja abierto ('no lo amarremos todavía', u12-u13) y se cierra 17 turnos después en u30 como final con condición (prueba de catorce días). Migrar el historial completo se rechaza en u20; la nueva opción (u22) es final con supersedes null.",
+    "Tras el 'queda acordado' de la migración (u22) viene la tarea de limpiar la base. 'Habría que ver, después vemos eso' sobre el ERP (u24) no es decisión. La prueba de Pipedrive se compromete en u31 y se resume en u32: una sola tarea. La capacitación queda pending en u41."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Herramienta CRM", "statement": "Desarrollar un CRM propio a la medida con el equipo de TI", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u09"},
+    {"id": "d02", "topic": "Herramienta CRM", "statement": "Contratar Pipedrive en plan avanzado para los doce vendedores", "state": "final", "condition": "Si la prueba gratuita de catorce días sale bien", "supersedes": null, "evidence_id": "u30"},
+    {"id": "d03", "topic": "Migración de datos", "statement": "Migrar al CRM todo el historial de clientes desde 2015", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u20"},
+    {"id": "d04", "topic": "Migración de datos", "statement": "Migrar solo los clientes con compras en los últimos tres años y archivar el resto", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u22"},
+    {"id": "d05", "topic": "Fecha de salida en vivo", "statement": "Poner en marcha el CRM el lunes 5 de octubre y dejar las planillas para clientes nuevos", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u36"},
+    {"id": "d06", "topic": "Capacitación de vendedores", "statement": "Definir si la capacitación la hace el proveedor o un consultor externo", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u41"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Limpiar y deduplicar la base de clientes activos para la migración", "assignee": "Speaker 04", "deadline": "2026-09-18", "condition": null, "state": "final", "evidence_id": "u23"},
+    {"id": "t02", "description": "Activar la prueba gratuita de Pipedrive", "assignee": "Speaker 03", "deadline": "2026-09-09", "condition": null, "state": "final", "evidence_id": "u31"},
+    {"id": "t03", "description": "Armar la lista de usuarios con los correos de los vendedores", "assignee": "Speaker 05", "deadline": "2026-09-10", "condition": null, "state": "final", "evidence_id": "u33"},
+    {"id": "t04", "description": "Pedir cotización de capacitación al proveedor y a un consultor externo", "assignee": "Speaker 02", "deadline": "2026-09-15", "condition": null, "state": "final", "evidence_id": "u39"},
+    {"id": "t05", "description": "Contarle a Gonzalo lo acordado en la reunión", "assignee": "Speaker 01", "deadline": null, "condition": null, "state": "final", "evidence_id": "u43"}
+  ],
+  "topic_plan": [
+    {"topic": "Herramienta CRM", "evidence_ids": ["u07", "u08", "u09", "u10", "u11", "u12", "u13", "u28", "u29", "u30", "u31", "u32", "u33"]},
+    {"topic": "Migración de datos", "evidence_ids": ["u14", "u15", "u16", "u17", "u18", "u19", "u20", "u21", "u22", "u23"]},
+    {"topic": "Fecha de salida en vivo", "evidence_ids": ["u34", "u35", "u36", "u37"]},
+    {"topic": "Capacitación de vendedores", "evidence_ids": ["u38", "u39", "u41"]}
+  ]
+}

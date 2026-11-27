@@ -1,0 +1,24 @@
+{
+  "meeting_id": "SY064",
+  "evaluation_notes": [
+    "Cadena de criterio A→B→C: antigüedad (u06) → sorteo trimestral (u11) → rotación semanal (propuesta u29, cerrada u31). En u14 se dice 'por ahora no cerremos esto' y el tema se cierra en u31. Pasar los cupos de visita al personal se rechaza en u18.",
+    "Tras el 'queda acordado' del bicicletero (u23) viene la tarea de cotizar. 'Después vemos lo otro' sobre las motos (u25) no es decisión. La planilla de rotación se compromete en u33 y se repite en u34: una sola tarea."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Criterio de asignación de estacionamientos", "statement": "Asignar cupo fijo a los dieciocho trabajadores con más antigüedad en la empresa", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u06"},
+    {"id": "d02", "topic": "Criterio de asignación de estacionamientos", "statement": "Asignar los estacionamientos mediante un sorteo cada tres meses con cupo por todo el trimestre", "state": "superseded", "condition": null, "supersedes": "d01", "evidence_id": "u11"},
+    {"id": "d03", "topic": "Criterio de asignación de estacionamientos", "statement": "Asignar los cupos por rotación semanal según turno presencial, priorizando embarazadas y personas con discapacidad", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u31"},
+    {"id": "d04", "topic": "Estacionamientos de visitas", "statement": "Pasar los dos estacionamientos de visitas al uso del personal", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u18"},
+    {"id": "d05", "topic": "Bicicletero", "statement": "Instalar un bicicletero de diez cupos en el espacio junto a la portería", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u23"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Conseguir dos cotizaciones del bicicletero de diez cupos", "assignee": "Speaker 05", "deadline": "2026-06-09", "condition": null, "state": "final", "evidence_id": "u24"},
+    {"id": "t02", "description": "Hacer la planilla de rotación de estacionamientos con los turnos de junio", "assignee": "Speaker 02", "deadline": "2026-06-05", "condition": null, "state": "final", "evidence_id": "u33"},
+    {"id": "t03", "description": "Enviar el comunicado al personal explicando el sistema de rotación", "assignee": "Speaker 03", "deadline": "2026-06-08", "condition": "Cuando esté lista la planilla de rotación", "state": "final", "evidence_id": "u35"}
+  ],
+  "topic_plan": [
+    {"topic": "Criterio de asignación de estacionamientos", "evidence_ids": ["u02", "u04", "u06", "u07", "u08", "u09", "u11", "u12", "u13", "u14", "u27", "u28", "u29", "u30", "u31", "u32", "u33", "u34", "u35"]},
+    {"topic": "Estacionamientos de visitas", "evidence_ids": ["u15", "u16", "u17", "u18", "u19"]},
+    {"topic": "Bicicletero", "evidence_ids": ["u05", "u20", "u21", "u22", "u23", "u24"]}
+  ]
+}

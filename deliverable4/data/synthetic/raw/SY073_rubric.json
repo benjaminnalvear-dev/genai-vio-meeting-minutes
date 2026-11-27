@@ -1,0 +1,29 @@
+{
+  "meeting_id": "SY073",
+  "evaluation_notes": [
+    "La modalidad queda abierta en u14 ('por ahora no cerremos esto') y se cierra en u39 con la opción híbrida, que reemplaza la propuesta presencial de u11; u08 fija los módulos y u09 es la tarea derivada.",
+    "u41 ('después vemos lo otro, lo de las becas') es vago y no se registra; la pauta del proyecto se compromete en u33 y se repite en u43 (una sola tarea)."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Estructura de módulos", "statement": "Estructurar el diplomado en seis módulos de veinte horas, ciento veinte horas totales", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u08"},
+    {"id": "d02", "topic": "Modalidad del diplomado", "statement": "Dictar el diplomado de forma completamente presencial los sábados de nueve a trece horas", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u11"},
+    {"id": "d03", "topic": "Modalidad del diplomado", "statement": "Dictar el diplomado en modalidad híbrida: viernes online y sábado presencial cada quince días", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u39"},
+    {"id": "d04", "topic": "Módulo de Python", "statement": "Incluir un módulo introductorio de programación en Python en el plan de estudios", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u21"},
+    {"id": "d05", "topic": "Examen de admisión", "statement": "Exigir un examen de admisión como requisito de ingreso al diplomado", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u25"},
+    {"id": "d06", "topic": "Evaluación final", "statement": "Evaluar con un proyecto aplicado en grupos de tres, presentado ante comisión en la última sesión", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u32"},
+    {"id": "d07", "topic": "Arancel del diplomado", "statement": "Fijar el arancel del diplomado en un millón ochocientos mil pesos", "state": "pending", "condition": "Hasta tener la comparación con otros diplomados", "supersedes": null, "evidence_id": "u42"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Armar la malla con los seis módulos y subirla al Drive", "assignee": "Speaker 04", "deadline": "2026-05-26", "condition": null, "state": "final", "evidence_id": "u09"},
+    {"id": "t02", "description": "Explicar al profesor Ignacio el rechazo del módulo de Python", "assignee": "Speaker 01", "deadline": null, "condition": null, "state": "final", "evidence_id": "u21"},
+    {"id": "t03", "description": "Elaborar la pauta de evaluación del proyecto aplicado", "assignee": "Speaker 05", "deadline": "2026-05-29", "condition": null, "state": "final", "evidence_id": "u33"}
+  ],
+  "topic_plan": [
+    {"topic": "Estructura de módulos", "evidence_ids": ["u04", "u05", "u06", "u07", "u08", "u09", "u16"]},
+    {"topic": "Modalidad del diplomado", "evidence_ids": ["u10", "u11", "u12", "u13", "u14", "u16", "u34", "u35", "u36", "u37", "u38", "u39"]},
+    {"topic": "Módulo de Python", "evidence_ids": ["u18", "u19", "u20", "u21"]},
+    {"topic": "Examen de admisión", "evidence_ids": ["u22", "u23", "u24", "u25"]},
+    {"topic": "Evaluación final", "evidence_ids": ["u28", "u29", "u30", "u31", "u32", "u33", "u43"]},
+    {"topic": "Arancel del diplomado", "evidence_ids": ["u40", "u41", "u42"]}
+  ]
+}

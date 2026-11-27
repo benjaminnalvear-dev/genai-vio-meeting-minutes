@@ -1,0 +1,27 @@
+{
+  "meeting_id": "SY087",
+  "evaluation_notes": [
+    "Facturar el último día hábil del mes (u07) se reemplaza por facturar dentro de 48 horas del despacho, cerrado en u26; la cobranza externa se descarta en u23; los intereses por mora quedan pendientes en u30 sin condición, y 'lo de los proveedores morosos, después vemos' (u28) es vago.",
+    "u18 'queda acordado' el cambio a Factura Simple con condición de integración y u19 es la tarea de consultar a Andrés; la plantilla de cobranza se compromete en u27 y se resume en u36 (una sola tarea); las notas de crédito quedan abiertas en u12 ('por ahora no cerremos esto') y se cierran en u34."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Plazo de emisión de facturas", "statement": "Emitir todas las facturas juntas el último día hábil de cada mes", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u07"},
+    {"id": "d02", "topic": "Software de facturación", "statement": "Cambiar el software actual de facturación por Factura Simple", "state": "final", "condition": "Si Andrés confirma que se integra con el ERP", "supersedes": null, "evidence_id": "u18"},
+    {"id": "d03", "topic": "Cobranza externa", "statement": "Contratar una empresa externa de cobranza para los clientes morosos", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u23"},
+    {"id": "d04", "topic": "Plazo de emisión de facturas", "statement": "Emitir cada factura dentro de las 48 horas siguientes al despacho", "state": "final", "condition": null, "supersedes": "d01", "evidence_id": "u26"},
+    {"id": "d05", "topic": "Intereses por mora", "statement": "Cobrar intereses por mora a los clientes que paguen fuera de plazo", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u30"},
+    {"id": "d06", "topic": "Aprobación de notas de crédito", "statement": "Aprobar en ventas las notas de crédito hasta quinientos mil pesos y en finanzas las superiores", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u34"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Consultar a Andrés si Factura Simple se integra con el ERP", "assignee": "Speaker 03", "deadline": "2026-09-14", "condition": null, "state": "final", "evidence_id": "u19"},
+    {"id": "t02", "description": "Armar y enviar a todos una plantilla de correo de cobranza amable", "assignee": "Speaker 04", "deadline": "2026-09-16", "condition": null, "state": "final", "evidence_id": "u27"},
+    {"id": "t03", "description": "Avisar a los vendedores el nuevo esquema de aprobación de notas de crédito", "assignee": "Speaker 01", "deadline": "2026-09-15", "condition": null, "state": "final", "evidence_id": "u38"}
+  ],
+  "topic_plan": [
+    {"topic": "Plazo de emisión de facturas", "evidence_ids": ["u04", "u06", "u07", "u08", "u09", "u10", "u24", "u25", "u26"]},
+    {"topic": "Software de facturación", "evidence_ids": ["u14", "u15", "u16", "u17", "u18", "u19"]},
+    {"topic": "Cobranza externa", "evidence_ids": ["u20", "u21", "u22", "u23"]},
+    {"topic": "Intereses por mora", "evidence_ids": ["u29", "u30", "u31", "u32"]},
+    {"topic": "Aprobación de notas de crédito", "evidence_ids": ["u10", "u11", "u12", "u13", "u33", "u34", "u38"]}
+  ]
+}

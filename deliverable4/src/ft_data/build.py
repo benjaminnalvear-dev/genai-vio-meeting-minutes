@@ -70,6 +70,18 @@ def filter_by_length(examples: list[dict], count: Callable[[dict], int], max_len
     return kept, [e['id'] for e in dropped]
 
 
+def dedupe_transcripts(trs: dict) -> list[str]:
+    """IDs en orden, sin reuniones cuyo texto repite el de una anterior (train trae 20 escenarios
+    repetidos: TR01 = TR21 = TR41)."""
+    seen, keep = set(), []
+    for mid in sorted(trs):
+        key = tuple(u['text'] for u in trs[mid]['utterances'])
+        if key not in seen:
+            seen.add(key)
+            keep.append(mid)
+    return keep
+
+
 def load_synthetic(folder: Path) -> tuple[dict, dict, dict]:
     trs, rubs, invalid = {}, {}, {}
     for tp in sorted(Path(folder).glob('*_transcript.json')):
@@ -116,7 +128,8 @@ def build(zip_path: Path, synthetic: Path, rewrites_path: Path, out: Path,
 
     def row(mid, source):
         return {'id': mid, 'source': source, 'messages': trajectory(trs[mid], rubs[mid], system_text)}
-    train_rows = [row(m, 'train') for m in sorted(tr_train)] + \
+    train_ids = dedupe_transcripts(tr_train)
+    train_rows = [row(m, 'train') for m in train_ids] + \
                  [row(m, 'synthetic') for m in sy_ids if m not in eval_ids]
     eval_rows = [row(m, 'synthetic') for m in sorted(eval_ids)]
 
@@ -129,7 +142,8 @@ def build(zip_path: Path, synthetic: Path, rewrites_path: Path, out: Path,
     stats = {'system_prompt': SYSTEM_PROMPT, 'seed': seed, 'eval_frac': eval_frac,
              'train': _stats(train_rows, rubs), 'eval': _stats(eval_rows, rubs),
              'eval_ids': sorted(eval_ids), 'synthetic_invalid': invalid,
-             'statement_rewrites': len(rewrites)}
+             'statement_rewrites': len(rewrites),
+             'train_duplicates_dropped': sorted(set(tr_train) - set(train_ids))}
     used = {r['id']: trs[r['id']] for r in train_rows + eval_rows}
     sep = {'vs_test': separation_report(used, tr_test), 'vs_validation': separation_report(used, tr_val)}
     (out / 'stats.json').write_text(json.dumps(stats, ensure_ascii=False, indent=1), encoding='utf-8')

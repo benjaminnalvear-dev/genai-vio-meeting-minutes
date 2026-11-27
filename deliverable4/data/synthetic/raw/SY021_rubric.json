@@ -1,0 +1,26 @@
+{
+  "meeting_id": "SY021",
+  "evaluation_notes": [
+    "La fecha pasa por tres propuestas (martes 24 en u05, jueves 26 en u11, lunes 30 fijado en u27); 'queda fijado' en u27 va seguido de un compromiso de Speaker 03 (u28) que es tarea. El lugar se deja abierto en u09 ('por ahora no cerremos') y se cierra en u30.",
+    "'Habría que ver lo de los contratistas' (u17) y 'después vemos eso' (u18) son vagas y no se registran; el comunicado se dice en u20 y se resume en u21, es una sola tarea."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Fecha de la campaña de vacunación", "statement": "Realizar la vacunación contra la influenza el martes 24 de marzo", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u05"},
+    {"id": "d02", "topic": "Fecha de la campaña de vacunación", "statement": "Realizar la vacunación contra la influenza el jueves 26 de marzo", "state": "superseded", "condition": null, "supersedes": "d01", "evidence_id": "u11"},
+    {"id": "d03", "topic": "Fecha de la campaña de vacunación", "statement": "Realizar la vacunación contra la influenza el lunes 30 de marzo para los turnos A y B", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u27"},
+    {"id": "d04", "topic": "Lugar de la vacunación", "statement": "Vacunar en el casino de la planta entre las 8 y las 14 horas", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u30"},
+    {"id": "d05", "topic": "Proveedor de la vacunación", "statement": "Contratar un vacunatorio particular que cobra seis mil pesos por dosis", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u15"},
+    {"id": "d06", "topic": "Vacunación del turno de noche", "statement": "Definir cómo y cuándo se vacuna al turno C de noche", "state": "pending", "condition": "Hasta que la mutual confirme si puede enviar un equipo nocturno", "supersedes": null, "evidence_id": "u33"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Enviar el comunicado de inscripción por correo y por los grupos de WhatsApp de cada turno", "assignee": "Speaker 02", "deadline": "2026-03-23", "condition": null, "state": "final", "evidence_id": "u20"},
+    {"id": "t02", "description": "Confirmar a la mutual la fecha del lunes 30 y enviarle el listado de inscritos", "assignee": "Speaker 03", "deadline": "2026-03-27", "condition": null, "state": "final", "evidence_id": "u28"},
+    {"id": "t03", "description": "Consultar a la ejecutiva de la mutual si puede enviar un equipo para el turno de noche", "assignee": "Speaker 04", "deadline": "2026-03-19", "condition": null, "state": "final", "evidence_id": "u34"}
+  ],
+  "topic_plan": [
+    {"topic": "Fecha de la campaña de vacunación", "evidence_ids": ["u04", "u05", "u06", "u07", "u10", "u11", "u12", "u24", "u25", "u26", "u27", "u28"]},
+    {"topic": "Lugar de la vacunación", "evidence_ids": ["u08", "u09", "u29", "u30"]},
+    {"topic": "Proveedor de la vacunación", "evidence_ids": ["u14", "u15", "u16", "u23"]},
+    {"topic": "Vacunación del turno de noche", "evidence_ids": ["u31", "u32", "u33", "u34"]}
+  ]
+}

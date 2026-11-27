@@ -1,0 +1,28 @@
+{
+  "meeting_id": "SY063",
+  "evaluation_notes": [
+    "Mailchimp se propone en u07, se deja abierto con 'por ahora no cerremos esto' (u09) y 15 turnos después se reemplaza implícitamente por el CRM ('vamos con lo de Tomás', u27). Tras el 'queda fijado' del día de envío (u13) viene la tarea del calendario; el primer número es final con condición (u30).",
+    "'Habría que ver si alguien lo lee' (u34) no es decisión; la encuesta queda pending en u35. La nota de bienvenida se compromete en u20 y se resume en u21: es una sola tarea."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Herramienta de envío del boletín", "statement": "Enviar el boletín con el plan estándar de Mailchimp", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u07"},
+    {"id": "d02", "topic": "Herramienta de envío del boletín", "statement": "Enviar el boletín con el módulo de correos masivos del CRM que ya se paga", "state": "final", "condition": null, "supersedes": "d01", "evidence_id": "u27"},
+    {"id": "d03", "topic": "Día de envío del boletín", "statement": "Enviar el boletín el primer martes de cada mes a las diez de la mañana", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u13"},
+    {"id": "d04", "topic": "Contenido del boletín", "statement": "Incluir descuentos exclusivos para clientes en cada número del boletín", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u17"},
+    {"id": "d05", "topic": "Lanzamiento del primer número", "statement": "Lanzar el primer número del boletín el martes 2 de junio", "state": "final", "condition": "Si Camila entrega la plantilla antes del viernes 29", "supersedes": null, "evidence_id": "u30"},
+    {"id": "d06", "topic": "Encuesta de satisfacción", "statement": "Definir si se incluye una encuesta de satisfacción de dos preguntas en el boletín", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u35"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Armar y compartir el calendario de envíos del boletín hasta diciembre", "assignee": "Speaker 02", "deadline": "2026-05-22", "condition": null, "state": "final", "evidence_id": "u14"},
+    {"id": "t02", "description": "Redactar la nota de bienvenida del primer número", "assignee": "Speaker 04", "deadline": "2026-05-27", "condition": null, "state": "final", "evidence_id": "u20"},
+    {"id": "t03", "description": "Avisar a Camila el plazo de entrega de la plantilla", "assignee": "Speaker 01", "deadline": "2026-05-21", "condition": null, "state": "final", "evidence_id": "u32"},
+    {"id": "t04", "description": "Exportar la lista de clientes que aceptaron recibir correos", "assignee": "Speaker 03", "deadline": "2026-05-25", "condition": null, "state": "final", "evidence_id": "u36"}
+  ],
+  "topic_plan": [
+    {"topic": "Herramienta de envío del boletín", "evidence_ids": ["u04", "u06", "u07", "u08", "u09", "u24", "u25", "u26", "u27", "u28"]},
+    {"topic": "Día de envío del boletín", "evidence_ids": ["u10", "u11", "u12", "u13", "u14"]},
+    {"topic": "Contenido del boletín", "evidence_ids": ["u15", "u16", "u17", "u18", "u19", "u20", "u21"]},
+    {"topic": "Lanzamiento del primer número", "evidence_ids": ["u29", "u30", "u31", "u32"]},
+    {"topic": "Encuesta de satisfacción", "evidence_ids": ["u33", "u34", "u35"]}
+  ]
+}

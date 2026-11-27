@@ -1,0 +1,28 @@
+{
+  "meeting_id": "SY093",
+  "evaluation_notes": [
+    "La fecha es una cadena A → B → C: martes 1 (u04) → sábado 12 (u07) → sábado 26, cerrada en u37 con un cambio implícito ('mejor movámoslo'); antes queda en 'por ahora no cerremos' (u09), pero el estado es el del último turno. El aforo es final con condición y el viernes extendido es pending con condición.",
+    "'Queda acordado' el cóctel (u39) va seguido de la tarea de invitaciones (u40), que no cambia la decisión. La cotización de guardias se dice en u31 y se resume en u32: una sola tarea. 'Eso después lo vemos' y 'habría que ver' (u41-u42) son vagos."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Fecha de reapertura", "statement": "Reabrir el museo el martes 1 de septiembre, tras la entrega de las obras", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u04"},
+    {"id": "d02", "topic": "Fecha de reapertura", "statement": "Reabrir el museo el sábado 12 de septiembre, antes de las fiestas patrias", "state": "superseded", "condition": null, "supersedes": "d01", "evidence_id": "u07"},
+    {"id": "d03", "topic": "Fecha de reapertura", "statement": "Reabrir el museo el sábado 26 de septiembre, pasadas las fiestas patrias", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u37"},
+    {"id": "d04", "topic": "Aforo por sala", "statement": "Permitir un máximo de cuarenta personas simultáneas por sala en el ala norte", "state": "final", "condition": "Siempre que la mutual apruebe el plan de evacuación", "supersedes": null, "evidence_id": "u16"},
+    {"id": "d05", "topic": "Entrada liberada", "statement": "Ofrecer entrada liberada durante todo el primer mes desde la reapertura", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u23"},
+    {"id": "d06", "topic": "Horario extendido los viernes", "statement": "Abrir el museo hasta las nueve de la noche los días viernes", "state": "pending", "condition": "Hasta confirmar la dotación de guardias para la noche", "supersedes": null, "evidence_id": "u30"},
+    {"id": "d07", "topic": "Ceremonia de inauguración", "statement": "Realizar un cóctel inaugural con autoridades en el hall central el viernes 25 de septiembre", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u39"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Pedir a la empresa de seguridad una cotización por dos guardias nocturnos extra", "assignee": "Speaker 04", "deadline": "2026-08-21", "condition": null, "state": "final", "evidence_id": "u31"},
+    {"id": "t02", "description": "Armar la lista de invitados y enviar las invitaciones al cóctel inaugural", "assignee": "Speaker 05", "deadline": "2026-09-07", "condition": null, "state": "final", "evidence_id": "u40"},
+    {"id": "t03", "description": "Escribir a los colegios de la comuna para agendar visitas guiadas desde el 29 de septiembre", "assignee": "Speaker 03", "deadline": "2026-08-19", "condition": null, "state": "final", "evidence_id": "u43"}
+  ],
+  "topic_plan": [
+    {"topic": "Fecha de reapertura", "evidence_ids": ["u03", "u04", "u05", "u06", "u07", "u08", "u09", "u18", "u19", "u33", "u34", "u35", "u36", "u37", "u38"]},
+    {"topic": "Aforo por sala", "evidence_ids": ["u10", "u12", "u13", "u14", "u15", "u16", "u17"]},
+    {"topic": "Entrada liberada", "evidence_ids": ["u20", "u21", "u22", "u23"]},
+    {"topic": "Horario extendido los viernes", "evidence_ids": ["u27", "u28", "u29", "u30", "u31", "u32"]},
+    {"topic": "Ceremonia de inauguración", "evidence_ids": ["u39", "u40"]}
+  ]
+}

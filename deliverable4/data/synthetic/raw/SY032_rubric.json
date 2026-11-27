@@ -1,0 +1,24 @@
+{
+  "meeting_id": "SY032",
+  "evaluation_notes": [
+    "En u10 se dice 'por ahora no cerremos esto' sobre el escaneo interno, que se cierra en u23; DocuSur se descarta en u22, por lo que la opción interna es final sin supersedes. Drive queda rechazado en u28 y u29 ('habría que ver qué nos ofrece informática') es vago y no se registra.",
+    "u17 'queda acordado' (nomenclatura) es final y u18 es la tarea asociada; el compromiso de u24 se resume en u25 y es una sola tarea."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Modalidad del escaneo", "statement": "Externalizar el escaneo de los contratos a la empresa DocuSur por unos doce millones", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u22"},
+    {"id": "d02", "topic": "Modalidad del escaneo", "statement": "Escanear los contratos en la oficina con dos escáneres arrendados por cuatro meses", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u23"},
+    {"id": "d03", "topic": "Nomenclatura de los archivos", "statement": "Nombrar los archivos con RUT, año y tipo de documento, con correlativo para anexos", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u17"},
+    {"id": "d04", "topic": "Almacenamiento de los archivos digitales", "statement": "Guardar los PDF de los contratos en la carpeta compartida de Google Drive", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u28"},
+    {"id": "d05", "topic": "Destino de los originales en papel", "statement": "Destruir los contratos originales en papel una vez que estén escaneados", "state": "pending", "condition": "Hasta tener la opinión legal de Rocío", "supersedes": null, "evidence_id": "u31"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Armar un instructivo de una página con ejemplos de nomenclatura para los practicantes", "assignee": "Speaker 03", "deadline": "2026-04-09", "condition": null, "state": "final", "evidence_id": "u18"},
+    {"id": "t02", "description": "Firmar con el proveedor el arriendo de los dos escáneres", "assignee": "Speaker 02", "deadline": "2026-04-10", "condition": null, "state": "final", "evidence_id": "u24"}
+  ],
+  "topic_plan": [
+    {"topic": "Modalidad del escaneo", "evidence_ids": ["u04", "u05", "u06", "u07", "u08", "u09", "u10", "u11", "u21", "u22", "u23", "u24", "u25"]},
+    {"topic": "Nomenclatura de los archivos", "evidence_ids": ["u12", "u13", "u14", "u15", "u16", "u17", "u18"]},
+    {"topic": "Almacenamiento de los archivos digitales", "evidence_ids": ["u27", "u28", "u29"]},
+    {"topic": "Destino de los originales en papel", "evidence_ids": ["u30", "u31"]}
+  ]
+}

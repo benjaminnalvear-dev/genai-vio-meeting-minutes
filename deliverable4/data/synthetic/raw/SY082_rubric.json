@@ -1,0 +1,25 @@
+{
+  "meeting_id": "SY082",
+  "evaluation_notes": [
+    "El local de calle Prat (u05) queda abierto con 'por ahora no cerremos esto' (u08) y se reemplaza por el de avenida Matta, aprobado en u24 con la condición del crédito; las apps de delivery se descartan en u11 y 'después vemos lo otro de los uniformes' (u17) es vago.",
+    "u20 'queda acordado' el horario y u21 es la tarea de publicar el aviso; el flujo de caja se compromete en u25 y se resume en u27 (una sola tarea); el horno rotativo queda pendiente en u15 sin condición explícita."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Ubicación de la nueva sucursal", "statement": "Arrendar el local de calle Prat de sesenta metros por ochocientos mil pesos", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u05"},
+    {"id": "d02", "topic": "Ubicación de la nueva sucursal", "statement": "Arrendar el local de avenida Matta frente a la feria para la nueva sucursal", "state": "final", "condition": "Si el banco aprueba el crédito", "supersedes": "d01", "evidence_id": "u24"},
+    {"id": "d03", "topic": "Venta por aplicaciones de delivery", "statement": "Vender tortas y empanadas a través de las grandes aplicaciones de delivery", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u11"},
+    {"id": "d04", "topic": "Compra de horno rotativo", "statement": "Comprar un horno rotativo para abastecer la panadería y la nueva sucursal", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u15"},
+    {"id": "d05", "topic": "Horario de la sucursal", "statement": "Abrir la sucursal a las siete de lunes a sábado y cerrar los domingos", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u20"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Publicar el aviso para contratar dos personas para el turno de la mañana", "assignee": "Speaker 03", "deadline": "2026-04-10", "condition": null, "state": "final", "evidence_id": "u21"},
+    {"id": "t02", "description": "Armar con Javiera el flujo de caja para presentar al banco", "assignee": "Speaker 02", "deadline": "2026-04-09", "condition": null, "state": "final", "evidence_id": "u25"},
+    {"id": "t03", "description": "Llamar al corredor del local de avenida Matta", "assignee": "Speaker 01", "deadline": "2026-04-08", "condition": null, "state": "final", "evidence_id": "u27"}
+  ],
+  "topic_plan": [
+    {"topic": "Ubicación de la nueva sucursal", "evidence_ids": ["u03", "u04", "u05", "u06", "u07", "u08", "u22", "u23", "u24", "u26", "u27"]},
+    {"topic": "Venta por aplicaciones de delivery", "evidence_ids": ["u09", "u10", "u11", "u12"]},
+    {"topic": "Compra de horno rotativo", "evidence_ids": ["u13", "u14", "u15"]},
+    {"topic": "Horario de la sucursal", "evidence_ids": ["u18", "u19", "u20", "u21"]}
+  ]
+}

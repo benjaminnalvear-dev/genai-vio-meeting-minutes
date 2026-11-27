@@ -78,3 +78,12 @@ def test_overlong_dropped():
     exs = [{'id': 'a', 'text': 'x' * 5}, {'id': 'b', 'text': 'x' * 50}]
     kept, dropped = filter_by_length(exs, lambda e: len(e['text']), max_len=10)
     assert [e['id'] for e in kept] == ['a'] and dropped == ['b']
+
+
+def test_dedupe_identical_transcripts(train):
+    from ft_data.build import dedupe_transcripts
+    trs, _ = train
+    keep = dedupe_transcripts(trs)
+    assert 'TR01' in keep and 'TR21' not in keep and 'TR41' not in keep
+    texts = [tuple(u['text'] for u in trs[m]['utterances']) for m in keep]
+    assert len(texts) == len(set(texts))

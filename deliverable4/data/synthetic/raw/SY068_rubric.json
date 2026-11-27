@@ -1,0 +1,29 @@
+{
+  "meeting_id": "SY068",
+  "evaluation_notes": [
+    "Cadena de obra de apertura A→B→C: Hamlet (u06) → La Negra Ester, anotada como candidata (u10) → Casa de Barro (u29, cambio implícito 'mejor vamos con esa'). La fecha de estreno se deja 'en el aire por mientras' (u14) y se cierra en u38. Las matinés de los lunes se rechazan en u22; el ciclo infantil queda pending en u35.",
+    "Tras el 'queda fijado' de los precios (u18) viene la tarea de la ticketera. 'Habría que ver los derechos' (u12) y 'después vemos lo otro' sobre la cafetería (u24) no son decisiones. El contacto con la compañía se dice en u31 y se resume en u32: una sola tarea."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Obra de apertura de la temporada", "statement": "Abrir la temporada 2027 con un montaje de Hamlet", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u06"},
+    {"id": "d02", "topic": "Obra de apertura de la temporada", "statement": "Abrir la temporada 2027 con una reposición de La Negra Ester", "state": "superseded", "condition": null, "supersedes": "d01", "evidence_id": "u10"},
+    {"id": "d03", "topic": "Obra de apertura de la temporada", "statement": "Abrir la temporada 2027 con Casa de Barro de la compañía local", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u29"},
+    {"id": "d04", "topic": "Precio de las entradas", "statement": "Cobrar nueve mil la entrada general y cinco mil la reducida para estudiantes y adultos mayores", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u18"},
+    {"id": "d05", "topic": "Funciones escolares", "statement": "Programar matinés para colegios los días lunes", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u22"},
+    {"id": "d06", "topic": "Ciclo infantil de verano", "statement": "Definir el elenco y el presupuesto del ciclo infantil de verano", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u35"},
+    {"id": "d07", "topic": "Fecha de estreno de la temporada", "statement": "Estrenar la temporada 2027 el viernes 12 de marzo", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u38"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Actualizar los precios de las entradas en la ticketera", "assignee": "Speaker 03", "deadline": "2026-10-15", "condition": null, "state": "final", "evidence_id": "u19"},
+    {"id": "t02", "description": "Escribir a la compañía de Casa de Barro para confirmar disponibilidad en marzo", "assignee": "Speaker 02", "deadline": "2026-10-05", "condition": null, "state": "final", "evidence_id": "u31"},
+    {"id": "t03", "description": "Preparar el borrador del afiche de la temporada", "assignee": "Speaker 01", "deadline": null, "condition": "Cuando la compañía confirme su disponibilidad", "state": "final", "evidence_id": "u33"},
+    {"id": "t04", "description": "Avisar a Verónica por mensaje lo acordado en la reunión", "assignee": "Speaker 04", "deadline": null, "condition": null, "state": "final", "evidence_id": "u39"}
+  ],
+  "topic_plan": [
+    {"topic": "Obra de apertura de la temporada", "evidence_ids": ["u03", "u04", "u05", "u06", "u07", "u08", "u09", "u10", "u11", "u12", "u26", "u27", "u28", "u29", "u30", "u31", "u32", "u33"]},
+    {"topic": "Fecha de estreno de la temporada", "evidence_ids": ["u13", "u14", "u36", "u37", "u38"]},
+    {"topic": "Precio de las entradas", "evidence_ids": ["u15", "u16", "u17", "u18", "u19"]},
+    {"topic": "Funciones escolares", "evidence_ids": ["u20", "u21", "u22", "u23"]},
+    {"topic": "Ciclo infantil de verano", "evidence_ids": ["u34", "u35"]}
+  ]
+}

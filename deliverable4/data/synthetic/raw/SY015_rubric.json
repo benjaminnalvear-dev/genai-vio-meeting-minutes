@@ -1,0 +1,27 @@
+{
+  "meeting_id": "SY015",
+  "evaluation_notes": [
+    "La publicación diaria (u06) se reemplaza en u14 con un cambio implícito ('mejor tres a la semana'). El presupuesto en Meta se deja abierto en u32 ('por ahora no cerremos esto') y se cierra en u37. TikTok queda pendiente con condición (u35).",
+    "u25 'queda acordado' la promoción y u26 es una tarea relacionada. El calendario editorial se compromete en u16 y se repite en u17 (una tarea). u09 sobre las fotos de la carta es vago y no es decisión."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Frecuencia de publicaciones en Instagram", "statement": "Publicar en el feed de Instagram todos los días de la semana", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u06"},
+    {"id": "d02", "topic": "Frecuencia de publicaciones en Instagram", "statement": "Publicar tres veces por semana en el feed y subir historias todos los días", "state": "final", "condition": null, "supersedes": "d01", "evidence_id": "u14"},
+    {"id": "d03", "topic": "Contratación de influencers", "statement": "Contratar a una influencer de quinientos mil seguidores por un millón ochocientos por reel", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u20"},
+    {"id": "d04", "topic": "Promoción de aniversario", "statement": "Ofrecer dos por uno en pisco sour todos los jueves de agosto", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u25"},
+    {"id": "d05", "topic": "Presupuesto de publicidad pagada", "statement": "Invertir trescientos mil pesos mensuales en publicidad en Meta desde agosto", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u37"},
+    {"id": "d06", "topic": "Cuenta de TikTok", "statement": "Abrir una cuenta de TikTok del restaurante con contenido en video", "state": "pending", "condition": "Cuando haya una persona a cargo de grabar los videos", "supersedes": null, "evidence_id": "u35"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Preparar el calendario editorial de agosto con tres publicaciones semanales", "assignee": "Speaker 02", "deadline": "2026-07-15", "condition": null, "state": "final", "evidence_id": "u16"},
+    {"id": "t02", "description": "Diseñar las gráficas del post y las historias de la promoción de aniversario", "assignee": "Speaker 04", "deadline": "2026-07-13", "condition": null, "state": "final", "evidence_id": "u26"},
+    {"id": "t03", "description": "Configurar la campaña de publicidad pagada en Meta Ads", "assignee": "Speaker 03", "deadline": "2026-07-17", "condition": null, "state": "final", "evidence_id": "u38"}
+  ],
+  "topic_plan": [
+    {"topic": "Frecuencia de publicaciones en Instagram", "evidence_ids": ["u04", "u05", "u06", "u07", "u08", "u10", "u11", "u12", "u13", "u14", "u15", "u16", "u17", "u18"]},
+    {"topic": "Contratación de influencers", "evidence_ids": ["u19", "u20", "u21"]},
+    {"topic": "Promoción de aniversario", "evidence_ids": ["u22", "u23", "u24", "u25", "u26", "u27"]},
+    {"topic": "Presupuesto de publicidad pagada", "evidence_ids": ["u29", "u30", "u31", "u32", "u36", "u37", "u38"]},
+    {"topic": "Cuenta de TikTok", "evidence_ids": ["u33", "u34", "u35"]}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "meeting_id": "SY085",
+  "evaluation_notes": [
+    "La Plaza de Armas (u06) se reemplaza implícitamente por la explanada del estadio en u27 ('mejor movámoslo'); la venta de alcohol se rechaza en u20; el escenario queda pendiente con condición en u30, y 'lo de la seguridad hay que conversarlo en algún momento' (u22) es vago.",
+    "u10 'queda fijado' la fecha y u11 es la tarea de reservar toldos; la convocatoria se compromete en u23 y se resume en u39 (una sola tarea); la entrada queda abierta en u15 ('por ahora no cerremos esto') y se cierra en u38."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Lugar del festival", "statement": "Realizar el festival gastronómico en la Plaza de Armas por ser lo más céntrico", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u06"},
+    {"id": "d02", "topic": "Fecha del festival", "statement": "Realizar el festival el sábado 12 y domingo 13 de septiembre", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u10"},
+    {"id": "d03", "topic": "Venta de alcohol", "statement": "Permitir la venta de cerveza artesanal y vino en el festival", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u20"},
+    {"id": "d04", "topic": "Lugar del festival", "statement": "Trasladar el festival gastronómico a la explanada del estadio", "state": "final", "condition": null, "supersedes": "d01", "evidence_id": "u27"},
+    {"id": "d05", "topic": "Escenario para música en vivo", "statement": "Usar el escenario del municipio para la música en vivo en lugar de arrendar uno", "state": "pending", "condition": "Hasta que Francisca confirme si el municipio presta el escenario", "supersedes": null, "evidence_id": "u30"},
+    {"id": "d06", "topic": "Precio de la entrada", "statement": "Cobrar dos mil pesos de entrada a adultos y dejar gratis a menores de doce", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u38"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Reservar los toldos con el proveedor para el 12 y 13 de septiembre", "assignee": "Speaker 04", "deadline": "2026-07-09", "condition": null, "state": "final", "evidence_id": "u11"},
+    {"id": "t02", "description": "Avisar a los cerveceros que no habrá venta de alcohol", "assignee": "Speaker 05", "deadline": null, "condition": null, "state": "final", "evidence_id": "u21"},
+    {"id": "t03", "description": "Publicar la convocatoria a locatarios con las bases y el formulario", "assignee": "Speaker 02", "deadline": "2026-07-13", "condition": null, "state": "final", "evidence_id": "u23"},
+    {"id": "t04", "description": "Cotizar baños químicos para la explanada del estadio", "assignee": "Speaker 03", "deadline": "2026-07-10", "condition": null, "state": "final", "evidence_id": "u32"}
+  ],
+  "topic_plan": [
+    {"topic": "Lugar del festival", "evidence_ids": ["u06", "u07", "u08", "u24", "u25", "u26", "u27"]},
+    {"topic": "Fecha del festival", "evidence_ids": ["u08", "u09", "u10", "u11"]},
+    {"topic": "Venta de alcohol", "evidence_ids": ["u17", "u18", "u19", "u20", "u21", "u41"]},
+    {"topic": "Escenario para música en vivo", "evidence_ids": ["u28", "u29", "u30"]},
+    {"topic": "Precio de la entrada", "evidence_ids": ["u14", "u15", "u16", "u35", "u36", "u37", "u38"]}
+  ]
+}

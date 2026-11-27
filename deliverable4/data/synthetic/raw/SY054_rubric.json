@@ -1,0 +1,24 @@
+{
+  "meeting_id": "SY054",
+  "evaluation_notes": [
+    "Cadena de tres propuestas sobre el beneficio: descuento parejo (u05), puntos canjeables por productos (u12) y descuento en caja (u33); el canje se deja abierto en u15 ('por ahora no cerremos esto') y se cierra en u33.",
+    "'Queda acordado' el lanzamiento (u24) y los afiches son tarea dicha en u25 y repetida en u26; 'habría que ver' (u19) y 'después vemos eso' (u28) son vagos."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Mecanismo de beneficios del programa", "statement": "Dar un cinco por ciento de descuento en todas las compras a los inscritos", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u05"},
+    {"id": "d02", "topic": "Mecanismo de beneficios del programa", "statement": "Dar un punto por cada mil pesos canjeable por productos del catálogo", "state": "superseded", "condition": null, "supersedes": "d01", "evidence_id": "u12"},
+    {"id": "d03", "topic": "Mecanismo de beneficios del programa", "statement": "Canjear cada cien puntos por cinco mil pesos de descuento en caja, un punto por cada mil pesos", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u33"},
+    {"id": "d04", "topic": "Aplicación móvil de puntos", "statement": "Desarrollar una aplicación móvil para que los clientes consulten sus puntos", "state": "pending", "condition": "Hasta que Javiera envíe su propuesta con costos", "supersedes": null, "evidence_id": "u20"},
+    {"id": "d05", "topic": "Fecha de lanzamiento del programa", "statement": "Lanzar el programa de fidelización el miércoles 1 de julio en los tres locales", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u24"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Preparar los afiches y las tarjetas de inscripción para el mesón", "assignee": "Speaker 04", "deadline": "2026-06-24", "condition": null, "state": "final", "evidence_id": "u25"},
+    {"id": "t02", "description": "Pedir al proveedor del sistema de caja que configure los puntos", "assignee": "Speaker 03", "deadline": "2026-06-19", "condition": null, "state": "final", "evidence_id": "u35"},
+    {"id": "t03", "description": "Escribir a Javiera para apurar la propuesta de la aplicación", "assignee": "Speaker 01", "deadline": null, "condition": null, "state": "final", "evidence_id": "u36"}
+  ],
+  "topic_plan": [
+    {"topic": "Mecanismo de beneficios del programa", "evidence_ids": ["u04", "u05", "u06", "u08", "u09", "u10", "u11", "u12", "u13", "u14", "u15", "u16", "u29", "u30", "u31", "u32", "u33", "u34", "u35"]},
+    {"topic": "Aplicación móvil de puntos", "evidence_ids": ["u17", "u18", "u19", "u20", "u36"]},
+    {"topic": "Fecha de lanzamiento del programa", "evidence_ids": ["u21", "u22", "u23", "u24", "u25", "u26"]}
+  ]
+}

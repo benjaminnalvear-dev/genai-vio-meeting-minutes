@@ -1,0 +1,1202 @@
+{
+ "TR01/d01": {
+  "statement": "Realizar la capacitación interna como taller presencial, sujeto a la disponibilidad del relator externo.",
+  "topic": "Modalidad de la capacitación interna"
+ },
+ "TR01/d02": {
+  "statement": "Realizar la capacitación interna como taller híbrido, opción más acotada que reemplaza al taller presencial.",
+  "topic": "Modalidad de la capacitación interna"
+ },
+ "TR01/d03": {
+  "statement": "Utilizar una guía digital como material principal de la capacitación interna.",
+  "topic": "Materiales y espacio de la capacitación interna"
+ },
+ "TR01/d04": {
+  "statement": "Utilizar la sala de capacitación, cuya cotización cabe en el presupuesto, en lugar de la guía digital.",
+  "topic": "Materiales y espacio de la capacitación interna"
+ },
+ "TR01/d05": {
+  "statement": "Entregar materiales impresos en la capacitación interna, propuesta descartada por no considerarse necesaria.",
+  "topic": "Materiales impresos para la capacitación"
+ },
+ "TR01/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior de la capacitación, sin responsable ni fecha.",
+  "topic": "Medición posterior de la capacitación"
+ },
+ "TR02/d01": {
+  "statement": "Aplicar la encuesta por correo a los clientes, sujeto a la disponibilidad del proveedor de envíos.",
+  "topic": "Canal de envío de la encuesta a clientes"
+ },
+ "TR02/d02": {
+  "statement": "Aplicar la encuesta por correo y WhatsApp a los clientes, reemplazando la opción de solo correo.",
+  "topic": "Canal de envío de la encuesta a clientes"
+ },
+ "TR02/d03": {
+  "statement": "Construir la encuesta con preguntas cerradas con comentario opcional, como propuesta inicial de materiales.",
+  "topic": "Contenido y base de la encuesta a clientes"
+ },
+ "TR02/d04": {
+  "statement": "Trabajar con la base de clientes, que cabe en el presupuesto, en lugar de las preguntas cerradas.",
+  "topic": "Contenido y base de la encuesta a clientes"
+ },
+ "TR02/d05": {
+  "statement": "Incluir preguntas abiertas en la encuesta a clientes, propuesta descartada para esta etapa.",
+  "topic": "Preguntas abiertas en la encuesta"
+ },
+ "TR02/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del lanzamiento, sin responsable ni fecha.",
+  "topic": "Medición posterior de la encuesta a clientes"
+ },
+ "TR03/d01": {
+  "statement": "Realizar la bienvenida como jornada completa, sujeta a la disponibilidad de la empresa de catering.",
+  "topic": "Duración de la jornada de bienvenida"
+ },
+ "TR03/d02": {
+  "statement": "Organizar la bienvenida en un bloque de media jornada, opción más acotada que reemplaza la jornada completa.",
+  "topic": "Duración de la jornada de bienvenida"
+ },
+ "TR03/d03": {
+  "statement": "Ofrecer una colación simple como material inicial de la jornada de bienvenida.",
+  "topic": "Alimentación y lugar de la jornada de bienvenida"
+ },
+ "TR03/d04": {
+  "statement": "Realizar la jornada de bienvenida en el auditorio, cuya cotización cabe en el presupuesto.",
+  "topic": "Alimentación y lugar de la jornada de bienvenida"
+ },
+ "TR03/d05": {
+  "statement": "Contratar catering completo para la jornada de bienvenida, propuesta descartada por no considerarse necesaria.",
+  "topic": "Catering de la jornada de bienvenida"
+ },
+ "TR03/d06": {
+  "statement": "Definir una encuesta breve de resultados para medir la jornada de bienvenida, sin responsable ni fecha.",
+  "topic": "Medición posterior de la jornada de bienvenida"
+ },
+ "TR04/d01": {
+  "statement": "Construir el tablero en Excel, sujeto a la disponibilidad de la consultora externa.",
+  "topic": "Herramienta del tablero de indicadores"
+ },
+ "TR04/d02": {
+  "statement": "Implementar el tablero en Power BI, opción más acotada que reemplaza al tablero en Excel.",
+  "topic": "Herramienta del tablero de indicadores"
+ },
+ "TR04/d03": {
+  "statement": "Incluir los indicadores prioritarios como contenido inicial del tablero de indicadores.",
+  "topic": "Contenido e infraestructura del tablero de indicadores"
+ },
+ "TR04/d04": {
+  "statement": "Utilizar el servidor interno para el tablero, ya que su cotización cabe en el presupuesto.",
+  "topic": "Contenido e infraestructura del tablero de indicadores"
+ },
+ "TR04/d05": {
+  "statement": "Incluir todos los indicadores en el tablero, propuesta descartada para esta etapa.",
+  "topic": "Alcance de indicadores del tablero"
+ },
+ "TR04/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del tablero, sin responsable ni fecha.",
+  "topic": "Medición posterior del tablero de indicadores"
+ },
+ "TR05/d01": {
+  "statement": "Instalar puntos de reciclaje en todos los pisos, sujeto a la disponibilidad del proveedor de contenedores.",
+  "topic": "Cobertura de los puntos de reciclaje"
+ },
+ "TR05/d02": {
+  "statement": "Instalar puntos en los pisos principales, opción más acotada que reemplaza la cobertura de todos los pisos.",
+  "topic": "Cobertura de los puntos de reciclaje"
+ },
+ "TR05/d03": {
+  "statement": "Usar señalética reutilizable como material inicial de la campaña de reciclaje.",
+  "topic": "Señalética y almacenamiento de la campaña de reciclaje"
+ },
+ "TR05/d04": {
+  "statement": "Utilizar la bodega para la campaña de reciclaje, ya que su cotización cabe en el presupuesto.",
+  "topic": "Señalética y almacenamiento de la campaña de reciclaje"
+ },
+ "TR05/d05": {
+  "statement": "Imprimir afiches a color para la campaña de reciclaje, propuesta descartada por no considerarse necesaria.",
+  "topic": "Afiches de la campaña de reciclaje"
+ },
+ "TR05/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior de la campaña de reciclaje.",
+  "topic": "Medición posterior de la campaña de reciclaje"
+ },
+ "TR06/d01": {
+  "statement": "Hacer un rediseño completo del sitio web, sujeto a la disponibilidad de la agencia de diseño.",
+  "topic": "Alcance de la actualización del sitio web"
+ },
+ "TR06/d02": {
+  "statement": "Realizar una mejora de las páginas principales del sitio, reemplazando el rediseño completo.",
+  "topic": "Alcance de la actualización del sitio web"
+ },
+ "TR06/d03": {
+  "statement": "Usar un banco de imágenes autorizado como material inicial de la actualización del sitio.",
+  "topic": "Imágenes e infraestructura del sitio web"
+ },
+ "TR06/d04": {
+  "statement": "Utilizar el servidor web, cuya cotización cabe en el presupuesto, en lugar del banco de imágenes.",
+  "topic": "Imágenes e infraestructura del sitio web"
+ },
+ "TR06/d05": {
+  "statement": "Producir fotografías nuevas para el sitio web, propuesta descartada para esta etapa.",
+  "topic": "Fotografías nuevas para el sitio web"
+ },
+ "TR06/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior de la actualización del sitio web.",
+  "topic": "Medición posterior de la actualización del sitio"
+ },
+ "TR07/d01": {
+  "statement": "Realizar un inventario total en un día, sujeto a la disponibilidad de la empresa de etiquetas.",
+  "topic": "Modalidad del inventario"
+ },
+ "TR07/d02": {
+  "statement": "Realizar el inventario por secciones, opción más acotada que reemplaza el inventario total en un día.",
+  "topic": "Modalidad del inventario"
+ },
+ "TR07/d03": {
+  "statement": "Poner etiquetas solo para productos sin código como material inicial del inventario.",
+  "topic": "Etiquetado y lugar del inventario"
+ },
+ "TR07/d04": {
+  "statement": "Utilizar la bodega central para el inventario, ya que su cotización cabe en el presupuesto.",
+  "topic": "Etiquetado y lugar del inventario"
+ },
+ "TR07/d05": {
+  "statement": "Poner etiquetas nuevas para todos los productos, propuesta descartada por no considerarse necesaria.",
+  "topic": "Etiquetado de todos los productos"
+ },
+ "TR07/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del inventario, sin responsable ni fecha.",
+  "topic": "Medición posterior del inventario"
+ },
+ "TR08/d01": {
+  "statement": "Hacer un recorrido por toda la planta, sujeto a la disponibilidad del proveedor de regalos.",
+  "topic": "Recorrido de la visita de clientes"
+ },
+ "TR08/d02": {
+  "statement": "Hacer un recorrido por las áreas seguras, opción más acotada que reemplaza el recorrido completo.",
+  "topic": "Recorrido de la visita de clientes"
+ },
+ "TR08/d03": {
+  "statement": "Entregar folleto y muestra pequeña como material inicial de la visita de clientes.",
+  "topic": "Materiales y espacio de la visita de clientes"
+ },
+ "TR08/d04": {
+  "statement": "Utilizar la sala de reuniones para la visita de clientes, ya que cabe en el presupuesto.",
+  "topic": "Materiales y espacio de la visita de clientes"
+ },
+ "TR08/d05": {
+  "statement": "Entregar regalos corporativos grandes a los clientes, propuesta descartada por no considerarse necesaria.",
+  "topic": "Regalos para la visita de clientes"
+ },
+ "TR08/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior de la visita de clientes.",
+  "topic": "Medición posterior de la visita de clientes"
+ },
+ "TR09/d01": {
+  "statement": "Recibir las solicitudes mediante formulario por correo, sujeto a la disponibilidad del desarrollador externo.",
+  "topic": "Canal de ingreso de solicitudes"
+ },
+ "TR09/d02": {
+  "statement": "Implementar un formulario web con categorías, reemplazando la propuesta inicial de formulario por correo.",
+  "topic": "Canal de ingreso de solicitudes"
+ },
+ "TR09/d03": {
+  "statement": "Usar respuestas tipo revisadas como material inicial del proceso de solicitudes.",
+  "topic": "Respuestas y plataforma del proceso de solicitudes"
+ },
+ "TR09/d04": {
+  "statement": "Utilizar el portal interno para el proceso de solicitudes, ya que su cotización cabe en el presupuesto.",
+  "topic": "Respuestas y plataforma del proceso de solicitudes"
+ },
+ "TR09/d05": {
+  "statement": "Entregar una respuesta personalizada a cada consulta, propuesta descartada para esta etapa.",
+  "topic": "Respuesta a las consultas"
+ },
+ "TR09/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del proceso de solicitudes.",
+  "topic": "Medición posterior del proceso de solicitudes"
+ },
+ "TR10/d01": {
+  "statement": "Instalar un stand grande con dos módulos, sujeto a la disponibilidad del proveedor de stands.",
+  "topic": "Formato del stand en la feria universitaria"
+ },
+ "TR10/d02": {
+  "statement": "Instalar un stand estándar con una demostración, reemplazando el stand grande con dos módulos.",
+  "topic": "Formato del stand en la feria universitaria"
+ },
+ "TR10/d03": {
+  "statement": "Llevar 120 folletos y código QR como material inicial de la feria universitaria.",
+  "topic": "Materiales y recinto de la feria universitaria"
+ },
+ "TR10/d04": {
+  "statement": "Utilizar el recinto de la feria, cuya cotización cabe en el presupuesto, en lugar de los folletos.",
+  "topic": "Materiales y recinto de la feria universitaria"
+ },
+ "TR10/d05": {
+  "statement": "Imprimir 300 folletos para la feria universitaria, propuesta descartada por no considerarse necesaria.",
+  "topic": "Cantidad de folletos para la feria"
+ },
+ "TR10/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior de la feria universitaria.",
+  "topic": "Medición posterior de la feria universitaria"
+ },
+ "TR11/d01": {
+  "statement": "Aplicar teletrabajo cinco días en el piloto, sujeto a la disponibilidad del proveedor de equipos.",
+  "topic": "Frecuencia del teletrabajo en el piloto"
+ },
+ "TR11/d02": {
+  "statement": "Aplicar teletrabajo dos días por semana, opción más acotada que reemplaza los cinco días.",
+  "topic": "Frecuencia del teletrabajo en el piloto"
+ },
+ "TR11/d03": {
+  "statement": "Ofrecer préstamo de equipos disponibles como material inicial del piloto de teletrabajo.",
+  "topic": "Equipamiento del piloto de teletrabajo"
+ },
+ "TR11/d04": {
+  "statement": "Recurrir al área de TI para el piloto, ya que su cotización cabe en el presupuesto.",
+  "topic": "Equipamiento del piloto de teletrabajo"
+ },
+ "TR11/d05": {
+  "statement": "Realizar la compra de notebooks nuevos para el piloto, propuesta descartada por no considerarse necesaria.",
+  "topic": "Compra de equipos para el piloto"
+ },
+ "TR11/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del piloto de teletrabajo.",
+  "topic": "Medición posterior del piloto de teletrabajo"
+ },
+ "TR12/d01": {
+  "statement": "Realizar mentorías individuales semanales, sujetas a la disponibilidad del facilitador externo.",
+  "topic": "Formato de las mentorías"
+ },
+ "TR12/d02": {
+  "statement": "Realizar mentorías quincenales en grupos pequeños, reemplazando las mentorías individuales semanales.",
+  "topic": "Formato de las mentorías"
+ },
+ "TR12/d03": {
+  "statement": "Usar una guía digital compartida como material inicial del programa de mentorías.",
+  "topic": "Materiales y espacio del programa de mentorías"
+ },
+ "TR12/d04": {
+  "statement": "Utilizar la sala de reuniones para las mentorías, ya que su cotización cabe en el presupuesto.",
+  "topic": "Materiales y espacio del programa de mentorías"
+ },
+ "TR12/d05": {
+  "statement": "Entregar un manual impreso del programa de mentorías, propuesta descartada para esta etapa.",
+  "topic": "Manual impreso del programa de mentorías"
+ },
+ "TR12/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del programa de mentorías.",
+  "topic": "Medición posterior del programa de mentorías"
+ },
+ "TR13/d01": {
+  "statement": "Impartir una capacitación de ocho horas, sujeta a la disponibilidad del proveedor de seguridad.",
+  "topic": "Formato de la capacitación de seguridad"
+ },
+ "TR13/d02": {
+  "statement": "Impartir una capacitación de cuatro horas y práctica, reemplazando la capacitación de ocho horas.",
+  "topic": "Formato de la capacitación de seguridad"
+ },
+ "TR13/d03": {
+  "statement": "Reponer solo implementos vencidos como medida inicial de materiales del plan de seguridad.",
+  "topic": "Implementos y espacio del plan de seguridad"
+ },
+ "TR13/d04": {
+  "statement": "Utilizar el laboratorio para el plan de seguridad, ya que su cotización cabe en el presupuesto.",
+  "topic": "Implementos y espacio del plan de seguridad"
+ },
+ "TR13/d05": {
+  "statement": "Renovar todos los cascos del laboratorio, propuesta descartada por no considerarse necesaria.",
+  "topic": "Renovación de cascos de seguridad"
+ },
+ "TR13/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del plan de seguridad de laboratorio.",
+  "topic": "Medición posterior del plan de seguridad"
+ },
+ "TR14/d01": {
+  "statement": "Hacer un envío semanal del newsletter, sujeto a la disponibilidad de la diseñadora freelance.",
+  "topic": "Frecuencia de envío del newsletter"
+ },
+ "TR14/d02": {
+  "statement": "Hacer un envío mensual del newsletter, reemplazando la propuesta inicial de envío semanal.",
+  "topic": "Frecuencia de envío del newsletter"
+ },
+ "TR14/d03": {
+  "statement": "Incluir un resumen con enlaces como contenido inicial del newsletter.",
+  "topic": "Contenido y plataforma del newsletter"
+ },
+ "TR14/d04": {
+  "statement": "Utilizar la plataforma de correo para el newsletter, ya que su cotización cabe en el presupuesto.",
+  "topic": "Contenido y plataforma del newsletter"
+ },
+ "TR14/d05": {
+  "statement": "Publicar artículos extensos en el newsletter, propuesta descartada por no considerarse necesaria.",
+  "topic": "Extensión de los artículos del newsletter"
+ },
+ "TR14/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del newsletter mensual.",
+  "topic": "Medición posterior del newsletter"
+ },
+ "TR15/d01": {
+  "statement": "Ofrecer soporte telefónico 24 horas, sujeto a la disponibilidad del proveedor de software.",
+  "topic": "Modalidad del canal de soporte"
+ },
+ "TR15/d02": {
+  "statement": "Ofrecer soporte por correo en horario hábil, reemplazando el soporte telefónico 24 horas.",
+  "topic": "Modalidad del canal de soporte"
+ },
+ "TR15/d03": {
+  "statement": "Usar la herramienta ya licenciada como recurso inicial del canal de soporte.",
+  "topic": "Herramienta y gestión del canal de soporte"
+ },
+ "TR15/d04": {
+  "statement": "Utilizar la mesa de ayuda para el canal de soporte, ya que su cotización cabe en el presupuesto.",
+  "topic": "Herramienta y gestión del canal de soporte"
+ },
+ "TR15/d05": {
+  "statement": "Contratar software premium para el canal de soporte, propuesta descartada para esta etapa.",
+  "topic": "Software del canal de soporte"
+ },
+ "TR15/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del canal de soporte.",
+  "topic": "Medición posterior del canal de soporte"
+ },
+ "TR16/d01": {
+  "statement": "Realizar un taller presencial largo, sujeto a la disponibilidad del relator de bienestar.",
+  "topic": "Formato del taller de bienestar"
+ },
+ "TR16/d02": {
+  "statement": "Realizar dos sesiones breves híbridas, reemplazando la propuesta inicial de taller presencial largo.",
+  "topic": "Formato del taller de bienestar"
+ },
+ "TR16/d03": {
+  "statement": "Usar material digital como recurso inicial del taller de bienestar.",
+  "topic": "Materiales y espacio del taller de bienestar"
+ },
+ "TR16/d04": {
+  "statement": "Utilizar la sala multiuso para el taller de bienestar, ya que su cotización cabe en el presupuesto.",
+  "topic": "Materiales y espacio del taller de bienestar"
+ },
+ "TR16/d05": {
+  "statement": "Entregar kits individuales en el taller de bienestar, propuesta descartada por no considerarse necesaria.",
+  "topic": "Kits individuales del taller de bienestar"
+ },
+ "TR16/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del taller de bienestar.",
+  "topic": "Medición posterior del taller de bienestar"
+ },
+ "TR17/d01": {
+  "statement": "Reemplazar toda la señalética existente, sujeto a la disponibilidad de la imprenta local.",
+  "topic": "Alcance de la renovación de señalética"
+ },
+ "TR17/d02": {
+  "statement": "Reemplazar la señalética deteriorada, opción más acotada que sustituye el reemplazo total.",
+  "topic": "Alcance de la renovación de señalética"
+ },
+ "TR17/d03": {
+  "statement": "Usar vinilos resistentes como material inicial de la renovación de señalética.",
+  "topic": "Materiales y lugar de la renovación de señalética"
+ },
+ "TR17/d04": {
+  "statement": "Aprobar el edificio central para la renovación de señalética, ya que su cotización cabe en el presupuesto.",
+  "topic": "Materiales y lugar de la renovación de señalética"
+ },
+ "TR17/d05": {
+  "statement": "Instalar letreros acrílicos en la renovación de señalética, propuesta descartada para esta etapa.",
+  "topic": "Letreros acrílicos para la señalética"
+ },
+ "TR17/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior de la renovación de señalética.",
+  "topic": "Medición posterior de la renovación de señalética"
+ },
+ "TR18/d01": {
+  "statement": "Publicar en todas las plataformas, sujeto a la disponibilidad de la agencia de reclutamiento.",
+  "topic": "Canales de publicación del reclutamiento"
+ },
+ "TR18/d02": {
+  "statement": "Publicar en tres plataformas prioritarias, opción más acotada que reemplaza publicar en todas las plataformas.",
+  "topic": "Canales de publicación del reclutamiento"
+ },
+ "TR18/d03": {
+  "statement": "Usar piezas gráficas reutilizables como material inicial del plan de reclutamiento.",
+  "topic": "Piezas gráficas y gestión del reclutamiento"
+ },
+ "TR18/d04": {
+  "statement": "Aprobar la opción del área de personas para el reclutamiento, ya que cabe en el presupuesto.",
+  "topic": "Piezas gráficas y gestión del reclutamiento"
+ },
+ "TR18/d05": {
+  "statement": "Producir un video institucional para el reclutamiento, propuesta descartada por no considerarse necesaria.",
+  "topic": "Video institucional para el reclutamiento"
+ },
+ "TR18/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del plan de reclutamiento.",
+  "topic": "Medición posterior del plan de reclutamiento"
+ },
+ "TR19/d01": {
+  "statement": "Aprobar todas las compras por correo, sujeto a la disponibilidad del proveedor de software.",
+  "topic": "Mecanismo de aprobación de compras"
+ },
+ "TR19/d02": {
+  "statement": "Usar formulario con aprobación para las compras, reemplazando la aprobación de todas por correo.",
+  "topic": "Mecanismo de aprobación de compras"
+ },
+ "TR19/d03": {
+  "statement": "Emitir un reporte semanal como material inicial del control de gastos del área.",
+  "topic": "Reportes y sistema de control de gastos"
+ },
+ "TR19/d04": {
+  "statement": "Utilizar el sistema interno para el control de gastos, ya que su cotización cabe en el presupuesto.",
+  "topic": "Reportes y sistema de control de gastos"
+ },
+ "TR19/d05": {
+  "statement": "Emitir un reporte diario de gastos, propuesta descartada por no considerarse necesaria.",
+  "topic": "Frecuencia del reporte de gastos"
+ },
+ "TR19/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del control de gastos.",
+  "topic": "Medición posterior del control de gastos"
+ },
+ "TR20/d01": {
+  "statement": "Organizar una competencia de dos días, sujeta a la disponibilidad del proveedor de eventos.",
+  "topic": "Formato de la jornada de innovación"
+ },
+ "TR20/d02": {
+  "statement": "Organizar un desafío de una tarde, reemplazando la propuesta inicial de competencia de dos días.",
+  "topic": "Formato de la jornada de innovación"
+ },
+ "TR20/d03": {
+  "statement": "Ofrecer reconocimiento y difusión como propuesta inicial de materiales para la jornada de innovación.",
+  "topic": "Reconocimiento y lugar de la jornada de innovación"
+ },
+ "TR20/d04": {
+  "statement": "Realizar la jornada de innovación en el auditorio, cuya cotización cabe en el presupuesto.",
+  "topic": "Reconocimiento y lugar de la jornada de innovación"
+ },
+ "TR20/d05": {
+  "statement": "Entregar premios en dinero en la jornada de innovación, propuesta descartada para esta etapa.",
+  "topic": "Premios de la jornada de innovación"
+ },
+ "TR20/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior de la jornada de innovación.",
+  "topic": "Medición posterior de la jornada de innovación"
+ },
+ "TR21/d01": {
+  "statement": "Realizar la capacitación interna como taller presencial, sujeto a la disponibilidad del relator externo.",
+  "topic": "Modalidad de la capacitación interna"
+ },
+ "TR21/d02": {
+  "statement": "Realizar la capacitación interna como taller híbrido, opción más acotada que reemplaza al taller presencial.",
+  "topic": "Modalidad de la capacitación interna"
+ },
+ "TR21/d03": {
+  "statement": "Utilizar una guía digital como material principal de la capacitación interna.",
+  "topic": "Materiales y espacio de la capacitación interna"
+ },
+ "TR21/d04": {
+  "statement": "Utilizar la sala de capacitación, cuya cotización cabe en el presupuesto, en lugar de la guía digital.",
+  "topic": "Materiales y espacio de la capacitación interna"
+ },
+ "TR21/d05": {
+  "statement": "Entregar materiales impresos en la capacitación interna, propuesta descartada por no considerarse necesaria.",
+  "topic": "Materiales impresos para la capacitación"
+ },
+ "TR21/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior de la capacitación, sin responsable ni fecha.",
+  "topic": "Medición posterior de la capacitación"
+ },
+ "TR22/d01": {
+  "statement": "Aplicar la encuesta por correo a los clientes, sujeto a la disponibilidad del proveedor de envíos.",
+  "topic": "Canal de envío de la encuesta a clientes"
+ },
+ "TR22/d02": {
+  "statement": "Aplicar la encuesta por correo y WhatsApp a los clientes, reemplazando la opción de solo correo.",
+  "topic": "Canal de envío de la encuesta a clientes"
+ },
+ "TR22/d03": {
+  "statement": "Construir la encuesta con preguntas cerradas con comentario opcional, como propuesta inicial de materiales.",
+  "topic": "Contenido y base de la encuesta a clientes"
+ },
+ "TR22/d04": {
+  "statement": "Trabajar con la base de clientes, que cabe en el presupuesto, en lugar de las preguntas cerradas.",
+  "topic": "Contenido y base de la encuesta a clientes"
+ },
+ "TR22/d05": {
+  "statement": "Incluir preguntas abiertas en la encuesta a clientes, propuesta descartada para esta etapa.",
+  "topic": "Preguntas abiertas en la encuesta"
+ },
+ "TR22/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del lanzamiento, sin responsable ni fecha.",
+  "topic": "Medición posterior de la encuesta a clientes"
+ },
+ "TR23/d01": {
+  "statement": "Realizar la bienvenida como jornada completa, sujeta a la disponibilidad de la empresa de catering.",
+  "topic": "Duración de la jornada de bienvenida"
+ },
+ "TR23/d02": {
+  "statement": "Organizar la bienvenida en un bloque de media jornada, opción más acotada que reemplaza la jornada completa.",
+  "topic": "Duración de la jornada de bienvenida"
+ },
+ "TR23/d03": {
+  "statement": "Ofrecer una colación simple como material inicial de la jornada de bienvenida.",
+  "topic": "Alimentación y lugar de la jornada de bienvenida"
+ },
+ "TR23/d04": {
+  "statement": "Realizar la jornada de bienvenida en el auditorio, cuya cotización cabe en el presupuesto.",
+  "topic": "Alimentación y lugar de la jornada de bienvenida"
+ },
+ "TR23/d05": {
+  "statement": "Contratar catering completo para la jornada de bienvenida, propuesta descartada por no considerarse necesaria.",
+  "topic": "Catering de la jornada de bienvenida"
+ },
+ "TR23/d06": {
+  "statement": "Definir una encuesta breve de resultados para medir la jornada de bienvenida, sin responsable ni fecha.",
+  "topic": "Medición posterior de la jornada de bienvenida"
+ },
+ "TR24/d01": {
+  "statement": "Construir el tablero en Excel, sujeto a la disponibilidad de la consultora externa.",
+  "topic": "Herramienta del tablero de indicadores"
+ },
+ "TR24/d02": {
+  "statement": "Implementar el tablero en Power BI, opción más acotada que reemplaza al tablero en Excel.",
+  "topic": "Herramienta del tablero de indicadores"
+ },
+ "TR24/d03": {
+  "statement": "Incluir los indicadores prioritarios como contenido inicial del tablero de indicadores.",
+  "topic": "Contenido e infraestructura del tablero de indicadores"
+ },
+ "TR24/d04": {
+  "statement": "Utilizar el servidor interno para el tablero, ya que su cotización cabe en el presupuesto.",
+  "topic": "Contenido e infraestructura del tablero de indicadores"
+ },
+ "TR24/d05": {
+  "statement": "Incluir todos los indicadores en el tablero, propuesta descartada para esta etapa.",
+  "topic": "Alcance de indicadores del tablero"
+ },
+ "TR24/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del tablero, sin responsable ni fecha.",
+  "topic": "Medición posterior del tablero de indicadores"
+ },
+ "TR25/d01": {
+  "statement": "Instalar puntos de reciclaje en todos los pisos, sujeto a la disponibilidad del proveedor de contenedores.",
+  "topic": "Cobertura de los puntos de reciclaje"
+ },
+ "TR25/d02": {
+  "statement": "Instalar puntos en los pisos principales, opción más acotada que reemplaza la cobertura de todos los pisos.",
+  "topic": "Cobertura de los puntos de reciclaje"
+ },
+ "TR25/d03": {
+  "statement": "Usar señalética reutilizable como material inicial de la campaña de reciclaje.",
+  "topic": "Señalética y almacenamiento de la campaña de reciclaje"
+ },
+ "TR25/d04": {
+  "statement": "Utilizar la bodega para la campaña de reciclaje, ya que su cotización cabe en el presupuesto.",
+  "topic": "Señalética y almacenamiento de la campaña de reciclaje"
+ },
+ "TR25/d05": {
+  "statement": "Imprimir afiches a color para la campaña de reciclaje, propuesta descartada por no considerarse necesaria.",
+  "topic": "Afiches de la campaña de reciclaje"
+ },
+ "TR25/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior de la campaña de reciclaje.",
+  "topic": "Medición posterior de la campaña de reciclaje"
+ },
+ "TR26/d01": {
+  "statement": "Hacer un rediseño completo del sitio web, sujeto a la disponibilidad de la agencia de diseño.",
+  "topic": "Alcance de la actualización del sitio web"
+ },
+ "TR26/d02": {
+  "statement": "Realizar una mejora de las páginas principales del sitio, reemplazando el rediseño completo.",
+  "topic": "Alcance de la actualización del sitio web"
+ },
+ "TR26/d03": {
+  "statement": "Usar un banco de imágenes autorizado como material inicial de la actualización del sitio.",
+  "topic": "Imágenes e infraestructura del sitio web"
+ },
+ "TR26/d04": {
+  "statement": "Utilizar el servidor web, cuya cotización cabe en el presupuesto, en lugar del banco de imágenes.",
+  "topic": "Imágenes e infraestructura del sitio web"
+ },
+ "TR26/d05": {
+  "statement": "Producir fotografías nuevas para el sitio web, propuesta descartada para esta etapa.",
+  "topic": "Fotografías nuevas para el sitio web"
+ },
+ "TR26/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior de la actualización del sitio web.",
+  "topic": "Medición posterior de la actualización del sitio"
+ },
+ "TR27/d01": {
+  "statement": "Realizar un inventario total en un día, sujeto a la disponibilidad de la empresa de etiquetas.",
+  "topic": "Modalidad del inventario"
+ },
+ "TR27/d02": {
+  "statement": "Realizar el inventario por secciones, opción más acotada que reemplaza el inventario total en un día.",
+  "topic": "Modalidad del inventario"
+ },
+ "TR27/d03": {
+  "statement": "Poner etiquetas solo para productos sin código como material inicial del inventario.",
+  "topic": "Etiquetado y lugar del inventario"
+ },
+ "TR27/d04": {
+  "statement": "Utilizar la bodega central para el inventario, ya que su cotización cabe en el presupuesto.",
+  "topic": "Etiquetado y lugar del inventario"
+ },
+ "TR27/d05": {
+  "statement": "Poner etiquetas nuevas para todos los productos, propuesta descartada por no considerarse necesaria.",
+  "topic": "Etiquetado de todos los productos"
+ },
+ "TR27/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del inventario, sin responsable ni fecha.",
+  "topic": "Medición posterior del inventario"
+ },
+ "TR28/d01": {
+  "statement": "Hacer un recorrido por toda la planta, sujeto a la disponibilidad del proveedor de regalos.",
+  "topic": "Recorrido de la visita de clientes"
+ },
+ "TR28/d02": {
+  "statement": "Hacer un recorrido por las áreas seguras, opción más acotada que reemplaza el recorrido completo.",
+  "topic": "Recorrido de la visita de clientes"
+ },
+ "TR28/d03": {
+  "statement": "Entregar folleto y muestra pequeña como material inicial de la visita de clientes.",
+  "topic": "Materiales y espacio de la visita de clientes"
+ },
+ "TR28/d04": {
+  "statement": "Utilizar la sala de reuniones para la visita de clientes, ya que cabe en el presupuesto.",
+  "topic": "Materiales y espacio de la visita de clientes"
+ },
+ "TR28/d05": {
+  "statement": "Entregar regalos corporativos grandes a los clientes, propuesta descartada por no considerarse necesaria.",
+  "topic": "Regalos para la visita de clientes"
+ },
+ "TR28/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior de la visita de clientes.",
+  "topic": "Medición posterior de la visita de clientes"
+ },
+ "TR29/d01": {
+  "statement": "Recibir las solicitudes mediante formulario por correo, sujeto a la disponibilidad del desarrollador externo.",
+  "topic": "Canal de ingreso de solicitudes"
+ },
+ "TR29/d02": {
+  "statement": "Implementar un formulario web con categorías, reemplazando la propuesta inicial de formulario por correo.",
+  "topic": "Canal de ingreso de solicitudes"
+ },
+ "TR29/d03": {
+  "statement": "Usar respuestas tipo revisadas como material inicial del proceso de solicitudes.",
+  "topic": "Respuestas y plataforma del proceso de solicitudes"
+ },
+ "TR29/d04": {
+  "statement": "Utilizar el portal interno para el proceso de solicitudes, ya que su cotización cabe en el presupuesto.",
+  "topic": "Respuestas y plataforma del proceso de solicitudes"
+ },
+ "TR29/d05": {
+  "statement": "Entregar una respuesta personalizada a cada consulta, propuesta descartada para esta etapa.",
+  "topic": "Respuesta a las consultas"
+ },
+ "TR29/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del proceso de solicitudes.",
+  "topic": "Medición posterior del proceso de solicitudes"
+ },
+ "TR30/d01": {
+  "statement": "Instalar un stand grande con dos módulos, sujeto a la disponibilidad del proveedor de stands.",
+  "topic": "Formato del stand en la feria universitaria"
+ },
+ "TR30/d02": {
+  "statement": "Instalar un stand estándar con una demostración, reemplazando el stand grande con dos módulos.",
+  "topic": "Formato del stand en la feria universitaria"
+ },
+ "TR30/d03": {
+  "statement": "Llevar 120 folletos y código QR como material inicial de la feria universitaria.",
+  "topic": "Materiales y recinto de la feria universitaria"
+ },
+ "TR30/d04": {
+  "statement": "Utilizar el recinto de la feria, cuya cotización cabe en el presupuesto, en lugar de los folletos.",
+  "topic": "Materiales y recinto de la feria universitaria"
+ },
+ "TR30/d05": {
+  "statement": "Imprimir 300 folletos para la feria universitaria, propuesta descartada por no considerarse necesaria.",
+  "topic": "Cantidad de folletos para la feria"
+ },
+ "TR30/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior de la feria universitaria.",
+  "topic": "Medición posterior de la feria universitaria"
+ },
+ "TR31/d01": {
+  "statement": "Aplicar teletrabajo cinco días en el piloto, sujeto a la disponibilidad del proveedor de equipos.",
+  "topic": "Frecuencia del teletrabajo en el piloto"
+ },
+ "TR31/d02": {
+  "statement": "Aplicar teletrabajo dos días por semana, opción más acotada que reemplaza los cinco días.",
+  "topic": "Frecuencia del teletrabajo en el piloto"
+ },
+ "TR31/d03": {
+  "statement": "Ofrecer préstamo de equipos disponibles como material inicial del piloto de teletrabajo.",
+  "topic": "Equipamiento del piloto de teletrabajo"
+ },
+ "TR31/d04": {
+  "statement": "Recurrir al área de TI para el piloto, ya que su cotización cabe en el presupuesto.",
+  "topic": "Equipamiento del piloto de teletrabajo"
+ },
+ "TR31/d05": {
+  "statement": "Realizar la compra de notebooks nuevos para el piloto, propuesta descartada por no considerarse necesaria.",
+  "topic": "Compra de equipos para el piloto"
+ },
+ "TR31/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del piloto de teletrabajo.",
+  "topic": "Medición posterior del piloto de teletrabajo"
+ },
+ "TR32/d01": {
+  "statement": "Realizar mentorías individuales semanales, sujetas a la disponibilidad del facilitador externo.",
+  "topic": "Formato de las mentorías"
+ },
+ "TR32/d02": {
+  "statement": "Realizar mentorías quincenales en grupos pequeños, reemplazando las mentorías individuales semanales.",
+  "topic": "Formato de las mentorías"
+ },
+ "TR32/d03": {
+  "statement": "Usar una guía digital compartida como material inicial del programa de mentorías.",
+  "topic": "Materiales y espacio del programa de mentorías"
+ },
+ "TR32/d04": {
+  "statement": "Utilizar la sala de reuniones para las mentorías, ya que su cotización cabe en el presupuesto.",
+  "topic": "Materiales y espacio del programa de mentorías"
+ },
+ "TR32/d05": {
+  "statement": "Entregar un manual impreso del programa de mentorías, propuesta descartada para esta etapa.",
+  "topic": "Manual impreso del programa de mentorías"
+ },
+ "TR32/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del programa de mentorías.",
+  "topic": "Medición posterior del programa de mentorías"
+ },
+ "TR33/d01": {
+  "statement": "Impartir una capacitación de ocho horas, sujeta a la disponibilidad del proveedor de seguridad.",
+  "topic": "Formato de la capacitación de seguridad"
+ },
+ "TR33/d02": {
+  "statement": "Impartir una capacitación de cuatro horas y práctica, reemplazando la capacitación de ocho horas.",
+  "topic": "Formato de la capacitación de seguridad"
+ },
+ "TR33/d03": {
+  "statement": "Reponer solo implementos vencidos como medida inicial de materiales del plan de seguridad.",
+  "topic": "Implementos y espacio del plan de seguridad"
+ },
+ "TR33/d04": {
+  "statement": "Utilizar el laboratorio para el plan de seguridad, ya que su cotización cabe en el presupuesto.",
+  "topic": "Implementos y espacio del plan de seguridad"
+ },
+ "TR33/d05": {
+  "statement": "Renovar todos los cascos del laboratorio, propuesta descartada por no considerarse necesaria.",
+  "topic": "Renovación de cascos de seguridad"
+ },
+ "TR33/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del plan de seguridad de laboratorio.",
+  "topic": "Medición posterior del plan de seguridad"
+ },
+ "TR34/d01": {
+  "statement": "Hacer un envío semanal del newsletter, sujeto a la disponibilidad de la diseñadora freelance.",
+  "topic": "Frecuencia de envío del newsletter"
+ },
+ "TR34/d02": {
+  "statement": "Hacer un envío mensual del newsletter, reemplazando la propuesta inicial de envío semanal.",
+  "topic": "Frecuencia de envío del newsletter"
+ },
+ "TR34/d03": {
+  "statement": "Incluir un resumen con enlaces como contenido inicial del newsletter.",
+  "topic": "Contenido y plataforma del newsletter"
+ },
+ "TR34/d04": {
+  "statement": "Utilizar la plataforma de correo para el newsletter, ya que su cotización cabe en el presupuesto.",
+  "topic": "Contenido y plataforma del newsletter"
+ },
+ "TR34/d05": {
+  "statement": "Publicar artículos extensos en el newsletter, propuesta descartada por no considerarse necesaria.",
+  "topic": "Extensión de los artículos del newsletter"
+ },
+ "TR34/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del newsletter mensual.",
+  "topic": "Medición posterior del newsletter"
+ },
+ "TR35/d01": {
+  "statement": "Ofrecer soporte telefónico 24 horas, sujeto a la disponibilidad del proveedor de software.",
+  "topic": "Modalidad del canal de soporte"
+ },
+ "TR35/d02": {
+  "statement": "Ofrecer soporte por correo en horario hábil, reemplazando el soporte telefónico 24 horas.",
+  "topic": "Modalidad del canal de soporte"
+ },
+ "TR35/d03": {
+  "statement": "Usar la herramienta ya licenciada como recurso inicial del canal de soporte.",
+  "topic": "Herramienta y gestión del canal de soporte"
+ },
+ "TR35/d04": {
+  "statement": "Utilizar la mesa de ayuda para el canal de soporte, ya que su cotización cabe en el presupuesto.",
+  "topic": "Herramienta y gestión del canal de soporte"
+ },
+ "TR35/d05": {
+  "statement": "Contratar software premium para el canal de soporte, propuesta descartada para esta etapa.",
+  "topic": "Software del canal de soporte"
+ },
+ "TR35/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del canal de soporte.",
+  "topic": "Medición posterior del canal de soporte"
+ },
+ "TR36/d01": {
+  "statement": "Realizar un taller presencial largo, sujeto a la disponibilidad del relator de bienestar.",
+  "topic": "Formato del taller de bienestar"
+ },
+ "TR36/d02": {
+  "statement": "Realizar dos sesiones breves híbridas, reemplazando la propuesta inicial de taller presencial largo.",
+  "topic": "Formato del taller de bienestar"
+ },
+ "TR36/d03": {
+  "statement": "Usar material digital como recurso inicial del taller de bienestar.",
+  "topic": "Materiales y espacio del taller de bienestar"
+ },
+ "TR36/d04": {
+  "statement": "Utilizar la sala multiuso para el taller de bienestar, ya que su cotización cabe en el presupuesto.",
+  "topic": "Materiales y espacio del taller de bienestar"
+ },
+ "TR36/d05": {
+  "statement": "Entregar kits individuales en el taller de bienestar, propuesta descartada por no considerarse necesaria.",
+  "topic": "Kits individuales del taller de bienestar"
+ },
+ "TR36/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del taller de bienestar.",
+  "topic": "Medición posterior del taller de bienestar"
+ },
+ "TR37/d01": {
+  "statement": "Reemplazar toda la señalética existente, sujeto a la disponibilidad de la imprenta local.",
+  "topic": "Alcance de la renovación de señalética"
+ },
+ "TR37/d02": {
+  "statement": "Reemplazar la señalética deteriorada, opción más acotada que sustituye el reemplazo total.",
+  "topic": "Alcance de la renovación de señalética"
+ },
+ "TR37/d03": {
+  "statement": "Usar vinilos resistentes como material inicial de la renovación de señalética.",
+  "topic": "Materiales y lugar de la renovación de señalética"
+ },
+ "TR37/d04": {
+  "statement": "Aprobar el edificio central para la renovación de señalética, ya que su cotización cabe en el presupuesto.",
+  "topic": "Materiales y lugar de la renovación de señalética"
+ },
+ "TR37/d05": {
+  "statement": "Instalar letreros acrílicos en la renovación de señalética, propuesta descartada para esta etapa.",
+  "topic": "Letreros acrílicos para la señalética"
+ },
+ "TR37/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior de la renovación de señalética.",
+  "topic": "Medición posterior de la renovación de señalética"
+ },
+ "TR38/d01": {
+  "statement": "Publicar en todas las plataformas, sujeto a la disponibilidad de la agencia de reclutamiento.",
+  "topic": "Canales de publicación del reclutamiento"
+ },
+ "TR38/d02": {
+  "statement": "Publicar en tres plataformas prioritarias, opción más acotada que reemplaza publicar en todas las plataformas.",
+  "topic": "Canales de publicación del reclutamiento"
+ },
+ "TR38/d03": {
+  "statement": "Usar piezas gráficas reutilizables como material inicial del plan de reclutamiento.",
+  "topic": "Piezas gráficas y gestión del reclutamiento"
+ },
+ "TR38/d04": {
+  "statement": "Aprobar la opción del área de personas para el reclutamiento, ya que cabe en el presupuesto.",
+  "topic": "Piezas gráficas y gestión del reclutamiento"
+ },
+ "TR38/d05": {
+  "statement": "Producir un video institucional para el reclutamiento, propuesta descartada por no considerarse necesaria.",
+  "topic": "Video institucional para el reclutamiento"
+ },
+ "TR38/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del plan de reclutamiento.",
+  "topic": "Medición posterior del plan de reclutamiento"
+ },
+ "TR39/d01": {
+  "statement": "Aprobar todas las compras por correo, sujeto a la disponibilidad del proveedor de software.",
+  "topic": "Mecanismo de aprobación de compras"
+ },
+ "TR39/d02": {
+  "statement": "Usar formulario con aprobación para las compras, reemplazando la aprobación de todas por correo.",
+  "topic": "Mecanismo de aprobación de compras"
+ },
+ "TR39/d03": {
+  "statement": "Emitir un reporte semanal como material inicial del control de gastos del área.",
+  "topic": "Reportes y sistema de control de gastos"
+ },
+ "TR39/d04": {
+  "statement": "Utilizar el sistema interno para el control de gastos, ya que su cotización cabe en el presupuesto.",
+  "topic": "Reportes y sistema de control de gastos"
+ },
+ "TR39/d05": {
+  "statement": "Emitir un reporte diario de gastos, propuesta descartada por no considerarse necesaria.",
+  "topic": "Frecuencia del reporte de gastos"
+ },
+ "TR39/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del control de gastos.",
+  "topic": "Medición posterior del control de gastos"
+ },
+ "TR40/d01": {
+  "statement": "Organizar una competencia de dos días, sujeta a la disponibilidad del proveedor de eventos.",
+  "topic": "Formato de la jornada de innovación"
+ },
+ "TR40/d02": {
+  "statement": "Organizar un desafío de una tarde, reemplazando la propuesta inicial de competencia de dos días.",
+  "topic": "Formato de la jornada de innovación"
+ },
+ "TR40/d03": {
+  "statement": "Ofrecer reconocimiento y difusión como propuesta inicial de materiales para la jornada de innovación.",
+  "topic": "Reconocimiento y lugar de la jornada de innovación"
+ },
+ "TR40/d04": {
+  "statement": "Realizar la jornada de innovación en el auditorio, cuya cotización cabe en el presupuesto.",
+  "topic": "Reconocimiento y lugar de la jornada de innovación"
+ },
+ "TR40/d05": {
+  "statement": "Entregar premios en dinero en la jornada de innovación, propuesta descartada para esta etapa.",
+  "topic": "Premios de la jornada de innovación"
+ },
+ "TR40/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior de la jornada de innovación.",
+  "topic": "Medición posterior de la jornada de innovación"
+ },
+ "TR41/d01": {
+  "statement": "Realizar la capacitación interna como taller presencial, sujeto a la disponibilidad del relator externo.",
+  "topic": "Modalidad de la capacitación interna"
+ },
+ "TR41/d02": {
+  "statement": "Realizar la capacitación interna como taller híbrido, opción más acotada que reemplaza al taller presencial.",
+  "topic": "Modalidad de la capacitación interna"
+ },
+ "TR41/d03": {
+  "statement": "Utilizar una guía digital como material principal de la capacitación interna.",
+  "topic": "Materiales y espacio de la capacitación interna"
+ },
+ "TR41/d04": {
+  "statement": "Utilizar la sala de capacitación, cuya cotización cabe en el presupuesto, en lugar de la guía digital.",
+  "topic": "Materiales y espacio de la capacitación interna"
+ },
+ "TR41/d05": {
+  "statement": "Entregar materiales impresos en la capacitación interna, propuesta descartada por no considerarse necesaria.",
+  "topic": "Materiales impresos para la capacitación"
+ },
+ "TR41/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior de la capacitación, sin responsable ni fecha.",
+  "topic": "Medición posterior de la capacitación"
+ },
+ "TR42/d01": {
+  "statement": "Aplicar la encuesta por correo a los clientes, sujeto a la disponibilidad del proveedor de envíos.",
+  "topic": "Canal de envío de la encuesta a clientes"
+ },
+ "TR42/d02": {
+  "statement": "Aplicar la encuesta por correo y WhatsApp a los clientes, reemplazando la opción de solo correo.",
+  "topic": "Canal de envío de la encuesta a clientes"
+ },
+ "TR42/d03": {
+  "statement": "Construir la encuesta con preguntas cerradas con comentario opcional, como propuesta inicial de materiales.",
+  "topic": "Contenido y base de la encuesta a clientes"
+ },
+ "TR42/d04": {
+  "statement": "Trabajar con la base de clientes, que cabe en el presupuesto, en lugar de las preguntas cerradas.",
+  "topic": "Contenido y base de la encuesta a clientes"
+ },
+ "TR42/d05": {
+  "statement": "Incluir preguntas abiertas en la encuesta a clientes, propuesta descartada para esta etapa.",
+  "topic": "Preguntas abiertas en la encuesta"
+ },
+ "TR42/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del lanzamiento, sin responsable ni fecha.",
+  "topic": "Medición posterior de la encuesta a clientes"
+ },
+ "TR43/d01": {
+  "statement": "Realizar la bienvenida como jornada completa, sujeta a la disponibilidad de la empresa de catering.",
+  "topic": "Duración de la jornada de bienvenida"
+ },
+ "TR43/d02": {
+  "statement": "Organizar la bienvenida en un bloque de media jornada, opción más acotada que reemplaza la jornada completa.",
+  "topic": "Duración de la jornada de bienvenida"
+ },
+ "TR43/d03": {
+  "statement": "Ofrecer una colación simple como material inicial de la jornada de bienvenida.",
+  "topic": "Alimentación y lugar de la jornada de bienvenida"
+ },
+ "TR43/d04": {
+  "statement": "Realizar la jornada de bienvenida en el auditorio, cuya cotización cabe en el presupuesto.",
+  "topic": "Alimentación y lugar de la jornada de bienvenida"
+ },
+ "TR43/d05": {
+  "statement": "Contratar catering completo para la jornada de bienvenida, propuesta descartada por no considerarse necesaria.",
+  "topic": "Catering de la jornada de bienvenida"
+ },
+ "TR43/d06": {
+  "statement": "Definir una encuesta breve de resultados para medir la jornada de bienvenida, sin responsable ni fecha.",
+  "topic": "Medición posterior de la jornada de bienvenida"
+ },
+ "TR44/d01": {
+  "statement": "Construir el tablero en Excel, sujeto a la disponibilidad de la consultora externa.",
+  "topic": "Herramienta del tablero de indicadores"
+ },
+ "TR44/d02": {
+  "statement": "Implementar el tablero en Power BI, opción más acotada que reemplaza al tablero en Excel.",
+  "topic": "Herramienta del tablero de indicadores"
+ },
+ "TR44/d03": {
+  "statement": "Incluir los indicadores prioritarios como contenido inicial del tablero de indicadores.",
+  "topic": "Contenido e infraestructura del tablero de indicadores"
+ },
+ "TR44/d04": {
+  "statement": "Utilizar el servidor interno para el tablero, ya que su cotización cabe en el presupuesto.",
+  "topic": "Contenido e infraestructura del tablero de indicadores"
+ },
+ "TR44/d05": {
+  "statement": "Incluir todos los indicadores en el tablero, propuesta descartada para esta etapa.",
+  "topic": "Alcance de indicadores del tablero"
+ },
+ "TR44/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del tablero, sin responsable ni fecha.",
+  "topic": "Medición posterior del tablero de indicadores"
+ },
+ "TR45/d01": {
+  "statement": "Instalar puntos de reciclaje en todos los pisos, sujeto a la disponibilidad del proveedor de contenedores.",
+  "topic": "Cobertura de los puntos de reciclaje"
+ },
+ "TR45/d02": {
+  "statement": "Instalar puntos en los pisos principales, opción más acotada que reemplaza la cobertura de todos los pisos.",
+  "topic": "Cobertura de los puntos de reciclaje"
+ },
+ "TR45/d03": {
+  "statement": "Usar señalética reutilizable como material inicial de la campaña de reciclaje.",
+  "topic": "Señalética y almacenamiento de la campaña de reciclaje"
+ },
+ "TR45/d04": {
+  "statement": "Utilizar la bodega para la campaña de reciclaje, ya que su cotización cabe en el presupuesto.",
+  "topic": "Señalética y almacenamiento de la campaña de reciclaje"
+ },
+ "TR45/d05": {
+  "statement": "Imprimir afiches a color para la campaña de reciclaje, propuesta descartada por no considerarse necesaria.",
+  "topic": "Afiches de la campaña de reciclaje"
+ },
+ "TR45/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior de la campaña de reciclaje.",
+  "topic": "Medición posterior de la campaña de reciclaje"
+ },
+ "TR46/d01": {
+  "statement": "Hacer un rediseño completo del sitio web, sujeto a la disponibilidad de la agencia de diseño.",
+  "topic": "Alcance de la actualización del sitio web"
+ },
+ "TR46/d02": {
+  "statement": "Realizar una mejora de las páginas principales del sitio, reemplazando el rediseño completo.",
+  "topic": "Alcance de la actualización del sitio web"
+ },
+ "TR46/d03": {
+  "statement": "Usar un banco de imágenes autorizado como material inicial de la actualización del sitio.",
+  "topic": "Imágenes e infraestructura del sitio web"
+ },
+ "TR46/d04": {
+  "statement": "Utilizar el servidor web, cuya cotización cabe en el presupuesto, en lugar del banco de imágenes.",
+  "topic": "Imágenes e infraestructura del sitio web"
+ },
+ "TR46/d05": {
+  "statement": "Producir fotografías nuevas para el sitio web, propuesta descartada para esta etapa.",
+  "topic": "Fotografías nuevas para el sitio web"
+ },
+ "TR46/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior de la actualización del sitio web.",
+  "topic": "Medición posterior de la actualización del sitio"
+ },
+ "TR47/d01": {
+  "statement": "Realizar un inventario total en un día, sujeto a la disponibilidad de la empresa de etiquetas.",
+  "topic": "Modalidad del inventario"
+ },
+ "TR47/d02": {
+  "statement": "Realizar el inventario por secciones, opción más acotada que reemplaza el inventario total en un día.",
+  "topic": "Modalidad del inventario"
+ },
+ "TR47/d03": {
+  "statement": "Poner etiquetas solo para productos sin código como material inicial del inventario.",
+  "topic": "Etiquetado y lugar del inventario"
+ },
+ "TR47/d04": {
+  "statement": "Utilizar la bodega central para el inventario, ya que su cotización cabe en el presupuesto.",
+  "topic": "Etiquetado y lugar del inventario"
+ },
+ "TR47/d05": {
+  "statement": "Poner etiquetas nuevas para todos los productos, propuesta descartada por no considerarse necesaria.",
+  "topic": "Etiquetado de todos los productos"
+ },
+ "TR47/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del inventario, sin responsable ni fecha.",
+  "topic": "Medición posterior del inventario"
+ },
+ "TR48/d01": {
+  "statement": "Hacer un recorrido por toda la planta, sujeto a la disponibilidad del proveedor de regalos.",
+  "topic": "Recorrido de la visita de clientes"
+ },
+ "TR48/d02": {
+  "statement": "Hacer un recorrido por las áreas seguras, opción más acotada que reemplaza el recorrido completo.",
+  "topic": "Recorrido de la visita de clientes"
+ },
+ "TR48/d03": {
+  "statement": "Entregar folleto y muestra pequeña como material inicial de la visita de clientes.",
+  "topic": "Materiales y espacio de la visita de clientes"
+ },
+ "TR48/d04": {
+  "statement": "Utilizar la sala de reuniones para la visita de clientes, ya que cabe en el presupuesto.",
+  "topic": "Materiales y espacio de la visita de clientes"
+ },
+ "TR48/d05": {
+  "statement": "Entregar regalos corporativos grandes a los clientes, propuesta descartada por no considerarse necesaria.",
+  "topic": "Regalos para la visita de clientes"
+ },
+ "TR48/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior de la visita de clientes.",
+  "topic": "Medición posterior de la visita de clientes"
+ },
+ "TR49/d01": {
+  "statement": "Recibir las solicitudes mediante formulario por correo, sujeto a la disponibilidad del desarrollador externo.",
+  "topic": "Canal de ingreso de solicitudes"
+ },
+ "TR49/d02": {
+  "statement": "Implementar un formulario web con categorías, reemplazando la propuesta inicial de formulario por correo.",
+  "topic": "Canal de ingreso de solicitudes"
+ },
+ "TR49/d03": {
+  "statement": "Usar respuestas tipo revisadas como material inicial del proceso de solicitudes.",
+  "topic": "Respuestas y plataforma del proceso de solicitudes"
+ },
+ "TR49/d04": {
+  "statement": "Utilizar el portal interno para el proceso de solicitudes, ya que su cotización cabe en el presupuesto.",
+  "topic": "Respuestas y plataforma del proceso de solicitudes"
+ },
+ "TR49/d05": {
+  "statement": "Entregar una respuesta personalizada a cada consulta, propuesta descartada para esta etapa.",
+  "topic": "Respuesta a las consultas"
+ },
+ "TR49/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior del proceso de solicitudes.",
+  "topic": "Medición posterior del proceso de solicitudes"
+ },
+ "TR50/d01": {
+  "statement": "Instalar un stand grande con dos módulos, sujeto a la disponibilidad del proveedor de stands.",
+  "topic": "Formato del stand en la feria universitaria"
+ },
+ "TR50/d02": {
+  "statement": "Instalar un stand estándar con una demostración, reemplazando el stand grande con dos módulos.",
+  "topic": "Formato del stand en la feria universitaria"
+ },
+ "TR50/d03": {
+  "statement": "Llevar 120 folletos y código QR como material inicial de la feria universitaria.",
+  "topic": "Materiales y recinto de la feria universitaria"
+ },
+ "TR50/d04": {
+  "statement": "Utilizar el recinto de la feria, cuya cotización cabe en el presupuesto, en lugar de los folletos.",
+  "topic": "Materiales y recinto de la feria universitaria"
+ },
+ "TR50/d05": {
+  "statement": "Imprimir 300 folletos para la feria universitaria, propuesta descartada por no considerarse necesaria.",
+  "topic": "Cantidad de folletos para la feria"
+ },
+ "TR50/d06": {
+  "statement": "Definir una encuesta breve de resultados como medición posterior de la feria universitaria.",
+  "topic": "Medición posterior de la feria universitaria"
+ }
+}

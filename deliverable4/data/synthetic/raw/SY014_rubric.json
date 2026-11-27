@@ -1,0 +1,26 @@
+{
+  "meeting_id": "SY014",
+  "evaluation_notes": [
+    "El alcance se deja abierto en u08 ('por ahora no cerremos') y se cierra en u21, reemplazando la propuesta de auditar todo 2025 (u05). En facturas, la revisión del cien por ciento se descarta (u16) y luego se acuerda la muestra (u18), que es final sin supersedes.",
+    "u26 'queda fijado' la entrega del informe y u27 es una tarea relacionada. Los extractos se comprometen en u29 y se resumen en u30 (una tarea). u23 sobre inventario es vago y no es decisión."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Alcance de la auditoría", "statement": "Auditar todos los procesos contables del año 2025 completo", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u05"},
+    {"id": "d02", "topic": "Alcance de la auditoría", "statement": "Auditar solo cuentas por pagar y conciliaciones bancarias del segundo semestre de 2025", "state": "final", "condition": null, "supersedes": "d01", "evidence_id": "u21"},
+    {"id": "d03", "topic": "Apoyo de consultora externa", "statement": "Contratar una consultora externa por doce millones para apoyar la auditoría", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u12"},
+    {"id": "d04", "topic": "Revisión de facturas", "statement": "Revisar el cien por ciento de las facturas de proveedores del semestre", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u16"},
+    {"id": "d05", "topic": "Revisión de facturas", "statement": "Revisar una muestra aleatoria del quince por ciento de las facturas", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u18"},
+    {"id": "d06", "topic": "Entrega del informe de auditoría", "statement": "Entregar el informe final de auditoría a la gerencia el 31 de julio", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u26"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Extraer del ERP la muestra aleatoria del quince por ciento de facturas", "assignee": "Speaker 03", "deadline": "2026-06-17", "condition": null, "state": "final", "evidence_id": "u19"},
+    {"id": "t02", "description": "Armar el cronograma semanal de la auditoría con hitos hasta el 31 de julio", "assignee": "Speaker 02", "deadline": "2026-06-19", "condition": null, "state": "final", "evidence_id": "u27"},
+    {"id": "t03", "description": "Pedir a Soledad los extractos bancarios del segundo semestre", "assignee": "Speaker 04", "deadline": "2026-06-16", "condition": null, "state": "final", "evidence_id": "u29"}
+  ],
+  "topic_plan": [
+    {"topic": "Alcance de la auditoría", "evidence_ids": ["u04", "u05", "u06", "u07", "u08", "u10", "u20", "u21", "u22"]},
+    {"topic": "Apoyo de consultora externa", "evidence_ids": ["u10", "u11", "u12", "u13"]},
+    {"topic": "Revisión de facturas", "evidence_ids": ["u14", "u15", "u16", "u17", "u18", "u19"]},
+    {"topic": "Entrega del informe de auditoría", "evidence_ids": ["u24", "u25", "u26", "u27"]}
+  ]
+}

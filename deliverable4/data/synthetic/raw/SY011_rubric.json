@@ -1,0 +1,26 @@
+{
+  "meeting_id": "SY011",
+  "evaluation_notes": [
+    "Cadena de tres propuestas sobre accesos (dos en u05, tres en u09, cuatro aprobados en u27); en u11 se dice 'por ahora no cerremos esto' y se cierra en u27. La frase sobre baños químicos (u21) es vaga y no es decisión.",
+    "u19 'queda fijada' la apertura y u20 es una tarea relacionada; la cotización se compromete en u32 y se resume en u33 (una sola tarea). La contratación de guardias queda pendiente con condición (u36)."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Accesos al recinto", "statement": "Habilitar dos accesos al parque, el norte por Avenida Matta y el sur por el estacionamiento", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u05"},
+    {"id": "d02", "topic": "Accesos al recinto", "statement": "Habilitar tres accesos al parque sumando el portón poniente de calle Rondizzoni", "state": "superseded", "condition": null, "supersedes": "d01", "evidence_id": "u09"},
+    {"id": "d03", "topic": "Accesos al recinto", "statement": "Habilitar cuatro accesos: norte, sur, poniente y la rampa oriente exclusiva para movilidad reducida", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u27"},
+    {"id": "d04", "topic": "Revisión de mochilas en el ingreso", "statement": "Prohibir el ingreso de mochilas al festival y permitir solo carteras pequeñas", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u15"},
+    {"id": "d05", "topic": "Horario de apertura de puertas", "statement": "Abrir las puertas del festival a las 16:00 del sábado 28", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u19"},
+    {"id": "d06", "topic": "Contratación de guardias adicionales", "statement": "Contratar veinte guardias adicionales para completar sesenta guardias en total", "state": "pending", "condition": "Después de recibir la cotización de la empresa de seguridad", "supersedes": null, "evidence_id": "u36"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Enviar a Carabineros el horario de apertura y el plan de accesos", "assignee": "Speaker 03", "deadline": "2026-03-20", "condition": null, "state": "final", "evidence_id": "u20"},
+    {"id": "t02", "description": "Actualizar el plano con los cuatro accesos y subirlo a la carpeta compartida", "assignee": "Speaker 04", "deadline": "2026-03-23T12:00", "condition": null, "state": "final", "evidence_id": "u28"},
+    {"id": "t03", "description": "Pedir a la empresa de seguridad la cotización de veinte guardias adicionales", "assignee": "Speaker 02", "deadline": "2026-03-19", "condition": null, "state": "final", "evidence_id": "u32"}
+  ],
+  "topic_plan": [
+    {"topic": "Accesos al recinto", "evidence_ids": ["u03", "u05", "u06", "u07", "u08", "u09", "u10", "u11", "u12", "u22", "u23", "u24", "u25", "u26", "u27", "u28"]},
+    {"topic": "Revisión de mochilas en el ingreso", "evidence_ids": ["u13", "u14", "u15", "u16"]},
+    {"topic": "Horario de apertura de puertas", "evidence_ids": ["u17", "u18", "u19", "u20"]},
+    {"topic": "Contratación de guardias adicionales", "evidence_ids": ["u30", "u31", "u32", "u33", "u34", "u35", "u36"]}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "meeting_id": "SY022",
+  "evaluation_notes": [
+    "La plataforma queda abierta en u07 ('por ahora no cerremos') y se cierra en u24 con Moodle; la duración de cuatro módulos (u10) se reemplaza de forma implícita en u18 y se acuerda en u19, seguido del compromiso de grabar videos (u20), que es tarea.",
+    "'Habría que ver el tema de los subtítulos' (u21) es vaga y no se registra; la habilitación del Moodle se dice en u25 y se resume en u26, es una sola tarea."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Plataforma del curso", "statement": "Montar el curso de primeros auxilios en el Moodle institucional", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u24"},
+    {"id": "d02", "topic": "Estructura de módulos del curso", "statement": "Estructurar el curso en cuatro módulos de una hora con video y quiz", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u10"},
+    {"id": "d03", "topic": "Estructura de módulos del curso", "statement": "Estructurar el curso en tres módulos de cuarenta minutos cada uno", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u19"},
+    {"id": "d04", "topic": "Evaluación final del curso", "statement": "Realizar un examen presencial de RCP en la sala de capacitación", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u14"},
+    {"id": "d05", "topic": "Certificación del curso", "statement": "Entregar certificado con código SENCE a quienes aprueben el curso", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u29"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Grabar los videos del primer módulo del curso, dedicado a RCP", "assignee": "Speaker 03", "deadline": "2026-04-17", "condition": null, "state": "final", "evidence_id": "u20"},
+    {"id": "t02", "description": "Coordinar con TI la habilitación del curso en Moodle", "assignee": "Speaker 02", "deadline": "2026-04-09", "condition": null, "state": "final", "evidence_id": "u25"},
+    {"id": "t03", "description": "Enviar el guion del módulo de RCP para su revisión antes de grabar", "assignee": "Speaker 02", "deadline": "2026-04-08", "condition": null, "state": "final", "evidence_id": "u30"}
+  ],
+  "topic_plan": [
+    {"topic": "Plataforma del curso", "evidence_ids": ["u05", "u06", "u07", "u23", "u24", "u25", "u26"]},
+    {"topic": "Estructura de módulos del curso", "evidence_ids": ["u09", "u10", "u11", "u12", "u18", "u19", "u20"]},
+    {"topic": "Evaluación final del curso", "evidence_ids": ["u13", "u14", "u15", "u16"]},
+    {"topic": "Certificación del curso", "evidence_ids": ["u27", "u28", "u29"]}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "meeting_id": "SY017",
+  "evaluation_notes": [
+    "La sala infantil en el segundo piso (u06) se reemplaza de forma implícita en u24 ('mejor bajémosla'). El cierre durante las obras se deja abierto en u11 ('por ahora no cerremos esto') y se cierra en u28. El horario de sábados queda pendiente con condición (u33).",
+    "u16 'queda acordado' el mobiliario y u17 es una tarea relacionada. La coordinación con el gimnasio se compromete en u30 y se resume en u31 (una tarea). u09 sobre calefacción es vago y no es decisión."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Ubicación de la sala infantil", "statement": "Instalar la sala infantil en el segundo piso, junto a la hemeroteca", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u06"},
+    {"id": "d02", "topic": "Ubicación de la sala infantil", "statement": "Ubicar la sala infantil en el primer piso, en la sala que da al patio", "state": "final", "condition": null, "supersedes": "d01", "evidence_id": "u24"},
+    {"id": "d03", "topic": "Cierre de la biblioteca durante las obras", "statement": "Cerrar la biblioteca solo en noviembre y diciembre, con préstamo provisorio en el gimnasio municipal", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u28"},
+    {"id": "d04", "topic": "Mobiliario de la colección", "statement": "Comprar estanterías metálicas móviles para toda la colección general", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u16"},
+    {"id": "d05", "topic": "Cafetería en la biblioteca", "statement": "Instalar una cafetería dentro de la biblioteca en el sector de lectura", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u21"},
+    {"id": "d06", "topic": "Horario de los sábados", "statement": "Extender el horario de atención de los sábados hasta las 18:00", "state": "pending", "condition": "Cuando la concejala Rivas confirme fondos para pagar el personal extra", "supersedes": null, "evidence_id": "u33"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Pedir tres cotizaciones de estanterías metálicas móviles", "assignee": "Speaker 02", "deadline": "2026-10-02", "condition": null, "state": "final", "evidence_id": "u17"},
+    {"id": "t02", "description": "Coordinar con el administrador del gimnasio municipal el préstamo provisorio", "assignee": "Speaker 03", "deadline": "2026-09-28", "condition": null, "state": "final", "evidence_id": "u30"}
+  ],
+  "topic_plan": [
+    {"topic": "Ubicación de la sala infantil", "evidence_ids": ["u04", "u05", "u06", "u07", "u08", "u22", "u23", "u24", "u25"]},
+    {"topic": "Cierre de la biblioteca durante las obras", "evidence_ids": ["u10", "u11", "u12", "u26", "u27", "u28", "u29", "u30", "u31"]},
+    {"topic": "Mobiliario de la colección", "evidence_ids": ["u12", "u13", "u14", "u15", "u16", "u17"]},
+    {"topic": "Cafetería en la biblioteca", "evidence_ids": ["u19", "u20", "u21"]},
+    {"topic": "Horario de los sábados", "evidence_ids": ["u32", "u33"]}
+  ]
+}
