@@ -26,7 +26,7 @@ from minutes_agents.prompts import load_prompt
 from minutes_agents.tools import find_revision_cues
 
 from ft_data.fix_train import fix_rubric
-from ft_data.separation import separation_report
+from ft_data.separation import overlapping_ids, separation_report
 from ft_data.validate import validate_meeting
 
 DECISION_KEYS = ['id', 'topic', 'statement', 'state', 'condition', 'supersedes', 'evidence_id']
@@ -128,7 +128,10 @@ def build(zip_path: Path, synthetic: Path, rewrites_path: Path, out: Path,
 
     def row(mid, source):
         return {'id': mid, 'source': source, 'messages': trajectory(trs[mid], rubs[mid], system_text)}
-    train_ids = dedupe_transcripts(tr_train)
+    unique_ids = dedupe_transcripts(tr_train)
+    # Train y validation comparten escenarios de plantilla (TR01 = VA01): esos no se entrenan.
+    in_val = set(overlapping_ids({m: tr_train[m] for m in unique_ids}, tr_val))
+    train_ids = [m for m in unique_ids if m not in in_val]
     train_rows = [row(m, 'train') for m in train_ids] + \
                  [row(m, 'synthetic') for m in sy_ids if m not in eval_ids]
     eval_rows = [row(m, 'synthetic') for m in sorted(eval_ids)]
@@ -143,7 +146,8 @@ def build(zip_path: Path, synthetic: Path, rewrites_path: Path, out: Path,
              'train': _stats(train_rows, rubs), 'eval': _stats(eval_rows, rubs),
              'eval_ids': sorted(eval_ids), 'synthetic_invalid': invalid,
              'statement_rewrites': len(rewrites),
-             'train_duplicates_dropped': sorted(set(tr_train) - set(train_ids))}
+             'train_duplicates_dropped': sorted(set(tr_train) - set(unique_ids)),
+             'train_dropped_overlap_validation': sorted(in_val)}
     used = {r['id']: trs[r['id']] for r in train_rows + eval_rows}
     sep = {'vs_test': separation_report(used, tr_test), 'vs_validation': separation_report(used, tr_val)}
     (out / 'stats.json').write_text(json.dumps(stats, ensure_ascii=False, indent=1), encoding='utf-8')

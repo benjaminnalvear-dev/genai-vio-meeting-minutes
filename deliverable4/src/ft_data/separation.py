@@ -33,3 +33,14 @@ def separation_report(train_trs: dict, eval_trs: dict, n: int = 8) -> dict:
     return {'n': n, 'train_meetings': len(train_trs), 'eval_meetings': len(eval_trs),
             'shared_ids': sorted(set(train_trs) & set(eval_trs)),
             'max_ngram_overlap': round(best, 4), 'worst_pair': pair}
+
+
+def overlapping_ids(trs: dict, others: dict, threshold: float = 0.05, n: int = 8) -> list[str]:
+    """Reuniones de `trs` que comparten más de `threshold` de sus n-gramas con alguna de `others`."""
+    oth = [_ngrams(tr, n) for tr in others.values()]
+    out = []
+    for mid in sorted(trs):
+        grams = _ngrams(trs[mid], n)
+        if grams and any(len(grams & o) / len(grams) > threshold for o in oth):
+            out.append(mid)
+    return out

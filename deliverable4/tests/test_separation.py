@@ -22,3 +22,12 @@ def test_separation_distinct_and_shared_ids():
     rep = separation_report(a, b)
     assert rep['max_ngram_overlap'] == 0 and rep['shared_ids'] == []
     assert separation_report(a, {'A1': b['B1']})['shared_ids'] == ['A1']
+
+
+def test_overlapping_ids_flags_only_copies(test_split):
+    from ft_data.separation import overlapping_ids
+    trs, _ = test_split
+    copied = copy.deepcopy(trs['M01'])
+    copied['meeting_id'] = 'TR99'
+    other = _tr('TR98', ['palabras totalmente distintas que no aparecen en ninguna reunion de prueba hoy'])
+    assert overlapping_ids({'TR99': copied, 'TR98': other}, trs, threshold=0.05) == ['TR99']
