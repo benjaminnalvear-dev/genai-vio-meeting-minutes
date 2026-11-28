@@ -20,7 +20,7 @@ sys.path[:0] = [str(ROOT / 'src'), str(ROOT.parent / 'deliverable3' / 'src')]
 
 from ft_data.build import filter_by_length  # noqa: E402
 from ft_data.render import render_ollama  # noqa: E402
-from ft_data.train_utils import IGNORE, encode_segments  # noqa: E402
+from ft_data.train_utils import IGNORE, encode_segments, training_kwargs  # noqa: E402
 
 
 def load_rows(path: Path) -> list[dict]:
@@ -45,6 +45,40 @@ def check_tokens(rows, tok, host: str, model: str, n: int = 3) -> list[dict]:
                                                                   'num_ctx': 12288}}, timeout=900).json()
         out.append({'id': r['id'], 'ours': ours, 'ollama': res.get('prompt_eval_count')})
     return out
+
+
+def collate(batch):
+    """Batch de 1 ejemplo (sin padding): input_ids, máscara de atención y labels enmascarados."""
+    import torch
+    e = batch[0]
+    ids = torch.tensor([e['input_ids']])
+    return {'input_ids': ids, 'attention_mask': torch.ones_like(ids), 'labels': torch.tensor([e['labels']])}
+
+
+def run_training(model, tok, train, evals, cfg, out: Path, data_stats: dict, device_name: str) -> dict:
+    """Entrena con Trainer y guarda adapter, log_history.json y train_meta.json en `out`."""
+    import peft
+    import torch
+    import transformers
+    from transformers import Trainer, TrainingArguments
+    trainable = sum(p.numel() for p in model.parameters() if p.requires_grad)
+    args = TrainingArguments(**training_kwargs(cfg, str(out / 'checkpoints'), len(train)))
+    trainer = Trainer(model=model, args=args, train_dataset=train, eval_dataset=evals, data_collator=collate)
+    t0 = time.time()
+    trainer.train()
+    seconds = round(time.time() - t0, 1)
+    out.mkdir(parents=True, exist_ok=True)
+    model.save_pretrained(out / 'adapter')
+    tok.save_pretrained(out / 'adapter')
+    (out / 'log_history.json').write_text(json.dumps(trainer.state.log_history, indent=1), encoding='utf-8')
+    meta = {'config': cfg, 'data': data_stats, 'trainable_params': trainable, 'train_seconds': seconds,
+            'gpu': device_name, 'python': platform.python_version(),
+            'optimizer_steps': trainer.state.global_step,
+            'versions': {'torch': torch.__version__, 'transformers': transformers.__version__,
+                         'peft': peft.__version__}}
+    (out / 'train_meta.json').write_text(json.dumps(meta, indent=1), encoding='utf-8')
+    print(json.dumps({k: meta[k] for k in ('train_seconds', 'gpu', 'optimizer_steps', 'trainable_params')}, indent=1))
+    return meta
 
 
 def main(argv=None):
@@ -83,12 +117,9 @@ def main(argv=None):
     if a.dry_run:
         return
 
-    import peft
     import torch
-    import transformers
     from peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training
-    from transformers import (AutoModelForImageTextToText, BitsAndBytesConfig, Trainer,
-                              TrainingArguments, set_seed)
+    from transformers import AutoModelForImageTextToText, BitsAndBytesConfig, set_seed
     set_seed(cfg['seed'])
     q = cfg['quantization']
     model = AutoModelForImageTextToText.from_pretrained(
@@ -101,37 +132,7 @@ def main(argv=None):
     lc = cfg['lora']
     model = get_peft_model(model, LoraConfig(r=lc['r'], lora_alpha=lc['alpha'], lora_dropout=lc['dropout'],
                                              target_modules=lc['target_modules'], task_type='CAUSAL_LM'))
-    trainable = sum(p.numel() for p in model.parameters() if p.requires_grad)
-
-    def collate(batch):
-        e = batch[0]
-        ids = torch.tensor([e['input_ids']])
-        return {'input_ids': ids, 'attention_mask': torch.ones_like(ids), 'labels': torch.tensor([e['labels']])}
-
-    steps_per_epoch = max(1, len(train) // cfg['grad_accum'])
-    args = TrainingArguments(
-        output_dir=str(a.out / 'checkpoints'), per_device_train_batch_size=cfg['batch_size'],
-        per_device_eval_batch_size=1, gradient_accumulation_steps=cfg['grad_accum'],
-        num_train_epochs=cfg['epochs'], learning_rate=cfg['learning_rate'], lr_scheduler_type=cfg['lr_scheduler'],
-        warmup_ratio=cfg['warmup_ratio'], optim=cfg['optim'], fp16=cfg['fp16'], logging_steps=1,
-        eval_strategy='steps', eval_steps=max(1, steps_per_epoch // 2), save_strategy='no',
-        report_to=[], seed=cfg['seed'], remove_unused_columns=False, dataloader_pin_memory=False)
-    trainer = Trainer(model=model, args=args, train_dataset=train, eval_dataset=evals, data_collator=collate)
-    t0 = time.time()
-    trainer.train()
-    seconds = round(time.time() - t0, 1)
-    a.out.mkdir(parents=True, exist_ok=True)
-    model.save_pretrained(a.out / 'adapter')
-    tok.save_pretrained(a.out / 'adapter')
-    (a.out / 'log_history.json').write_text(json.dumps(trainer.state.log_history, indent=1), encoding='utf-8')
-    meta = {'config': cfg, 'data': data_stats, 'trainable_params': trainable, 'train_seconds': seconds,
-            'gpu': torch.cuda.get_device_name(0), 'python': platform.python_version(),
-            'optimizer_steps': trainer.state.global_step,
-            'versions': {'torch': torch.__version__, 'transformers': transformers.__version__,
-                         'peft': peft.__version__}}
-    (a.out / 'train_meta.json').write_text(json.dumps(meta, indent=1), encoding='utf-8')
-    print(json.dumps({k: meta[k] for k in ('train_seconds', 'gpu', 'optimizer_steps', 'trainable_params')}, indent=1))
-
+    run_training(model, tok, train, evals, cfg, a.out, data_stats, torch.cuda.get_device_name(0))
 
 if __name__ == '__main__':
     main()

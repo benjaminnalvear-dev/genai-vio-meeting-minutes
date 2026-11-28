@@ -22,3 +22,29 @@ def test_modelfile_keeps_template_and_parser_and_sets_temperature():
     assert 'TEMPLATE """[INST]{{ .Content }}[/INST]"""' in mf
     assert 'PARSER ministral' in mf and 'PARAMETER temperature 0' in mf
     assert 'sha256-aaa' not in mf and 'temperature 0.15' not in mf
+
+
+CFG = {'batch_size': 1, 'grad_accum': 8, 'epochs': 3, 'learning_rate': 2e-4, 'lr_scheduler': 'cosine',
+       'warmup_ratio': 0.05, 'optim': 'paged_adamw_8bit', 'fp16': True, 'seed': 42}
+
+
+def test_training_kwargs_express_warmup_as_ratio_of_steps():
+    from ft_data.train_utils import training_kwargs
+    kw = training_kwargs(CFG, 'out', n_train=72)
+    assert kw['warmup_steps'] == 0.05 and 'warmup_ratio' not in kw
+    assert kw['eval_steps'] == 4  # 72 // 8 = 9 pasos por época -> evaluar cada 4
+
+
+def test_training_arguments_accept_kwargs(tmp_path):
+    import pytest
+    transformers = pytest.importorskip('transformers')
+    from ft_data.train_utils import training_kwargs
+    kw = {**training_kwargs(CFG, str(tmp_path), n_train=72), 'fp16': False, 'optim': 'adamw_torch', 'use_cpu': True}
+    args = transformers.TrainingArguments(**kw)
+    assert args.warmup_steps == 0.05 and args.gradient_accumulation_steps == 8
+
+
+def test_modelfile_accepts_several_from_lines():
+    mf = modelfile_for(BASE_MODELFILE, ['./ft.gguf', './mmproj.gguf'])
+    assert mf.splitlines()[:2] == ['FROM ./ft.gguf', 'FROM ./mmproj.gguf']
+    assert 'TEMPLATE """[INST]{{ .Content }}[/INST]"""' in mf
