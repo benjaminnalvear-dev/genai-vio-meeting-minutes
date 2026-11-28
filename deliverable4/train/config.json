@@ -6,7 +6,7 @@
  "max_len": 6144,
  "quantization": {"load_in_4bit": true, "bnb_4bit_quant_type": "nf4", "bnb_4bit_use_double_quant": true, "compute_dtype": "float16"},
  "lora": {"r": 16, "alpha": 32, "dropout": 0.05,
-          "target_modules": "language_model.*\\.(q_proj|k_proj|v_proj|o_proj|gate_proj|up_proj|down_proj)$"},
+          "target_modules": ".*\\.language_model\\..*\\.(q_proj|k_proj|v_proj|o_proj|gate_proj|up_proj|down_proj)"},
  "learning_rate": 0.0002,
  "lr_scheduler": "cosine",
  "warmup_ratio": 0.05,
