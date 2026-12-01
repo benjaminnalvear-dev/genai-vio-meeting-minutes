@@ -17,7 +17,7 @@ Se afina con **QLoRA** el modelo del **Agente de Decisiones** (Ministral 3 3B), 
 |---|---|
 | [README del Entregable 4](./deliverable4/README.md) | Datos, entrenamiento, resultados, caso de falla y reproducción del video |
 | [Documento técnico (PDF)](./Deliverable_4.pdf) | Una página, compilada desde [LaTeX](./deliverable4/paper/D4.tex) |
-| Video (≤ 3 min) | LINK_VIDEO |
+| [Video (≤ 3 min)](https://youtu.be/XqQdi6iUQaA) | Colab sobre M01: agente base y afinado, mensajes entre agentes y actas finales |
 | [Adapter en Hugging Face](https://huggingface.co/Educoy/ministral-3-3b-actas-decisiones) | Pesos LoRA publicados, con evidencia del entrenamiento |
 | [Notebook de Colab](./deliverable4/notebooks/D4_Colab.ipynb) | Entrenamiento, exportación a Ollama y evaluación en GPU T4 |
 | [Trazas](./deliverable4/runs/traces/test/) | Mensajes entre agentes de cada reunión y condición; [M09](./deliverable4/runs/traces/test/ft/M09.jsonl) es el caso de falla |

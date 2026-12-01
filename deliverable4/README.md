@@ -5,7 +5,7 @@ Afinamos con QLoRA el modelo del **Agente de Decisiones** del sistema del Entreg
 | Recurso | Enlace |
 |---|---|
 | Documento técnico (PDF, una página) | [`Deliverable_4.pdf`](../Deliverable_4.pdf) · fuente LaTeX en [`paper/D4.tex`](./paper/D4.tex) |
-| Video (≤ 3 min) | LINK_VIDEO |
+| Video (≤ 3 min) | <https://youtu.be/XqQdi6iUQaA> |
 | Adapter publicado (Hugging Face) | <https://huggingface.co/Educoy/ministral-3-3b-actas-decisiones> |
 | Notebook de Colab (entrenamiento, exportación y evaluación) | [`notebooks/D4_Colab.ipynb`](./notebooks/D4_Colab.ipynb) |
 | Script de entrenamiento | [`train/train_decisions_lora.py`](./train/train_decisions_lora.py) · configuración en [`train/config.json`](./train/config.json) |
@@ -15,7 +15,7 @@ Afinamos con QLoRA el modelo del **Agente de Decisiones** del sistema del Entreg
 | Resultados (50 corridas de test) | [`runs/results/test/summary.json`](./runs/results/test/summary.json) |
 | Trazas de cada reunión y condición | [`runs/traces/test/`](./runs/traces/test/) |
 | Caso de falla | [`runs/traces/test/ft/M09.jsonl`](./runs/traces/test/ft/M09.jsonl) |
-| Corrida del video (M01, base y afinado) | [`runs/video/`](./runs/video/) |
+| Corrida del video (M01, base y afinado) | Corrida en vivo en Colab (T4) el 30-nov-2026 con el GGUF reconstruido (sha256 idéntico al evaluado): decision F1 0,667 (base) y 0,933 (QLoRA), iguales a [`runs/results/test/summary.json`](./runs/results/test/summary.json) |
 | Visor de trazas usado en el video | [`scripts/show_trace.py`](./scripts/show_trace.py) |
 
 ## Resultados (test M01–M10, mismo evaluador)
