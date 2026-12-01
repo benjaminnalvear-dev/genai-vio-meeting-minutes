@@ -9,6 +9,24 @@
 
 Sistema que transforma reuniones en español en actas JSON estructuradas y trazables. Cada decisión y tarea conserva una referencia a la intervención que la respalda; además, el flujo identifica cambios de decisión, responsables, plazos, condiciones y asuntos pendientes.
 
+## Entregable 4
+
+Se afina con **QLoRA** el modelo del **Agente de Decisiones** (Ministral 3 3B), entrenado con historiales completos de revisión. Tasks y Auditor mantienen el modelo base. Se usan las mismas 10 reuniones de test y el mismo evaluador que en los entregables anteriores.
+
+| Recurso | Contenido |
+|---|---|
+| [README del Entregable 4](./deliverable4/README.md) | Datos, entrenamiento, resultados, caso de falla y reproducción del video |
+| [Documento técnico (PDF)](./Deliverable_4.pdf) | Una página, compilada desde [LaTeX](./deliverable4/paper/D4.tex) |
+| Video (≤ 3 min) | LINK_VIDEO |
+| [Adapter en Hugging Face](https://huggingface.co/Educoy/ministral-3-3b-actas-decisiones) | Pesos LoRA publicados, con evidencia del entrenamiento |
+| [Notebook de Colab](./deliverable4/notebooks/D4_Colab.ipynb) | Entrenamiento, exportación a Ollama y evaluación en GPU T4 |
+| [Trazas](./deliverable4/runs/traces/test/) | Mensajes entre agentes de cada reunión y condición; [M09](./deliverable4/runs/traces/test/ft/M09.jsonl) es el caso de falla |
+
+| Test (M01–M10) | Pesos de Decisions | F1 decisiones | F1 estricto | Superseded correctas |
+|---|---|---:|---:|---:|
+| Agentes, prompt v3 | base | 0,617 | 0,542 | 4/11 |
+| Agentes, prompt v3 | **QLoRA** | **0,729** | **0,559** | **9/11** |
+
 ## Entregable 3
 
 El sistema del D2 se reconstruye como **tres agentes** (Decisiones, Tareas y un Auditor con loop de revisión) que deciden cuándo usar herramientas y cuándo devolver o cerrar el acta. Se usa el mismo modelo (Ministral 3B), las mismas 10 reuniones de test y el mismo evaluador.
