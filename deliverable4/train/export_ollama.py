@@ -101,7 +101,7 @@ def main(argv=None):
     if not a.skip_merge:
         merge(cfg['base_model'], a.adapter, merged)
 
-    raw, f16 = out / 'ft-f16-raw.gguf', out / 'ft-f16.gguf'
+    raw, qraw = out / 'ft-f16-raw.gguf', out / 'ft-q-raw.gguf'
     name = f"{cfg['ollama_model']}-{cfg['quantize']}.gguf"
     q = gdir / name
     run([sys.executable, str(a.llamacpp / 'convert_hf_to_gguf.py'), str(merged), '--outtype', 'f16',
@@ -109,11 +109,13 @@ def main(argv=None):
     base_mf = subprocess.run(['ollama', 'show', '--modelfile', cfg['ollama_base']], capture_output=True,
                              text=True, check=True).stdout
     text_blob, mm_blob = base_blobs(base_mf)
-    meta_info = adopt_base_metadata(text_blob, raw, f16)
-    raw.unlink()
+    # Se cuantiza solo el modelo de lenguaje afinado; después se le ponen los metadatos de la base y, si el
+    # GGUF base trae la torre de visión en el mismo archivo, sus tensores sin cambios (no se recuantizan).
     quantize = a.llamacpp / 'build' / 'bin' / 'llama-quantize'
-    run([str(quantize), str(f16), str(q), cfg['quantize'].upper()])
-    f16.unlink()
+    run([str(quantize), str(raw), str(qraw), cfg['quantize'].upper()])
+    raw.unlink()
+    meta_info = adopt_base_metadata(text_blob, qraw, q)
+    qraw.unlink()
 
     _, base_types = gguf_arch_and_types(text_blob)
     _, ft_types = gguf_arch_and_types(q)
@@ -129,6 +131,7 @@ def main(argv=None):
                             text=True).stdout.strip()
     info = {'ollama_model': cfg['ollama_model'], 'quantize': cfg['quantize'], 'llama_cpp_commit': commit,
             'metadata_from_base': str(text_blob.name), 'metadata_changed_from_converter': meta_info['changed_keys'],
+            'base_vision_tensors': meta_info['base_vision_tensors'],
             'tensor_types': {'base': base_types, 'ft': ft_types},
             'gguf': [{'file': f.name, 'sha256': sha256(f), 'bytes': f.stat().st_size} for f in files]}
     if base_types != ft_types:

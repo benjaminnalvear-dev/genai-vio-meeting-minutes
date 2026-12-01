@@ -26,10 +26,13 @@ def adopt_base_metadata(base_path: Path, ft_path: Path, out_path: Path) -> dict:
     base, ft = gguf.GGUFReader(str(base_path)), gguf.GGUFReader(str(ft_path))
     b_shapes = {t.name: tuple(int(x) for x in t.shape) for t in base.tensors}
     f_shapes = {t.name: tuple(int(x) for x in t.shape) for t in ft.tensors}
-    if set(b_shapes) != set(f_shapes):
-        raise ValueError(f'los tensores no coinciden: faltan {sorted(set(b_shapes) - set(f_shapes))[:5]}, '
-                         f'sobran {sorted(set(f_shapes) - set(b_shapes))[:5]}')
-    bad = [n for n in b_shapes if b_shapes[n] != f_shapes[n]]
+    # Los GGUF base recientes de Ollama traen también la torre de visión (v.*, mm.*). El afinado solo
+    # cambia el modelo de lenguaje, así que esos tensores se copian sin cambios desde la base.
+    missing = set(b_shapes) - set(f_shapes)
+    extra = set(f_shapes) - set(b_shapes)
+    if extra or any(not n.startswith(('v.', 'mm.')) for n in missing):
+        raise ValueError(f'los tensores no coinciden: faltan {sorted(missing)[:5]}, sobran {sorted(extra)[:5]}')
+    bad = [n for n in f_shapes if b_shapes[n] != f_shapes[n]]
     if bad:
         raise ValueError(f'distinta forma en {bad[:5]}: base {b_shapes[bad[0]]} vs afinado {f_shapes[bad[0]]}')
 
@@ -49,15 +52,17 @@ def adopt_base_metadata(base_path: Path, ft_path: Path, out_path: Path) -> dict:
             changed[field.name] = [ft_fields[field.name], value]
         writer.add_key_value(field.name, value, val_type, sub_type=sub_type)
 
-    for t in ft.tensors:
+    ft_by_name = {t.name: t for t in ft.tensors}
+    tensors = [ft_by_name.get(t.name, t) for t in base.tensors]  # orden de la base; visión desde la base
+    for t in tensors:
         writer.add_tensor_info(t.name, t.data.shape, t.data.dtype, t.data.nbytes, t.tensor_type)
     writer.write_header_to_file()
     writer.write_kv_data_to_file()
     writer.write_ti_data_to_file()
-    for t in ft.tensors:
+    for t in tensors:
         writer.write_tensor_data(t.data, tensor_endianess=ft.endianess)
     writer.close()
-    return {'tensors': len(ft.tensors), 'changed_keys': changed}
+    return {'tensors': len(tensors), 'base_vision_tensors': len(missing), 'changed_keys': changed}
 
 
 if __name__ == '__main__':

@@ -43,7 +43,7 @@ Las dos filas D4 comparten prompt, grafo, Tasks, Auditor y decodificación (temp
    for f in ('log_history.json', 'train_meta.json'):
        shutil.copy(f'{p}/evidence/{f}', '/content/d4_runs/train/')
    ```
-4. Ejecuta la celda 5 (detecta el adapter y no reentrena) y la celda 7 (fusiona, convierte a GGUF Q4_K_M y crea `ministral-3-decisions-ft` en Ollama). El GGUF resultante debe tener sha256 `da5033efa36664714376c87b24c55d8c0eec29b25665b87ae105681d6483f1f6`, el mismo que produjo los resultados (`runs/export/export_meta.json`).
+4. Ejecuta la celda 5 (detecta el adapter y no reentrena). Antes de la celda 7, si Colab trae `torchao` antiguo, quítalo con `!pip uninstall -y torchao` (PEFT 0.21 rechaza `torchao` < 0.16). Luego ejecuta la celda 7: fusiona, cuantiza a Q4_K_M el modelo de lenguaje, copia los metadatos y la torre de visión del GGUF base de Ollama sin cambios, y crea `ministral-3-decisions-ft`. El GGUF resultante tiene sha256 `da5033efa36664714376c87b24c55d8c0eec29b25665b87ae105681d6483f1f6` y digest de Ollama `bff8e971ba8f`: son los mismos pesos que produjeron los resultados (`runs/export/export_meta.json`). Lo verificamos reconstruyéndolo así en Colab el 30-nov-2026.
 5. Corre la misma reunión (M01) con el agente base y con el afinado:
    ```bash
    cd ../deliverable3 && python -u scripts/run_experiment.py --data "../GenAI Constrained+Tool use/Fine Tuning.zip" \
