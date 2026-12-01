@@ -1,0 +1,27 @@
+{
+  "meeting_id": "SY090",
+  "evaluation_notes": [
+    "La fecha queda abierta en u09 ('por ahora no cerremos esto') y se cierra en u20 con un 'queda fijado', seguido de la tarea de la invitación en u21; el hotel en Viña (u06) se reemplaza por las cabañas del Cajón del Maipo en u25; el facilitador externo se rechaza en u13, y 'lo de la agenda de contenidos, habría que ver' (u14) es vago.",
+    "La cotización de cabañas y bus se compromete en u27 y se resume en u29 (una sola tarea); las jefaturas intermedias quedan pendientes en u17 sin condición y la actividad de integración queda pendiente con condición de presupuesto en u33."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Lugar del retiro", "statement": "Realizar el retiro en un hotel de Viña del Mar con salones", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u06"},
+    {"id": "d02", "topic": "Facilitador externo", "statement": "Contratar una consultora externa para facilitar los dos días del retiro", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u13"},
+    {"id": "d03", "topic": "Participación de jefaturas intermedias", "statement": "Incluir a las jefaturas intermedias en el retiro además de los gerentes", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u17"},
+    {"id": "d04", "topic": "Fecha del retiro", "statement": "Realizar el retiro el jueves 14 y viernes 15 de enero", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u20"},
+    {"id": "d05", "topic": "Lugar del retiro", "statement": "Realizar el retiro en las cabañas con sala de reuniones del Cajón del Maipo", "state": "final", "condition": null, "supersedes": "d01", "evidence_id": "u25"},
+    {"id": "d06", "topic": "Actividad de integración", "statement": "Hacer una actividad de integración como canopy el segundo día del retiro", "state": "pending", "condition": "Hasta saber cuánto presupuesto queda después de pagar las cabañas", "supersedes": null, "evidence_id": "u33"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Enviar la invitación del retiro al calendario de todos los gerentes", "assignee": "Speaker 02", "deadline": "2026-12-02", "condition": null, "state": "final", "evidence_id": "u21"},
+    {"id": "t02", "description": "Cotizar las cabañas del Cajón del Maipo y el bus de traslado desde la oficina", "assignee": "Speaker 03", "deadline": "2026-12-04", "condition": null, "state": "final", "evidence_id": "u27"},
+    {"id": "t03", "description": "Preguntar a Sebastián si se incluyen las jefaturas intermedias", "assignee": "Speaker 01", "deadline": "2026-12-07", "condition": null, "state": "final", "evidence_id": "u35"}
+  ],
+  "topic_plan": [
+    {"topic": "Lugar del retiro", "evidence_ids": ["u05", "u06", "u07", "u22", "u23", "u24", "u25", "u26", "u27", "u28", "u29"]},
+    {"topic": "Facilitador externo", "evidence_ids": ["u05", "u10", "u11", "u12", "u13"]},
+    {"topic": "Participación de jefaturas intermedias", "evidence_ids": ["u05", "u15", "u16", "u17", "u35"]},
+    {"topic": "Fecha del retiro", "evidence_ids": ["u05", "u08", "u09", "u10", "u18", "u19", "u20", "u21"]},
+    {"topic": "Actividad de integración", "evidence_ids": ["u31", "u32", "u33", "u34"]}
+  ]
+}

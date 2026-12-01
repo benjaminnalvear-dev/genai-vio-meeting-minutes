@@ -1,0 +1,26 @@
+{
+  "meeting_id": "SY086",
+  "evaluation_notes": [
+    "Cadena A-B-C del vaciado: primera semana de septiembre (u05) y segunda quincena de septiembre (u12, anotada en u13) se reemplazan por la primera semana de octubre, que queda pendiente en u29; cerrar los lunes se descarta en u21 y 'lo de las baldosas hay que verlo' (u23) es vago.",
+    "u17 'queda fijado' el análisis de cloro y u18 es la tarea del kit; el registro de Ignacio se compromete en u10 y se resume en u33 (una sola tarea); la bomba queda abierta en u09 ('por ahora no cerremos esto') y se cierra en u31."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Fecha del vaciado anual", "statement": "Vaciar la piscina la primera semana de septiembre antes de la temporada escolar", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u05"},
+    {"id": "d02", "topic": "Fecha del vaciado anual", "statement": "Vaciar la piscina en la segunda quincena de septiembre, después de fiestas patrias", "state": "superseded", "condition": null, "supersedes": "d01", "evidence_id": "u12"},
+    {"id": "d03", "topic": "Fecha del vaciado anual", "statement": "Vaciar la piscina la primera semana de octubre aprovechando la baja de uso", "state": "pending", "condition": null, "supersedes": "d02", "evidence_id": "u29"},
+    {"id": "d04", "topic": "Frecuencia del análisis de cloro", "statement": "Medir el cloro tres veces al día: en la apertura, a mediodía y al cierre", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u17"},
+    {"id": "d05", "topic": "Cierre de los lunes por mantención", "statement": "Cerrar la piscina al público los lunes completos para hacer mantenciones", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u21"},
+    {"id": "d06", "topic": "Bomba de filtrado", "statement": "Cambiar la bomba de filtrado por una nueva de cinco caballos de fuerza", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u31"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Pedir a Ignacio el registro de horas de uso de la bomba de filtrado", "assignee": "Speaker 03", "deadline": "2026-08-26", "condition": null, "state": "final", "evidence_id": "u10"},
+    {"id": "t02", "description": "Comprar el kit nuevo de medición de cloro", "assignee": "Speaker 02", "deadline": "2026-08-28", "condition": null, "state": "final", "evidence_id": "u18"},
+    {"id": "t03", "description": "Hacer la solicitud de compra de la nueva bomba de filtrado", "assignee": "Speaker 01", "deadline": null, "condition": "Después de recibir el registro de horas de Ignacio", "state": "final", "evidence_id": "u33"}
+  ],
+  "topic_plan": [
+    {"topic": "Fecha del vaciado anual", "evidence_ids": ["u04", "u05", "u06", "u07", "u11", "u12", "u13", "u24", "u25", "u26", "u27", "u28", "u29"]},
+    {"topic": "Frecuencia del análisis de cloro", "evidence_ids": ["u04", "u14", "u15", "u16", "u17", "u18"]},
+    {"topic": "Cierre de los lunes por mantención", "evidence_ids": ["u19", "u20", "u21"]},
+    {"topic": "Bomba de filtrado", "evidence_ids": ["u02", "u04", "u08", "u09", "u10", "u30", "u31", "u32", "u33"]}
+  ]
+}

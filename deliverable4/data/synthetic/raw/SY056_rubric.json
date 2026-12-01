@@ -1,0 +1,24 @@
+{
+  "meeting_id": "SY056",
+  "evaluation_notes": [
+    "El tipo de sistema queda abierto en u09 ('por ahora no cerremos esto') y se cierra en u21 (split rechazado) y u23 ('queda acordado' el VRF), seguido de la tarea de u24; 'habría que ver... después vemos lo otro' (u27) es vago.",
+    "La instalación en enero (u11) se reemplaza implícitamente en u30-u32 por febrero; la carta a la administración se dice en u16 y se repite en u17 (una sola tarea)."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Tipo de sistema de climatización", "statement": "Instalar un sistema de climatización VRF central para los tres pisos de oficinas", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u23"},
+    {"id": "d02", "topic": "Tipo de sistema de climatización", "statement": "Instalar equipos split individuales en cada una de las veintidós oficinas", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u21"},
+    {"id": "d03", "topic": "Fecha de instalación", "statement": "Realizar la instalación del sistema durante la primera quincena de enero", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u11"},
+    {"id": "d04", "topic": "Fecha de instalación", "statement": "Realizar la instalación del sistema entre el 1 y el 14 de febrero", "state": "final", "condition": null, "supersedes": "d03", "evidence_id": "u32"},
+    {"id": "d05", "topic": "Ubicación de las condensadoras", "statement": "Ubicar las condensadoras del sistema VRF en la azotea del edificio", "state": "pending", "condition": "Hasta que la administración del edificio apruebe el uso de la azotea", "supersedes": null, "evidence_id": "u15"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Redactar y enviar la carta a la administración del edificio por la azotea", "assignee": "Speaker 03", "deadline": "2026-09-04", "condition": null, "state": "final", "evidence_id": "u16"},
+    {"id": "t02", "description": "Pedir a los tres instaladores que actualicen sus ofertas solo para VRF", "assignee": "Speaker 02", "deadline": "2026-09-16", "condition": null, "state": "final", "evidence_id": "u24"},
+    {"id": "t03", "description": "Avisar a Paola por correo la nueva fecha de instalación", "assignee": "Speaker 02", "deadline": "2026-09-02", "condition": null, "state": "final", "evidence_id": "u33"}
+  ],
+  "topic_plan": [
+    {"topic": "Tipo de sistema de climatización", "evidence_ids": ["u04", "u05", "u06", "u07", "u08", "u09", "u18", "u19", "u20", "u21", "u22", "u23", "u24", "u25", "u26"]},
+    {"topic": "Fecha de instalación", "evidence_ids": ["u10", "u11", "u12", "u28", "u29", "u30", "u31", "u32", "u33"]},
+    {"topic": "Ubicación de las condensadoras", "evidence_ids": ["u13", "u14", "u15", "u16", "u17"]}
+  ]
+}

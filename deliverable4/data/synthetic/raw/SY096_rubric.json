@@ -1,0 +1,28 @@
+{
+  "meeting_id": "SY096",
+  "evaluation_notes": [
+    "La tarifa es una cadena A → B → C entrelazada con otros temas: mil quinientos (u04) → dos mil (u07) → plan diario más hora suelta, cerrado de forma implícita en u27 ('vamos con lo de ella'). 'Queda fijado' las estaciones (u14) va seguido del trámite del permiso (u15): tarea, la decisión se mantiene.",
+    "'Habría que ver' (u31-u32) es vago; el depósito queda pending sin condición. El lanzamiento queda en 'por ahora no cerremos' (u35) y se cierra en u40. La campaña de Instagram se dice en u41 y se resume en u42: una sola tarea."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Tarifa de arriendo", "statement": "Cobrar mil quinientos pesos por hora de arriendo de cada bicicleta", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u04"},
+    {"id": "d02", "topic": "Tarifa de arriendo", "statement": "Cobrar dos mil pesos por hora, igual que la competencia en Valdivia", "state": "superseded", "condition": null, "supersedes": "d01", "evidence_id": "u07"},
+    {"id": "d03", "topic": "Tarifa de arriendo", "statement": "Ofrecer un plan diario de ocho mil pesos y la hora suelta a mil ochocientos", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u27"},
+    {"id": "d04", "topic": "Estaciones de arriendo", "statement": "Instalar tres estaciones en la plaza de armas, el terminal de buses y el campus universitario", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u14"},
+    {"id": "d05", "topic": "Bicicletas eléctricas", "statement": "Incorporar bicicletas eléctricas a la flota de arriendo", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u21"},
+    {"id": "d06", "topic": "Depósito de garantía", "statement": "Exigir un depósito de garantía de cincuenta mil pesos en efectivo", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u33"},
+    {"id": "d07", "topic": "Fecha de lanzamiento", "statement": "Lanzar el servicio de arriendo de bicicletas el lunes 2 de noviembre", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u40"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Tramitar en la municipalidad el permiso para las tres estaciones", "assignee": "Speaker 05", "deadline": "2026-10-08", "condition": null, "state": "final", "evidence_id": "u15"},
+    {"id": "t02", "description": "Armar las cuarenta bicicletas que llegan del proveedor", "assignee": "Speaker 03", "deadline": "2026-10-30", "condition": null, "state": "final", "evidence_id": "u39"},
+    {"id": "t03", "description": "Preparar la campaña de Instagram para el lanzamiento con el logo nuevo", "assignee": "Speaker 04", "deadline": "2026-10-26", "condition": null, "state": "final", "evidence_id": "u41"}
+  ],
+  "topic_plan": [
+    {"topic": "Tarifa de arriendo", "evidence_ids": ["u03", "u04", "u05", "u06", "u07", "u08", "u09", "u23", "u24", "u25", "u26", "u27"]},
+    {"topic": "Estaciones de arriendo", "evidence_ids": ["u09", "u10", "u11", "u12", "u13", "u14", "u15", "u16", "u17"]},
+    {"topic": "Bicicletas eléctricas", "evidence_ids": ["u18", "u19", "u20", "u21", "u22"]},
+    {"topic": "Depósito de garantía", "evidence_ids": ["u28", "u29", "u30", "u31", "u32", "u33"]},
+    {"topic": "Fecha de lanzamiento", "evidence_ids": ["u34", "u35", "u37", "u38", "u39", "u40", "u41", "u42"]}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "meeting_id": "SY060",
+  "evaluation_notes": [
+    "El canal queda abierto en u08 ('por ahora no cerremos esto') y se cierra implícitamente en u31-u32 ('vamos con lo de Speaker 03'), reemplazando el correo masivo propuesto en u05; 'después vemos lo otro de los sindicatos' (u35-u36) es vago.",
+    "'Queda acordado' el town hall (u16) y la reserva del auditorio de u17 es tarea repetida en u18 (una sola tarea); el nombre queda pendiente con condición en u20."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Canal oficial de comunicación", "statement": "Comunicar todo lo oficial de la fusión por correo masivo desde gerencia", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u05"},
+    {"id": "d02", "topic": "Canal oficial de comunicación", "statement": "Usar una sección especial de la intranet, con preguntas frecuentes, como canal oficial de la fusión", "state": "final", "condition": null, "supersedes": "d01", "evidence_id": "u32"},
+    {"id": "d03", "topic": "Anuncio en redes sociales", "statement": "Publicar la fusión en LinkedIn a primera hora, antes del anuncio interno", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u11"},
+    {"id": "d04", "topic": "Town hall con los trabajadores", "statement": "Realizar el town hall presencial y por streaming el jueves 10 de diciembre a las diez", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u16"},
+    {"id": "d05", "topic": "Nombre de la nueva empresa", "statement": "Anunciar el nombre de la nueva empresa durante el town hall del 10 de diciembre", "state": "pending", "condition": "Hasta que el directorio apruebe el nombre", "supersedes": null, "evidence_id": "u20"},
+    {"id": "d06", "topic": "Carta a domicilio", "statement": "Enviar una carta impresa al domicilio de cada trabajador explicando la fusión", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u27"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Reservar el auditorio y coordinar el streaming del town hall con TI", "assignee": "Speaker 04", "deadline": "2026-12-07", "condition": null, "state": "final", "evidence_id": "u17"},
+    {"id": "t02", "description": "Armar la sección de la fusión en la intranet con las preguntas frecuentes", "assignee": "Speaker 03", "deadline": "2026-12-09", "condition": null, "state": "final", "evidence_id": "u33"},
+    {"id": "t03", "description": "Enviar el plan de comunicación interna a Felipe", "assignee": "Speaker 01", "deadline": "2026-12-03", "condition": null, "state": "final", "evidence_id": "u34"}
+  ],
+  "topic_plan": [
+    {"topic": "Canal oficial de comunicación", "evidence_ids": ["u05", "u06", "u07", "u08", "u29", "u30", "u31", "u32", "u33"]},
+    {"topic": "Anuncio en redes sociales", "evidence_ids": ["u09", "u10", "u11", "u12"]},
+    {"topic": "Town hall con los trabajadores", "evidence_ids": ["u13", "u14", "u15", "u16", "u17", "u18"]},
+    {"topic": "Nombre de la nueva empresa", "evidence_ids": ["u19", "u20", "u21"]},
+    {"topic": "Carta a domicilio", "evidence_ids": ["u23", "u24", "u25", "u26", "u27", "u29"]}
+  ]
+}

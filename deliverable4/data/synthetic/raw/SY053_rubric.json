@@ -1,0 +1,27 @@
+{
+  "meeting_id": "SY053",
+  "evaluation_notes": [
+    "El proveedor queda abierto en u12 ('por ahora no cerremos esto') y se cierra en u36 con Maipo bajo condición; Andes fue rechazado (u09), así que Maipo es final con supersedes null. 'Habría que ver' de u23 es vago.",
+    "'Queda fijada' la entrega única (u31) reemplaza las dos parcialidades propuestas en u21, y la planilla de tallas de u32 es tarea repetida en u33 (una sola tarea)."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Proveedor de uniformes", "statement": "Contratar a Textiles Andes como proveedor de los uniformes de los operarios", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u09"},
+    {"id": "d02", "topic": "Proveedor de uniformes", "statement": "Contratar a Confecciones Maipo como proveedor de los uniformes de los operarios", "state": "final", "condition": "Si las muestras llegan antes del 29 de mayo y pasan la revisión", "supersedes": null, "evidence_id": "u36"},
+    {"id": "d03", "topic": "Modalidad de entrega de los uniformes", "statement": "Recibir los uniformes en dos parcialidades, a fines de junio y a fines de julio", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u21"},
+    {"id": "d04", "topic": "Modalidad de entrega de los uniformes", "statement": "Recibir todos los uniformes en una sola entrega completa el 15 de julio", "state": "final", "condition": null, "supersedes": "d03", "evidence_id": "u31"},
+    {"id": "d05", "topic": "Color de las poleras", "statement": "Definir el color de las poleras entre naranjo de alta visibilidad y azul corporativo", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u26"},
+    {"id": "d06", "topic": "Logo en las prendas", "statement": "Bordar el logo de la empresa en las prendas en lugar de estamparlo", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u19"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Actualizar la planilla de tallas de los operarios con los supervisores", "assignee": "Speaker 05", "deadline": "2026-06-05", "condition": null, "state": "final", "evidence_id": "u32"},
+    {"id": "t02", "description": "Pedir a Confecciones Maipo que envíe las muestras a la bodega central", "assignee": "Speaker 04", "deadline": "2026-05-21", "condition": null, "state": "final", "evidence_id": "u39"},
+    {"id": "t03", "description": "Recibir y revisar las muestras con un par de operarios", "assignee": "Speaker 05", "deadline": null, "condition": "Cuando lleguen las muestras", "state": "final", "evidence_id": "u40"},
+    {"id": "t04", "description": "Informar a don Arturo los acuerdos de la reunión", "assignee": "Speaker 01", "deadline": null, "condition": null, "state": "final", "evidence_id": "u41"}
+  ],
+  "topic_plan": [
+    {"topic": "Proveedor de uniformes", "evidence_ids": ["u04", "u05", "u06", "u07", "u08", "u09", "u10", "u11", "u12", "u14", "u35", "u36", "u37", "u38", "u39", "u40"]},
+    {"topic": "Logo en las prendas", "evidence_ids": ["u15", "u16", "u17", "u18", "u19"]},
+    {"topic": "Modalidad de entrega de los uniformes", "evidence_ids": ["u20", "u21", "u22", "u23", "u29", "u30", "u31"]},
+    {"topic": "Color de las poleras", "evidence_ids": ["u24", "u25", "u26"]}
+  ]
+}

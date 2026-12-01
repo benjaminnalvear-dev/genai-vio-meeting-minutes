@@ -1,0 +1,28 @@
+{
+  "meeting_id": "SY058",
+  "evaluation_notes": [
+    "'Queda fijado' la inauguración (u10) y las invitaciones de u11 son tarea; el catálogo queda abierto en u23 ('por ahora no cerremos esto') y se cierra en u42 con el digital, que reemplaza el impreso propuesto en u20.",
+    "Los grabados de don Sergio son una decisión final con condición (u29); la llamada a la corredora se dice en u30 y se repite en u31 (una sola tarea); 'habría que ver' de u37 es vago."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Fecha de inauguración", "statement": "Inaugurar la exposición el viernes 6 de noviembre a las siete de la tarde", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u10"},
+    {"id": "d02", "topic": "Entrada a la exposición", "statement": "Cobrar una entrada simbólica de mil a dos mil pesos por visitante", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u16"},
+    {"id": "d03", "topic": "Obras de la colección de don Sergio", "statement": "Incluir en la muestra los cuatro grabados prestados por don Sergio", "state": "final", "condition": "Si la póliza cubre el valor que pide don Sergio", "supersedes": null, "evidence_id": "u29"},
+    {"id": "d04", "topic": "Catálogo de la exposición", "statement": "Imprimir trescientos catálogos a color de unas cuarenta páginas para la inauguración", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u20"},
+    {"id": "d05", "topic": "Catálogo de la exposición", "statement": "Publicar un catálogo digital con códigos QR en cada obra y en la entrada", "state": "final", "condition": null, "supersedes": "d04", "evidence_id": "u42"},
+    {"id": "d06", "topic": "Catering de la inauguración", "statement": "Contratar un servicio de catering externo para doscientas personas en la inauguración", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u36"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Diseñar la invitación digital y enviarla a la base de datos", "assignee": "Speaker 02", "deadline": "2026-10-26", "condition": null, "state": "final", "evidence_id": "u11"},
+    {"id": "t02", "description": "Llamar a la corredora para preguntar el monto máximo que cubre la póliza", "assignee": "Speaker 04", "deadline": "2026-10-16", "condition": null, "state": "final", "evidence_id": "u30"},
+    {"id": "t03", "description": "Armar el catálogo digital con los textos de Valentina", "assignee": "Speaker 02", "deadline": "2026-11-03", "condition": null, "state": "final", "evidence_id": "u43"},
+    {"id": "t04", "description": "Imprimir los códigos QR en las cédulas de las obras", "assignee": "Speaker 03", "deadline": null, "condition": "Cuando el catálogo digital esté listo", "state": "final", "evidence_id": "u44"}
+  ],
+  "topic_plan": [
+    {"topic": "Fecha de inauguración", "evidence_ids": ["u06", "u07", "u08", "u09", "u10", "u11", "u18"]},
+    {"topic": "Entrada a la exposición", "evidence_ids": ["u12", "u13", "u14", "u15", "u16", "u18"]},
+    {"topic": "Catálogo de la exposición", "evidence_ids": ["u20", "u21", "u22", "u23", "u24", "u38", "u39", "u40", "u41", "u42", "u43", "u44"]},
+    {"topic": "Obras de la colección de don Sergio", "evidence_ids": ["u25", "u26", "u27", "u28", "u29", "u30", "u31"]},
+    {"topic": "Catering de la inauguración", "evidence_ids": ["u32", "u33", "u34", "u35", "u36", "u37"]}
+  ]
+}

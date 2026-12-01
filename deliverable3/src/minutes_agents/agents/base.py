@@ -32,6 +32,10 @@ class RunConfig:
     cot: bool = True
     max_steps: int = 3
     audit_guards: bool = True  # barandas determinísticas sobre los veredictos del Auditor (guards.py)
+    # Entregable 4: el Agente de Decisiones puede usar otro modelo (afinado), otro prompt y no usar few-shot.
+    decisions_model: str | None = None
+    decisions_prompt: str = 'decisions.v2'
+    decisions_fewshot: bool = True
 
 
 @dataclass

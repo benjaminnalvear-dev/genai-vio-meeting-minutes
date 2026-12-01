@@ -1,0 +1,26 @@
+{
+  "meeting_id": "SY052",
+  "evaluation_notes": [
+    "Cadena de tres propuestas sobre el largo: tres minutos (u04) pasa a noventa segundos (u09) y termina en dos minutos (u28); el logo al final (u23-u24) es comentario vago, no decisión.",
+    "'Queda acordado' la grabación (u18) y el compromiso de u19 es tarea; la música queda abierta en u21 y se cierra en u31; la tarea de las opciones de música se dice en u32 y se resume en u33 (una sola tarea)."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Duración del video", "statement": "Producir un video corporativo de tres minutos con la historia completa de la empresa", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u04"},
+    {"id": "d02", "topic": "Duración del video", "statement": "Reducir el video corporativo a noventa segundos", "state": "superseded", "condition": null, "supersedes": "d01", "evidence_id": "u09"},
+    {"id": "d03", "topic": "Duración del video", "statement": "Producir un video de dos minutos y un corte de treinta segundos para redes", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u28"},
+    {"id": "d04", "topic": "Narrador del video", "statement": "Contratar un actor profesional como narrador en cámara por un millón doscientos", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u14"},
+    {"id": "d05", "topic": "Fecha y lugar de grabación", "statement": "Grabar el video el martes 21 de abril en la planta de Quilicura, jornada completa", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u18"},
+    {"id": "d06", "topic": "Música del video", "statement": "Usar un tema de banco de música con licencia de unos cien mil pesos", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u31"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Coordinar con la jefatura de planta el uso de la línea dos y avisar a los trabajadores", "assignee": "Speaker 02", "deadline": "2026-04-10", "condition": null, "state": "final", "evidence_id": "u19"},
+    {"id": "t02", "description": "Buscar tres opciones de música en el banco y enviarlas al equipo", "assignee": "Speaker 02", "deadline": "2026-04-09", "condition": null, "state": "final", "evidence_id": "u32"},
+    {"id": "t03", "description": "Confirmar a Tomás de la productora el largo del video y la fecha de grabación", "assignee": "Speaker 03", "deadline": "2026-04-07", "condition": null, "state": "final", "evidence_id": "u33"}
+  ],
+  "topic_plan": [
+    {"topic": "Duración del video", "evidence_ids": ["u04", "u05", "u06", "u07", "u08", "u09", "u10", "u25", "u26", "u27", "u28", "u29", "u33"]},
+    {"topic": "Narrador del video", "evidence_ids": ["u11", "u12", "u13", "u14", "u15"]},
+    {"topic": "Fecha y lugar de grabación", "evidence_ids": ["u16", "u17", "u18", "u19", "u33"]},
+    {"topic": "Música del video", "evidence_ids": ["u20", "u21", "u22", "u30", "u31", "u32", "u33"]}
+  ]
+}

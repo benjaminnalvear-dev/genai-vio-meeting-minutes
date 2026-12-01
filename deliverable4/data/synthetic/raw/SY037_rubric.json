@@ -1,0 +1,26 @@
+{
+  "meeting_id": "SY037",
+  "evaluation_notes": [
+    "El NAS local (u05) queda abierto con 'por ahora no cerremos esto' en u09 y se reemplaza en u26 por la nube con cinta, tras un cambio implícito en u25 ('mejor hagámoslo en la nube'). El sitio alterno se rechaza en u14. El simulacro trimestral es final con condición (u29); el tiempo de recuperación queda pendiente sin condición (u34); u35 es vago.",
+    "u18 'queda fijado' (retención de noventa días) es final y u19 es la tarea asociada; el compromiso de u30 se repite en u31 y es una sola tarea."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Destino de los respaldos", "statement": "Comprar un NAS local para respaldo diario del ERP, correo y carpetas compartidas", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u05"},
+    {"id": "d02", "topic": "Destino de los respaldos", "statement": "Respaldar diariamente en la nube y guardar una copia semanal en cinta en el proveedor", "state": "final", "condition": null, "supersedes": "d01", "evidence_id": "u26"},
+    {"id": "d03", "topic": "Sitio alterno", "statement": "Arrendar un sitio alterno físico en Santiago por un millón y medio mensual", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u14"},
+    {"id": "d04", "topic": "Retención de respaldos", "statement": "Retener todos los respaldos durante noventa días antes de eliminarlos", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u18"},
+    {"id": "d05", "topic": "Simulacros de recuperación", "statement": "Realizar un simulacro de recuperación de respaldos cada tres meses", "state": "final", "condition": "Siempre que el proveedor habilite el ambiente de pruebas", "supersedes": null, "evidence_id": "u29"},
+    {"id": "d06", "topic": "Tiempo de recuperación del ERP", "statement": "Fijar en cuatro horas el tiempo máximo de recuperación del ERP", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u34"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Configurar la política de retención de noventa días en el software de respaldo", "assignee": "Speaker 04", "deadline": "2026-09-08", "condition": null, "state": "final", "evidence_id": "u19"},
+    {"id": "t02", "description": "Escribir al proveedor para pedir el ambiente de pruebas", "assignee": "Speaker 03", "deadline": "2026-09-04", "condition": null, "state": "final", "evidence_id": "u30"}
+  ],
+  "topic_plan": [
+    {"topic": "Destino de los respaldos", "evidence_ids": ["u04", "u05", "u06", "u07", "u08", "u09", "u23", "u24", "u25", "u26"]},
+    {"topic": "Sitio alterno", "evidence_ids": ["u10", "u11", "u12", "u13", "u14"]},
+    {"topic": "Retención de respaldos", "evidence_ids": ["u15", "u16", "u17", "u18", "u19"]},
+    {"topic": "Simulacros de recuperación", "evidence_ids": ["u27", "u28", "u29", "u30", "u31"]},
+    {"topic": "Tiempo de recuperación del ERP", "evidence_ids": ["u32", "u33", "u34"]}
+  ]
+}

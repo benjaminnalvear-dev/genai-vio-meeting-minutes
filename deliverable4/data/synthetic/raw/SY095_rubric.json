@@ -1,0 +1,26 @@
+{
+  "meeting_id": "SY095",
+  "evaluation_notes": [
+    "'Queda acordado' las categorías (u06) va seguido del compromiso de redactar las bases (u07), que se repite en u08: es una sola tarea y la decisión se mantiene. El plazo del 29 de mayo (u09) queda en 'por ahora no cerremos' (u11) y se reemplaza por el 12 de junio en u28.",
+    "Las tablets se descartan (u16) y las gift cards quedan final con condición (aporte del centro de padres), sin supersedes por venir tras un rechazo. 'Eso después lo vemos' de los diplomas (u21) es vago; el jurado queda pending sin condición."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Categorías del concurso", "statement": "Convocar en cuento y poesía, en dos ciclos de básica: primero a cuarto y quinto a octavo", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u06"},
+    {"id": "d02", "topic": "Plazo de entrega de los textos", "statement": "Fijar la entrega de los textos para el viernes 29 de mayo", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u09"},
+    {"id": "d03", "topic": "Premios del concurso", "statement": "Entregar tablets a los primeros lugares de cada categoría", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u16"},
+    {"id": "d04", "topic": "Premios del concurso", "statement": "Entregar gift cards de librería de veinte mil pesos más un libro a cada ganador", "state": "final", "condition": "Siempre y cuando el centro de padres aporte los ciento cincuenta mil pesos", "supersedes": null, "evidence_id": "u19"},
+    {"id": "d05", "topic": "Jurado del concurso", "statement": "Conformar el jurado con Gonzalo y una escritora de la comuna", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u25"},
+    {"id": "d06", "topic": "Plazo de entrega de los textos", "statement": "Recibir los textos hasta el viernes 12 de junio en la biblioteca", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u28"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Redactar las bases del concurso con las categorías acordadas y enviarlas para revisión", "assignee": "Speaker 02", "deadline": "2026-05-11", "condition": null, "state": "final", "evidence_id": "u07"},
+    {"id": "t02", "description": "Hablar con la tía Pamela para pedir el aporte del centro de padres", "assignee": "Speaker 03", "deadline": "2026-05-08", "condition": null, "state": "final", "evidence_id": "u20"},
+    {"id": "t03", "description": "Instalar el buzón de recepción de textos en el mesón de la biblioteca", "assignee": "Speaker 02", "deadline": "2026-06-01", "condition": null, "state": "final", "evidence_id": "u29"}
+  ],
+  "topic_plan": [
+    {"topic": "Categorías del concurso", "evidence_ids": ["u03", "u04", "u05", "u06", "u07", "u08"]},
+    {"topic": "Plazo de entrega de los textos", "evidence_ids": ["u09", "u10", "u11", "u26", "u27", "u28", "u29"]},
+    {"topic": "Premios del concurso", "evidence_ids": ["u12", "u13", "u14", "u15", "u16", "u17", "u18", "u19", "u20"]},
+    {"topic": "Jurado del concurso", "evidence_ids": ["u22", "u23", "u24", "u25"]}
+  ]
+}

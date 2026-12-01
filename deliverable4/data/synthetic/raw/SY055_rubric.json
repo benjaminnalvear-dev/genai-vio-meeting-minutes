@@ -1,0 +1,29 @@
+{
+  "meeting_id": "SY055",
+  "evaluation_notes": [
+    "'Queda fijado' Valdivia (u15) y la cotización de alojamiento es tarea dicha en u16 y resumida en u17 (una sola tarea); San Pedro fue rechazado en u10, por eso Valdivia no lo reemplaza. 'Habría que ver eso con calma' (u32) sobre el kayak es vago.",
+    "El transporte queda abierto en u20 ('por ahora no cerremos esto') y se cierra en u41 con bus diurno, que reemplaza el bus nocturno propuesto en u19; el guía es una decisión final con condición."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Destino del viaje", "statement": "Realizar el viaje de estudios a San Pedro de Atacama", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u10"},
+    {"id": "d02", "topic": "Destino del viaje", "statement": "Realizar el viaje de estudios a Valdivia del 26 al 30 de octubre", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u15"},
+    {"id": "d03", "topic": "Transporte a Valdivia", "statement": "Viajar en bus nocturno saliendo el domingo a las diez de la noche", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u19"},
+    {"id": "d04", "topic": "Transporte a Valdivia", "statement": "Viajar en bus diurno con salida el lunes 26 de octubre a las siete", "state": "final", "condition": null, "supersedes": "d03", "evidence_id": "u41"},
+    {"id": "d05", "topic": "Contratación de guía local", "statement": "Contratar un guía local para los dos días de recorrido por los fuertes", "state": "final", "condition": "Si se inscriben al menos treinta alumnos", "supersedes": null, "evidence_id": "u36"},
+    {"id": "d06", "topic": "Seguro de viaje", "statement": "Contratar un seguro de viaje complementario al seguro escolar", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u26"},
+    {"id": "d07", "topic": "Actividades del viaje", "statement": "Incluir una actividad de rafting en el río San Pedro", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u30"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Cotizar el alojamiento en el hostal de Niebla y enviar las cotizaciones", "assignee": "Speaker 02", "deadline": "2026-08-17", "condition": null, "state": "final", "evidence_id": "u16"},
+    {"id": "t02", "description": "Averiguar precios del seguro de viaje con una corredora", "assignee": "Speaker 05", "deadline": null, "condition": null, "state": "final", "evidence_id": "u27"},
+    {"id": "t03", "description": "Pedir a la empresa de buses la cotización en horario de día", "assignee": "Speaker 04", "deadline": "2026-08-14", "condition": null, "state": "final", "evidence_id": "u42"},
+    {"id": "t04", "description": "Preparar y enviar el formulario de inscripción a los apoderados", "assignee": "Speaker 05", "deadline": "2026-08-18", "condition": null, "state": "final", "evidence_id": "u43"}
+  ],
+  "topic_plan": [
+    {"topic": "Destino del viaje", "evidence_ids": ["u05", "u06", "u07", "u08", "u09", "u10", "u11", "u12", "u13", "u14", "u15", "u16", "u17"]},
+    {"topic": "Transporte a Valdivia", "evidence_ids": ["u18", "u19", "u20", "u21", "u38", "u39", "u40", "u41", "u42"]},
+    {"topic": "Seguro de viaje", "evidence_ids": ["u22", "u23", "u24", "u25", "u26", "u27"]},
+    {"topic": "Actividades del viaje", "evidence_ids": ["u28", "u29", "u30", "u31", "u32"]},
+    {"topic": "Contratación de guía local", "evidence_ids": ["u33", "u34", "u35", "u36"]}
+  ]
+}

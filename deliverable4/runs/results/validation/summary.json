@@ -1,0 +1,501 @@
+{
+ "prompt_only": {
+  "primary": {
+   "arm": "prompt_only",
+   "meetings": 10,
+   "seconds_total": 997.4,
+   "json_valid": "10/10",
+   "schema_valid": "10/10",
+   "content_recovered": "10/10",
+   "state_accuracy_matched": 0.989,
+   "assignee_accuracy_matched": 1.0,
+   "deadline_accuracy_matched": 0.795,
+   "evidence_exact_matched": 0.772,
+   "evidence_id_exists": "100/100",
+   "per_meeting": [
+    {
+     "meeting_id": "VA01",
+     "seconds": 129.57,
+     "decisions_pred": 7,
+     "tasks_pred": 4
+    },
+    {
+     "meeting_id": "VA02",
+     "seconds": 97.72,
+     "decisions_pred": 6,
+     "tasks_pred": 5
+    },
+    {
+     "meeting_id": "VA03",
+     "seconds": 83.51,
+     "decisions_pred": 6,
+     "tasks_pred": 4
+    },
+    {
+     "meeting_id": "VA04",
+     "seconds": 87.71,
+     "decisions_pred": 8,
+     "tasks_pred": 4
+    },
+    {
+     "meeting_id": "VA05",
+     "seconds": 157.03,
+     "decisions_pred": 4,
+     "tasks_pred": 5
+    },
+    {
+     "meeting_id": "VA06",
+     "seconds": 108.17,
+     "decisions_pred": 6,
+     "tasks_pred": 3
+    },
+    {
+     "meeting_id": "VA07",
+     "seconds": 63.35,
+     "decisions_pred": 6,
+     "tasks_pred": 4
+    },
+    {
+     "meeting_id": "VA08",
+     "seconds": 151.11,
+     "decisions_pred": 6,
+     "tasks_pred": 4
+    },
+    {
+     "meeting_id": "VA09",
+     "seconds": 64.94,
+     "decisions_pred": 5,
+     "tasks_pred": 4
+    },
+    {
+     "meeting_id": "VA10",
+     "seconds": 54.32,
+     "decisions_pred": 5,
+     "tasks_pred": 4
+    }
+   ],
+   "note": "Emparejamiento aproximado automático; revisar errores manualmente.",
+   "decisions": {
+    "matched": 53,
+    "predicted": 59,
+    "gold": 60,
+    "precision": 0.898,
+    "recall": 0.883,
+    "f1": 0.891
+   },
+   "tasks": {
+    "matched": 39,
+    "predicted": 41,
+    "gold": 40,
+    "precision": 0.951,
+    "recall": 0.975,
+    "f1": 0.963
+   }
+  },
+  "extended": {
+   "strict_f1": {
+    "decisions": 0.874,
+    "tasks": 0.963
+   },
+   "per_trap": {
+    "D: final tras reemplazo": {
+     "gold": 20,
+     "found": 17,
+     "state_ok": 16,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: pending": {
+     "gold": 10,
+     "found": 10,
+     "state_ok": 10,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: rejected": {
+     "gold": 10,
+     "found": 7,
+     "state_ok": 7,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: superseded": {
+     "gold": 20,
+     "found": 19,
+     "state_ok": 19,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "T: relativo (hoy/mañana/día)": {
+     "gold": 40,
+     "found": 39,
+     "state_ok": 39,
+     "deadline_ok": 31,
+     "assignee_ok": 39
+    }
+   },
+   "deadline_errors": {
+    "ok": 31,
+    "dia equivocado": 8,
+    "inventado": 0,
+    "hora mal/falta": 0,
+    "omitido": 0
+   },
+   "task_states_predicted": {
+    "final": 41
+   },
+   "non_participant_assignees": 0,
+   "per_meeting": {
+    "VA01": {
+     "decisions_f1": 0.6153846153846153,
+     "tasks_f1": 1.0,
+     "strict_f1": 0.7307692307692307
+    },
+    "VA02": {
+     "decisions_f1": 1.0,
+     "tasks_f1": 0.888888888888889,
+     "strict_f1": 0.9444444444444444
+    },
+    "VA03": {
+     "decisions_f1": 0.8333333333333334,
+     "tasks_f1": 1.0,
+     "strict_f1": 0.9166666666666667
+    },
+    "VA04": {
+     "decisions_f1": 0.8571428571428571,
+     "tasks_f1": 1.0,
+     "strict_f1": 0.9285714285714286
+    },
+    "VA05": {
+     "decisions_f1": 0.8,
+     "tasks_f1": 0.888888888888889,
+     "strict_f1": 0.8444444444444446
+    },
+    "VA06": {
+     "decisions_f1": 1.0,
+     "tasks_f1": 0.8571428571428571,
+     "strict_f1": 0.9285714285714286
+    },
+    "VA07": {
+     "decisions_f1": 1.0,
+     "tasks_f1": 1.0,
+     "strict_f1": 1.0
+    },
+    "VA08": {
+     "decisions_f1": 1.0,
+     "tasks_f1": 1.0,
+     "strict_f1": 1.0
+    },
+    "VA09": {
+     "decisions_f1": 0.9090909090909091,
+     "tasks_f1": 1.0,
+     "strict_f1": 0.9545454545454546
+    },
+    "VA10": {
+     "decisions_f1": 0.9090909090909091,
+     "tasks_f1": 1.0,
+     "strict_f1": 0.9545454545454546
+    }
+   },
+   "calls_total": 95,
+   "tokens_total": 49199,
+   "invalid_steps_total": 0,
+   "tool_calls_total": 174
+  }
+ },
+ "ft": {
+  "primary": {
+   "arm": "ft",
+   "meetings": 10,
+   "seconds_total": 999.7,
+   "json_valid": "10/10",
+   "schema_valid": "10/10",
+   "content_recovered": "10/10",
+   "state_accuracy_matched": 0.958,
+   "assignee_accuracy_matched": 1.0,
+   "deadline_accuracy_matched": 0.795,
+   "evidence_exact_matched": 0.779,
+   "evidence_id_exists": "107/107",
+   "per_meeting": [
+    {
+     "meeting_id": "VA01",
+     "seconds": 80.24,
+     "decisions_pred": 6,
+     "tasks_pred": 4
+    },
+    {
+     "meeting_id": "VA02",
+     "seconds": 96.62,
+     "decisions_pred": 6,
+     "tasks_pred": 5
+    },
+    {
+     "meeting_id": "VA03",
+     "seconds": 120.97,
+     "decisions_pred": 7,
+     "tasks_pred": 4
+    },
+    {
+     "meeting_id": "VA04",
+     "seconds": 58.26,
+     "decisions_pred": 7,
+     "tasks_pred": 4
+    },
+    {
+     "meeting_id": "VA05",
+     "seconds": 171.65,
+     "decisions_pred": 6,
+     "tasks_pred": 7
+    },
+    {
+     "meeting_id": "VA06",
+     "seconds": 41.44,
+     "decisions_pred": 7,
+     "tasks_pred": 3
+    },
+    {
+     "meeting_id": "VA07",
+     "seconds": 112.5,
+     "decisions_pred": 6,
+     "tasks_pred": 4
+    },
+    {
+     "meeting_id": "VA08",
+     "seconds": 111.57,
+     "decisions_pred": 7,
+     "tasks_pred": 4
+    },
+    {
+     "meeting_id": "VA09",
+     "seconds": 64.85,
+     "decisions_pred": 6,
+     "tasks_pred": 4
+    },
+    {
+     "meeting_id": "VA10",
+     "seconds": 141.63,
+     "decisions_pred": 6,
+     "tasks_pred": 4
+    }
+   ],
+   "note": "Emparejamiento aproximado automático; revisar errores manualmente.",
+   "decisions": {
+    "matched": 56,
+    "predicted": 64,
+    "gold": 60,
+    "precision": 0.875,
+    "recall": 0.933,
+    "f1": 0.903
+   },
+   "tasks": {
+    "matched": 39,
+    "predicted": 43,
+    "gold": 40,
+    "precision": 0.907,
+    "recall": 0.975,
+    "f1": 0.94
+   }
+  },
+  "extended": {
+   "strict_f1": {
+    "decisions": 0.839,
+    "tasks": 0.94
+   },
+   "per_trap": {
+    "D: final tras reemplazo": {
+     "gold": 20,
+     "found": 19,
+     "state_ok": 18,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: pending": {
+     "gold": 10,
+     "found": 10,
+     "state_ok": 10,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: rejected": {
+     "gold": 10,
+     "found": 8,
+     "state_ok": 8,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: superseded": {
+     "gold": 20,
+     "found": 19,
+     "state_ok": 16,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "T: relativo (hoy/mañana/día)": {
+     "gold": 40,
+     "found": 39,
+     "state_ok": 39,
+     "deadline_ok": 31,
+     "assignee_ok": 39
+    }
+   },
+   "deadline_errors": {
+    "ok": 31,
+    "dia equivocado": 8,
+    "inventado": 0,
+    "hora mal/falta": 0,
+    "omitido": 0
+   },
+   "task_states_predicted": {
+    "final": 43
+   },
+   "non_participant_assignees": 0,
+   "per_meeting": {
+    "VA01": {
+     "decisions_f1": 0.6666666666666666,
+     "tasks_f1": 1.0,
+     "strict_f1": 0.8333333333333333
+    },
+    "VA02": {
+     "decisions_f1": 0.8333333333333334,
+     "tasks_f1": 0.888888888888889,
+     "strict_f1": 0.7777777777777778
+    },
+    "VA03": {
+     "decisions_f1": 0.923076923076923,
+     "tasks_f1": 1.0,
+     "strict_f1": 0.9615384615384615
+    },
+    "VA04": {
+     "decisions_f1": 0.923076923076923,
+     "tasks_f1": 1.0,
+     "strict_f1": 0.9615384615384615
+    },
+    "VA05": {
+     "decisions_f1": 1.0,
+     "tasks_f1": 0.7272727272727273,
+     "strict_f1": 0.7803030303030303
+    },
+    "VA06": {
+     "decisions_f1": 0.923076923076923,
+     "tasks_f1": 0.8571428571428571,
+     "strict_f1": 0.8131868131868132
+    },
+    "VA07": {
+     "decisions_f1": 1.0,
+     "tasks_f1": 1.0,
+     "strict_f1": 0.9166666666666667
+    },
+    "VA08": {
+     "decisions_f1": 0.923076923076923,
+     "tasks_f1": 1.0,
+     "strict_f1": 0.9615384615384615
+    },
+    "VA09": {
+     "decisions_f1": 1.0,
+     "tasks_f1": 1.0,
+     "strict_f1": 1.0
+    },
+    "VA10": {
+     "decisions_f1": 0.8333333333333334,
+     "tasks_f1": 1.0,
+     "strict_f1": 0.9166666666666667
+    }
+   },
+   "calls_total": 109,
+   "tokens_total": 45969,
+   "invalid_steps_total": 0,
+   "tool_calls_total": 158
+  }
+ },
+ "meta": {
+  "model": "ministral-3:3b-instruct-2512-q4_K_M",
+  "params": {
+   "temperature": 0,
+   "seed": 42,
+   "num_ctx": 12288,
+   "num_predict": 2400
+  },
+  "ollama_version": "0.40.19",
+  "model_digest": "f04aa1c738f64e13c625b82ae92504fc0260fa6723b509ed1ece0fa188179b1d",
+  "package_commit": "06a1e21",
+  "prompts": {
+   "CHANGELOG.md": "0008dc6bfdc935c41bc447d9f01d6a5a69adfa1bf49d7d1c4b4318ea55052197",
+   "auditor.v1.md": "805756e66f0b634f50ca1864e5dd68515d819f2964a3b7ed33b1a0b8625f0ab4",
+   "auditor.v2.md": "101f2048a8a2ec9a2e59c73300a88915eaa66abee98e0c8a46975de2ff5cc2bd",
+   "auditor.v3.md": "ee3099ee7cfaf9829b52255879fde0ab980cc56709b74d26ea790af3b68f7436",
+   "d2_review.v1.md": "2c53a04b7981894b17f75dc4ce362855046f50538945dc7649d5eafc8e0094fa",
+   "d2_system.v1.md": "50cc704dd1b944057796d663c1a9f772f288b8f2c91d5120952705aae469ff9f",
+   "decisions.v1.md": "5971cd326b663057641172c771fa0a00659ab625f3d924c5a56028f5b6be1f12",
+   "decisions.v2.md": "6ea72b68a2e4133974faff0d1d320c75eba703e1a9f0864dc347a8849bc79593",
+   "decisions.v3.md": "34350dcba00014b8417bdf065fff31698e46fcc6671e3a44f9deb41398480bd9",
+   "fewshot/decisions.TR01.md": "2a9e75e24a8dda412bd4fb655c0e0cfa96489cde7a2cf4ca6f74f716c207f5ee",
+   "fewshot/decisions.TR01.v2.md": "045ed02ec7e0810f88c18df3c757495bb7644c9ea03f21e8225ae95bb5a13f7c",
+   "fewshot/tasks.TR01.md": "7b3a461a7b94bdc86c3b312f06e3e85b08cd632cdcab8544cc4977271666e77b",
+   "tasks.v1.md": "7edac483c5c5f355fc73d1ca6e4f2cba34f88c6fdb73f01bee254a27b00f12c3",
+   "tasks.v2.md": "b0e6e6a4a879eb0bd69e96d7d737be00b57cfb41e8601e0c8e54805b78c5eed3"
+  },
+  "conditions": [
+   "prompt_only",
+   "ft"
+  ],
+  "conditions_run": [
+   "prompt_only",
+   "ft"
+  ],
+  "meeting_ids": [
+   "VA01",
+   "VA02",
+   "VA03",
+   "VA04",
+   "VA05",
+   "VA06",
+   "VA07",
+   "VA08",
+   "VA09",
+   "VA10"
+  ],
+  "evaluated_meetings": {
+   "prompt_only": [
+    "VA01",
+    "VA02",
+    "VA03",
+    "VA04",
+    "VA05",
+    "VA06",
+    "VA07",
+    "VA08",
+    "VA09",
+    "VA10"
+   ],
+   "ft": [
+    "VA01",
+    "VA02",
+    "VA03",
+    "VA04",
+    "VA05",
+    "VA06",
+    "VA07",
+    "VA08",
+    "VA09",
+    "VA10"
+   ]
+  },
+  "failed": [],
+  "stale_results": [],
+  "created": "2026-11-30T01:24:45.132022+00:00",
+  "split": "validation",
+  "demo": false,
+  "limit": null,
+  "decisions_model_digests": {
+   "ministral-3-decisions-ft:latest": "bff8e971ba8fece2041a4a568397df466b3ec9b495e6612fb5be89a5bfdd45f9"
+  },
+  "ollama_version_by_condition": {
+   "prompt_only": "0.40.19",
+   "ft": "0.40.19"
+  },
+  "model_digest_by_condition": {
+   "prompt_only": "f04aa1c738f64e13c625b82ae92504fc0260fa6723b509ed1ece0fa188179b1d",
+   "ft": "f04aa1c738f64e13c625b82ae92504fc0260fa6723b509ed1ece0fa188179b1d"
+  }
+ }
+}

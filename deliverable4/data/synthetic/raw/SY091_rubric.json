@@ -1,0 +1,25 @@
+{
+  "meeting_id": "SY091",
+  "evaluation_notes": [
+    "La ubicación es una cadena A → B → C: cancha (u04) → huerto (u07, aceptado de forma tentativa en u08) → detrás del casino, fijado en u15; el compromiso de limpiar el rincón (u16) es una tarea, no cambia la decisión. El lombricompostaje se descarta y los cajones de madera quedan como final sin supersedes.",
+    "Los turnos quedan en 'por ahora no cerremos' (u29) y se cierran en u33; 'habría que ver lo de la difusión' y 'eso después lo vemos' (u30-u31) son vagos y no se registran; el calendario de turnos se repite en u34 y u35 y es una sola tarea."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Ubicación de las composteras", "statement": "Instalar las composteras en el patio trasero junto a la cancha de básquetbol", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u04"},
+    {"id": "d02", "topic": "Ubicación de las composteras", "statement": "Instalar las composteras en el huerto escolar, que ya tiene agua y cerco", "state": "superseded", "condition": null, "supersedes": "d01", "evidence_id": "u07"},
+    {"id": "d03", "topic": "Ubicación de las composteras", "statement": "Instalar las composteras detrás del casino, junto a los contenedores de basura", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u15"},
+    {"id": "d04", "topic": "Tipo de compostera", "statement": "Usar lombricompostaje con lombrices californianas para procesar los residuos orgánicos", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u21"},
+    {"id": "d05", "topic": "Tipo de compostera", "statement": "Construir cajones de madera de tres compartimentos con madera donada por el centro de padres", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u24"},
+    {"id": "d06", "topic": "Turnos de los cursos", "statement": "Rotar semanalmente a los cursos de quinto a octavo a cargo del compostaje desde el lunes 4 de mayo", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u33"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Limpiar el rincón detrás del casino y retirar los pallets viejos", "assignee": "Speaker 03", "deadline": "2026-04-17", "condition": null, "state": "final", "evidence_id": "u16"},
+    {"id": "t02", "description": "Confirmar con la tesorera cuántos fondos de la kermés quedan para la madera", "assignee": "Speaker 04", "deadline": "2026-04-17", "condition": null, "state": "final", "evidence_id": "u25"},
+    {"id": "t03", "description": "Armar el calendario de turnos y enviarlo a los profesores jefes", "assignee": "Speaker 02", "deadline": "2026-04-20", "condition": null, "state": "final", "evidence_id": "u34"}
+  ],
+  "topic_plan": [
+    {"topic": "Ubicación de las composteras", "evidence_ids": ["u04", "u05", "u06", "u07", "u08", "u09", "u10", "u11", "u13", "u14", "u15", "u16"]},
+    {"topic": "Tipo de compostera", "evidence_ids": ["u17", "u18", "u19", "u20", "u21", "u22", "u23", "u24", "u25"]},
+    {"topic": "Turnos de los cursos", "evidence_ids": ["u27", "u28", "u29", "u32", "u33", "u34", "u35"]}
+  ]
+}

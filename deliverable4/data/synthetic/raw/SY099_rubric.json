@@ -1,0 +1,29 @@
+{
+  "meeting_id": "SY099",
+  "evaluation_notes": [
+    "El registro manual en planilla (u06) se reemplaza por data loggers en u12. 'Queda fijado' el rango de dos a ocho grados (u17) va seguido de la revisión de equipos (u18): tarea, la decisión se mantiene. 'Habría que ver lo de los pallets' (u26-u27) es vago y no se registra.",
+    "Cambiar de proveedor y la segunda cámara son rechazos explícitos; la mantención queda pending sin condición. El horario de carga queda en 'por ahora no cerremos' (u36) y se cierra en u39. El informe al supermercado se compromete en u40 y se resume en u41: una sola tarea."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Registro de temperatura en ruta", "statement": "Registrar la temperatura manualmente cada dos horas en una planilla llenada por los choferes", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u06"},
+    {"id": "d02", "topic": "Registro de temperatura en ruta", "statement": "Instalar data loggers con descarga USB en los doce camiones refrigerados", "state": "final", "condition": null, "supersedes": "d01", "evidence_id": "u12"},
+    {"id": "d03", "topic": "Rango de temperatura en camiones", "statement": "Operar los camiones refrigerados de lácteos y cecinas entre dos y ocho grados", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u17"},
+    {"id": "d04", "topic": "Proveedor de camiones", "statement": "Reemplazar a Transportes del Sur como proveedor de camiones refrigerados", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u23"},
+    {"id": "d05", "topic": "Frecuencia de mantención", "statement": "Realizar mantención mensual de los equipos de frío con registro firmado por el técnico", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u29"},
+    {"id": "d06", "topic": "Segunda cámara de frío", "statement": "Instalar una segunda cámara de frío en bodega por unos dieciocho millones", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u33"},
+    {"id": "d07", "topic": "Horario de carga", "statement": "Iniciar la carga de los camiones a las cinco de la mañana desde el lunes 7 de septiembre", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u39"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Cotizar los data loggers con Sebastián y con otro proveedor", "assignee": "Speaker 04", "deadline": "2026-09-04", "condition": null, "state": "final", "evidence_id": "u13"},
+    {"id": "t02", "description": "Revisar los equipos de frío y los sellos de las puertas de los termos", "assignee": "Speaker 03", "deadline": "2026-09-09", "condition": null, "state": "final", "evidence_id": "u18"},
+    {"id": "t03", "description": "Preparar y enviar el informe de la cadena de frío al supermercado", "assignee": "Speaker 04", "deadline": "2026-09-03", "condition": null, "state": "final", "evidence_id": "u40"}
+  ],
+  "topic_plan": [
+    {"topic": "Registro de temperatura en ruta", "evidence_ids": ["u05", "u06", "u07", "u08", "u09", "u10", "u11", "u12", "u13"]},
+    {"topic": "Rango de temperatura en camiones", "evidence_ids": ["u14", "u15", "u16", "u17", "u18"]},
+    {"topic": "Proveedor de camiones", "evidence_ids": ["u21", "u22", "u23"]},
+    {"topic": "Frecuencia de mantención", "evidence_ids": ["u24", "u25", "u27", "u28", "u29"]},
+    {"topic": "Segunda cámara de frío", "evidence_ids": ["u30", "u31", "u32", "u33", "u34"]},
+    {"topic": "Horario de carga", "evidence_ids": ["u35", "u36", "u37", "u38", "u39"]}
+  ]
+}

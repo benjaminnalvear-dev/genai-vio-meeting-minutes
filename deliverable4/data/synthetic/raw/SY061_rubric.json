@@ -1,0 +1,25 @@
+{
+  "meeting_id": "SY061",
+  "evaluation_notes": [
+    "Cadena de fecha A→B→C (19 de abril → sábado 25 → domingo 26); el 25 se 'anota por mientras' y luego se reemplaza implícitamente en u24-u26. La costanera se descarta (rejected) y el parque es final con supersedes null; tras el 'queda fijado' de u19 viene la tarea del permiso.",
+    "El valor de inscripción se deja abierto en u12 ('por ahora no cerremos esto') y se cierra en u34. 'Después vemos lo otro, habría que ver' (u28) sobre medallas no es decisión. El compromiso con los auspiciadores se repite en u36 y u37: es una sola tarea."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Fecha de la carrera", "statement": "Realizar la carrera solidaria el domingo 19 de abril en la mañana", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u05"},
+    {"id": "d02", "topic": "Fecha de la carrera", "statement": "Realizar la carrera solidaria el sábado 25 de abril para evitar la corrida del banco", "state": "superseded", "condition": null, "supersedes": "d01", "evidence_id": "u09"},
+    {"id": "d03", "topic": "Fecha de la carrera", "statement": "Realizar la carrera solidaria el domingo 26 de abril", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u26"},
+    {"id": "d04", "topic": "Recorrido de la carrera", "statement": "Realizar el recorrido de la carrera por la costanera cortando la avenida", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u16"},
+    {"id": "d05", "topic": "Recorrido de la carrera", "statement": "Realizar un recorrido de cinco kilómetros por el circuito interior del parque", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u19"},
+    {"id": "d06", "topic": "Valor de la inscripción", "statement": "Cobrar ocho mil pesos la inscripción general y cuatro mil a menores de doce años", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u34"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Solicitar a la oficina de deportes el permiso de uso del parque", "assignee": "Speaker 03", "deadline": "2026-03-20", "condition": null, "state": "final", "evidence_id": "u20"},
+    {"id": "t02", "description": "Armar el formulario de inscripción en línea con pago por transferencia", "assignee": "Speaker 02", "deadline": "2026-03-23", "condition": null, "state": "final", "evidence_id": "u29"},
+    {"id": "t03", "description": "Escribir a la panadería y la farmacia del barrio para pedir apoyo con agua y fruta", "assignee": "Speaker 04", "deadline": "2026-03-19", "condition": null, "state": "final", "evidence_id": "u36"}
+  ],
+  "topic_plan": [
+    {"topic": "Fecha de la carrera", "evidence_ids": ["u04", "u05", "u06", "u08", "u09", "u10", "u23", "u24", "u25", "u26", "u27", "u40"]},
+    {"topic": "Recorrido de la carrera", "evidence_ids": ["u13", "u14", "u15", "u16", "u17", "u18", "u19", "u20", "u40"]},
+    {"topic": "Valor de la inscripción", "evidence_ids": ["u11", "u12", "u32", "u33", "u34", "u35", "u40"]}
+  ]
+}

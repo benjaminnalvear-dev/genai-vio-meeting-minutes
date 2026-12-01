@@ -1,0 +1,25 @@
+{
+  "meeting_id": "SY070",
+  "evaluation_notes": [
+    "Tras el 'queda fijado' de la agencia (u05) viene la tarea de enviar el contrato. Mantener verde oscuro y blanco se propone en u07, el tema se deja 'pendiente un rato' (u09) y se cierra en u24 con verde oliva y amarillo trigo (supersedes la propuesta de u07). Quitar la espiga se rechaza en u13.",
+    "'Habría que ver' sobre los uniformes (u17) no es decisión. El envío del manual se dice en u15 y se resume en u16: una sola tarea. La consulta a los socios queda pending en u28."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Agencia de diseño", "statement": "Encargar el rediseño a Estudio Raíz por un millón doscientos con manual de marca", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u05"},
+    {"id": "d02", "topic": "Paleta de colores", "statement": "Mantener los colores actuales verde oscuro y blanco en el nuevo logo", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u07"},
+    {"id": "d03", "topic": "Paleta de colores", "statement": "Usar verde oliva y amarillo trigo como colores del nuevo logo", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u24"},
+    {"id": "d04", "topic": "Símbolo de la espiga", "statement": "Quitar la espiga del logotipo por considerarla anticuada", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u13"},
+    {"id": "d05", "topic": "Consulta a los socios", "statement": "Definir si las propuestas de logo se votan en la asamblea de socios de diciembre", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u28"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Enviar a Estudio Raíz el contrato para la firma", "assignee": "Speaker 02", "deadline": "2026-11-20", "condition": null, "state": "final", "evidence_id": "u06"},
+    {"id": "t02", "description": "Enviar a la agencia el manual antiguo y los archivos originales del logo", "assignee": "Speaker 04", "deadline": "2026-11-19", "condition": null, "state": "final", "evidence_id": "u15"},
+    {"id": "t03", "description": "Preparar una presentación para el consejo con la cotización y la paleta", "assignee": "Speaker 03", "deadline": "2026-11-24", "condition": null, "state": "final", "evidence_id": "u29"}
+  ],
+  "topic_plan": [
+    {"topic": "Agencia de diseño", "evidence_ids": ["u02", "u03", "u04", "u05", "u06"]},
+    {"topic": "Paleta de colores", "evidence_ids": ["u07", "u08", "u09", "u21", "u22", "u23", "u24", "u25"]},
+    {"topic": "Símbolo de la espiga", "evidence_ids": ["u10", "u11", "u12", "u13", "u14"]},
+    {"topic": "Consulta a los socios", "evidence_ids": ["u26", "u27", "u28", "u29"]}
+  ]
+}

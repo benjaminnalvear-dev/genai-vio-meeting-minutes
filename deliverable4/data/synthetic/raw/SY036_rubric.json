@@ -1,0 +1,26 @@
+{
+  "meeting_id": "SY036",
+  "evaluation_notes": [
+    "La encuesta por correo (u08) queda abierta con 'por ahora no cerremos esto' en u09 y 21 turnos después se reemplaza por la encuesta telefónica (u30). La consultora (u17) y la postergación de la visita (u25) son rechazos explícitos; u21 ('habría que ver') es vago.",
+    "u11 'queda acordado' (entrega el 30 de octubre) es final y u12 es la tarea asociada; el compromiso de u31 se repite en u32 y es una sola tarea; el magíster queda pendiente sin condición en u39."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Fecha de entrega del informe", "statement": "Entregar el informe de autoevaluación a la CNA el viernes 30 de octubre", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u11"},
+    {"id": "d02", "topic": "Redacción del informe", "statement": "Contratar a la consultora Acredita por nueve millones para redactar el informe completo", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u17"},
+    {"id": "d03", "topic": "Encuesta a egresados", "statement": "Enviar una encuesta por correo a toda la base de egresados", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u08"},
+    {"id": "d04", "topic": "Encuesta a egresados", "statement": "Realizar en septiembre una encuesta telefónica a trescientos egresados con el call center", "state": "final", "condition": null, "supersedes": "d03", "evidence_id": "u30"},
+    {"id": "d05", "topic": "Visita de pares evaluadores", "statement": "Pedir a la CNA postergar la visita de pares evaluadores hasta marzo", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u25"},
+    {"id": "d06", "topic": "Acreditación del magíster", "statement": "Acreditar el magíster junto con el pregrado aprovechando la misma visita de pares", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u39"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Armar la carta Gantt con los hitos hasta el 30 de octubre y subirla a la carpeta compartida", "assignee": "Speaker 02", "deadline": "2026-08-17", "condition": null, "state": "final", "evidence_id": "u12"},
+    {"id": "t02", "description": "Escribir a la Dirección de Egresados para agendar el inicio de las llamadas", "assignee": "Speaker 05", "deadline": "2026-08-12", "condition": null, "state": "final", "evidence_id": "u31"}
+  ],
+  "topic_plan": [
+    {"topic": "Fecha de entrega del informe", "evidence_ids": ["u02", "u03", "u04", "u05", "u10", "u11", "u12"]},
+    {"topic": "Redacción del informe", "evidence_ids": ["u13", "u14", "u15", "u16", "u17", "u18", "u21"]},
+    {"topic": "Encuesta a egresados", "evidence_ids": ["u06", "u07", "u08", "u09", "u27", "u28", "u29", "u30", "u31", "u32", "u33"]},
+    {"topic": "Visita de pares evaluadores", "evidence_ids": ["u22", "u23", "u24", "u25", "u26"]},
+    {"topic": "Acreditación del magíster", "evidence_ids": ["u36", "u37", "u38", "u39"]}
+  ]
+}

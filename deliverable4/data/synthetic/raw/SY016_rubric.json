@@ -1,0 +1,28 @@
+{
+  "meeting_id": "SY016",
+  "evaluation_notes": [
+    "Cadena de tres herramientas: Zendesk (u05), Freshdesk (propuesto en u11) y GLPI aprobado en u30. En u15 se dice 'por ahora no cerremos lo de la herramienta' y se cierra en u30. La marcha blanca es final con condición (u36).",
+    "u20 'queda fijado' el SLA y u21 es una tarea relacionada. La instalación de GLPI se compromete en u31 y se resume en u32 (una tarea). u09 sobre reportes es vago y no es decisión."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Herramienta de tickets", "statement": "Implementar Zendesk como sistema de tickets de la mesa de ayuda", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u05"},
+    {"id": "d02", "topic": "Herramienta de tickets", "statement": "Usar Freshdesk como sistema de tickets por tener un plan más barato", "state": "superseded", "condition": null, "supersedes": "d01", "evidence_id": "u11"},
+    {"id": "d03", "topic": "Herramienta de tickets", "statement": "Implementar GLPI en un servidor propio, sin licencias y con los datos en Chile", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u30"},
+    {"id": "d04", "topic": "Tiempos de respuesta del soporte", "statement": "Dar primera respuesta en cuatro horas hábiles a prioridad alta y en veinticuatro a normal", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u20"},
+    {"id": "d05", "topic": "Canal de WhatsApp para soporte", "statement": "Abrir un WhatsApp de soporte como canal de atención a los usuarios", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u25"},
+    {"id": "d06", "topic": "Marcha blanca del sistema", "statement": "Iniciar la marcha blanca del sistema de tickets con ventas el lunes 24 de agosto", "state": "final", "condition": "Si el servidor nuevo está instalado antes del 17 de agosto", "supersedes": null, "evidence_id": "u36"},
+    {"id": "d07", "topic": "Soporte fuera de horario", "statement": "Definir cómo se atiende el soporte fuera de horario para el personal de bodega", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u40"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Documentar los SLA en la wiki interna con ejemplos de cada prioridad", "assignee": "Speaker 03", "deadline": "2026-08-06", "condition": null, "state": "final", "evidence_id": "u21"},
+    {"id": "t02", "description": "Instalar GLPI en el servidor de pruebas", "assignee": "Speaker 04", "deadline": "2026-08-07", "condition": null, "state": "final", "evidence_id": "u31"},
+    {"id": "t03", "description": "Avisar al jefe de ventas del inicio de la marcha blanca", "assignee": "Speaker 02", "deadline": null, "condition": "Cuando el servidor nuevo esté listo", "state": "final", "evidence_id": "u38"}
+  ],
+  "topic_plan": [
+    {"topic": "Herramienta de tickets", "evidence_ids": ["u03", "u05", "u06", "u07", "u08", "u10", "u11", "u12", "u13", "u14", "u15", "u28", "u29", "u30", "u31", "u32", "u33"]},
+    {"topic": "Tiempos de respuesta del soporte", "evidence_ids": ["u15", "u16", "u17", "u18", "u19", "u20", "u21"]},
+    {"topic": "Canal de WhatsApp para soporte", "evidence_ids": ["u22", "u23", "u24", "u25", "u26"]},
+    {"topic": "Marcha blanca del sistema", "evidence_ids": ["u34", "u35", "u36", "u37", "u38"]},
+    {"topic": "Soporte fuera de horario", "evidence_ids": ["u39", "u40"]}
+  ]
+}

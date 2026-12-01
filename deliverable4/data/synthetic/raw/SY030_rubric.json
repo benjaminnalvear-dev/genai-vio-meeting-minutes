@@ -1,0 +1,24 @@
+{
+  "meeting_id": "SY030",
+  "evaluation_notes": [
+    "La fundación se deja abierta en u07 ('por ahora no cerremos') y se cierra en u28 con Manos del Sur; el sábado 12 (u10) se reemplaza implícitamente en u17 ('mejor movámoslo al viernes 18') y 'queda acordado' en u18, seguido del compromiso del bus (u19), que es tarea.",
+    "La participación obligatoria de jefaturas se descarta en u22; 'habría que ver el tema de los seguros' (u30) es vaga; la encuesta se dice en u25 y se resume en u26, es una sola tarea."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Fundación beneficiaria", "statement": "Trabajar con la fundación Manos del Sur en la jornada y durante 2027", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u28"},
+    {"id": "d02", "topic": "Fecha de la jornada de voluntariado", "statement": "Realizar la jornada de voluntariado el sábado 12 de diciembre", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u10"},
+    {"id": "d03", "topic": "Fecha de la jornada de voluntariado", "statement": "Realizar la jornada de voluntariado el viernes 18 de diciembre en horario laboral", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u18"},
+    {"id": "d04", "topic": "Participación de jefaturas", "statement": "Hacer obligatoria la participación de todas las jefaturas en el voluntariado", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u22"},
+    {"id": "d05", "topic": "Horas pagadas de voluntariado", "statement": "Otorgar ocho horas pagadas al año por trabajador para hacer voluntariado", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u33"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Cotizar el bus para el traslado a la jornada de voluntariado", "assignee": "Speaker 01", "deadline": "2026-12-03", "condition": null, "state": "final", "evidence_id": "u19"},
+    {"id": "t02", "description": "Enviar una encuesta de interés en el voluntariado a todo el personal", "assignee": "Speaker 03", "deadline": "2026-12-02", "condition": null, "state": "final", "evidence_id": "u25"}
+  ],
+  "topic_plan": [
+    {"topic": "Fundación beneficiaria", "evidence_ids": ["u05", "u06", "u07", "u27", "u28", "u29"]},
+    {"topic": "Fecha de la jornada de voluntariado", "evidence_ids": ["u08", "u09", "u10", "u11", "u12", "u13", "u17", "u18", "u19"]},
+    {"topic": "Participación de jefaturas", "evidence_ids": ["u20", "u21", "u22", "u23"]},
+    {"topic": "Horas pagadas de voluntariado", "evidence_ids": ["u32", "u33"]}
+  ]
+}

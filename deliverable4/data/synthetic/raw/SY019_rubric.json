@@ -1,0 +1,24 @@
+{
+  "meeting_id": "SY019",
+  "evaluation_notes": [
+    "El retiro semanal con la empresa actual (u05) se deja abierto en u08 ('por ahora no cerremos esto') y se reemplaza en u22 por el retiro dos veces por semana. La quema de despuntes se descarta en u11.",
+    "u14 'queda acordado' los puntos limpios y u15 es una tarea relacionada. La llamada a Puente Alto se compromete en u24 y se resume en u25 (una tarea). u18 sobre el aceite de las máquinas es vago y no es decisión."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Retiro de escombros", "statement": "Mantener el retiro de escombros una vez por semana con la empresa actual", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u05"},
+    {"id": "d02", "topic": "Retiro de escombros", "statement": "Retirar los escombros dos veces por semana, lunes y jueves, con la empresa de Puente Alto", "state": "final", "condition": null, "supersedes": "d01", "evidence_id": "u22"},
+    {"id": "d03", "topic": "Quema de despuntes de madera", "statement": "Quemar los despuntes de madera al fondo del terreno para reducir su volumen", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u11"},
+    {"id": "d04", "topic": "Puntos limpios en la faena", "statement": "Instalar tres puntos limpios en la faena para madera, metal y plásticos", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u14"},
+    {"id": "d05", "topic": "Venta de chatarra", "statement": "Vender la chatarra de fierro de la obra a una recicladora por kilo", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u28"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Instalar letreros de señalización en los tres puntos limpios", "assignee": "Speaker 03", "deadline": "2026-11-13", "condition": null, "state": "final", "evidence_id": "u15"},
+    {"id": "t02", "description": "Llamar a la empresa de Puente Alto para coordinar el primer retiro", "assignee": "Speaker 02", "deadline": "2026-11-12", "condition": null, "state": "final", "evidence_id": "u24"}
+  ],
+  "topic_plan": [
+    {"topic": "Retiro de escombros", "evidence_ids": ["u03", "u04", "u05", "u06", "u07", "u08", "u09", "u19", "u20", "u21", "u22", "u23", "u24", "u25", "u26"]},
+    {"topic": "Quema de despuntes de madera", "evidence_ids": ["u10", "u11", "u12"]},
+    {"topic": "Puntos limpios en la faena", "evidence_ids": ["u13", "u14", "u15", "u17"]},
+    {"topic": "Venta de chatarra", "evidence_ids": ["u27", "u28", "u29"]}
+  ]
+}

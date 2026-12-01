@@ -1,0 +1,232 @@
+% Deliverable 4 -- one-page technical document. Compile with: pdflatex D4.tex
+% Links: Hugging Face adapter and video (open access)
+\newcommand{\hfurl}{https://huggingface.co/Educoy/ministral-3-3b-actas-decisiones}
+\newcommand{\videourl}{https://youtu.be/XqQdi6iUQaA}
+\newcommand{\repourl}{https://github.com/benjaminnalvear-dev/genai-vio-meeting-minutes}
+
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amsmath}
+\usepackage{array,tabularx}
+\usepackage{amssymb}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+
+% ---------- page (US letter, manual geometry) ----------
+\pdfpagewidth=8.5in \pdfpageheight=11in
+\paperwidth=8.5in \paperheight=11in
+\hoffset=-1in \voffset=-1in
+\oddsidemargin=0.5in \evensidemargin=0.5in
+\textwidth=7.5in
+\topmargin=0.38in \headheight=0pt \headsep=0pt
+\textheight=10.3in \footskip=0pt
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\renewcommand{\normalsize}{\fontsize{8.6}{10.3}\selectfont}
+\renewcommand{\small}{\fontsize{7.7}{9.2}\selectfont}
+\normalsize
+
+% ---------- colours ----------
+\definecolor{navy}{HTML}{1B2B3F}
+\definecolor{teal}{HTML}{1E6E68}
+\definecolor{tealbg}{HTML}{E3F1EF}
+\definecolor{rust}{HTML}{B0442C}
+\definecolor{grey}{HTML}{5C6670}
+\definecolor{lightgrey}{HTML}{EEF1F4}
+\definecolor{boxgrey}{HTML}{F2F4F7}
+\definecolor{barA}{HTML}{B9C2CC}
+\definecolor{barB}{HTML}{6D7C8C}
+
+\newcommand{\sect}[1]{\par\vspace{4pt}{\fontsize{10.8}{12.5}\selectfont\bfseries\color{navy}#1}\par\vspace{2pt}}
+% hyperlinks with pdfTeX primitives (works without hyperref)
+\newcommand{\lnk}[2]{\leavevmode\pdfstartlink attr{/Border[0 0 0]} user{/Subtype/Link/A<</S/URI/URI(#1)>>}\textcolor{teal}{\bfseries #2}\pdfendlink}
+\newcommand{\sep}{\ \textcolor{grey}{\tiny$\blacksquare$}\ }
+\newcommand{\code}[1]{\texttt{#1}}
+% coloured table rows without colortbl: full-width bar drawn under the row
+\newcommand{\rowbar}[2]{\noalign{{\color{#1}\hrule height #2}\vskip-#2}}
+\newcommand{\thickrule}{\noalign{{\color{navy}\hrule height 0.8pt}}}
+\newcommand{\thinrule}{\noalign{{\color{barA}\hrule height 0.4pt}}}
+
+\begin{document}
+% ================= HEADER =================
+{\color{teal}\bfseries\small GENERATIVE ARTIFICIAL INTELLIGENCE (580694)\hfill DELIVERABLE 4}\par
+\vspace{4pt}
+{\fontsize{19.5}{22}\selectfont\bfseries\color{navy}Fine-tuning the Decisions agent for verifiable meeting minutes}\par
+\vspace{4pt}
+{\small Benjamín Alvear\sep Xavier Godoy\sep Eduardo Ruiz\sep Damián Vera\sep\textcolor{grey}{Universidad de Concepción}\hfill
+\lnk{\hfurl}{Hugging Face adapter}\sep\lnk{\videourl}{Video}\sep\textcolor{grey}{30 November 2026}}\par
+\vspace{3pt}{\color{barA}\hrule height 0.5pt}
+
+% ================= WHY =================
+\sect{Why fine-tune Decisions, and not prompt it again?}
+The system turns Spanish transcripts into JSON minutes: decisions with a state (\code{final}, \code{superseded}, \code{rejected}, \code{pending}) and a replacement link, tasks with owner and deadline, and an evidence turn per item.
+D1 found that direct prompting turned proposals into decisions and lost revisions; D2 added constrained JSON and tools.
+The D3 traces placed the error in the Decisions agent: decision F1 fell from 0.673 to 0.556 (D3 report) and M09 collapsed a revision chain.
+Prompting had stopped helping: removing the Finalizer's overlap rule added 0.001 F1, dropping the few-shot reached 0.583, and the rewritten prompt \code{decisions.v3} still recovered only 4/11 superseded and 2/11 rejected decisions.
+We trained the Decisions weights on full revision histories and kept every other part of the system fixed.
+
+\vspace{3pt}
+% ================= GRAPH =================
+\begin{center}
+\begin{tikzpicture}[
+  font=\fontsize{7.2}{8.2}\selectfont,
+  box/.style={draw=navy!70, fill=boxgrey, rounded corners=2pt, align=center, minimum height=8.4mm, inner sep=2.5pt},
+  ft/.style={draw=teal, line width=1.3pt, fill=tealbg, rounded corners=2pt, align=center, minimum height=8.4mm, inner sep=2.5pt},
+  codebox/.style={box, fill=white, dashed},
+  arr/.style={-{Stealth[length=4pt]}, navy!80, line width=0.6pt},
+  back/.style={-{Stealth[length=4pt]}, rust, line width=0.6pt},
+  lab/.style={font=\fontsize{6.3}{7}\selectfont, color=grey, align=center}
+]
+\node[box, text width=12mm] (in) {\textbf{Transcript}\\turns + date};
+\node[ft, text width=21mm, right=11mm of in] (dec) {\textbf{Decisions}\\\textcolor{teal}{\textbf{QLoRA weights}}\\\code{decisions.v3}};
+\node[box, text width=15mm, right=12mm of dec] (tas) {\textbf{Tasks}\\owner + deadline};
+\node[box, text width=15mm, right=12mm of tas] (aud) {\textbf{Auditor}\\checks each item};
+\node[codebox, text width=10mm, right=12mm of aud] (gua) {\textbf{Guards}\\code};
+\node[codebox, text width=12mm, right=12mm of gua] (fin) {\textbf{Finalizer}\\code};
+\node[box, text width=11mm, right=8mm of fin] (out) {\textbf{Minutes}\\JSON};
+\node[above=0.3mm of dec, fill=teal, text=white, font=\fontsize{6.2}{7}\selectfont\bfseries, inner sep=1.6pt, rounded corners=1pt] {FINE-TUNED AGENT};
+\draw[arr] (in) -- node[lab, above]{transcript} (dec);
+\draw[arr] (dec) -- node[lab, above]{plan +\\decisions} (tas);
+\draw[arr] (tas) -- node[lab, above]{decisions\\+ tasks} (aud);
+\draw[arr] (aud) -- node[lab, above]{verdicts\\+ route} (gua);
+\draw[arr] (gua) -- node[lab, above]{finish or\\round 2} (fin);
+\draw[arr] (fin) -- (out);
+\draw[back] ($(gua.south)+(-1mm,0)$) -- ++(0,-3.4mm) -| node[lab, pos=0.22, above, text=rust, yshift=-0.8mm]{flagged tasks} (tas.south);
+\draw[back] ($(gua.south)+(1mm,0)$) -- ++(0,-7.4mm) -| node[lab, pos=0.4, above, text=rust, yshift=-0.8mm]{flagged decisions} (dec.south);
+\node[lab, anchor=north west, align=left] at ($(fin.south west)+(0,-1.2mm)$) {First revision returns to audit;\\the second goes to the Finalizer.};
+\end{tikzpicture}\\[-1pt]
+{\fontsize{7.2}{8.6}\selectfont\color{grey}Each agent calls deterministic tools or finishes within three steps. Only Decisions has new weights; Tasks and Auditor keep the base model.}
+\end{center}
+\vspace{-6pt}
+
+% ================= TRAINING =================
+\sect{Training data and configuration}
+\begin{minipage}[t]{0.64\textwidth}
+\textbf{Supervision.} Claude Opus 5.5 generated and labeled 80 Spanish meetings in independent batches.
+Each trajectory pairs a transcript with a revision-cue tool call, its deterministic reply and labeled JSON (state, condition, replacement link and evidence turn).
+Split by meeting: 72 train (433 decisions), 8 held out for loss (43).
+The team reviewed content, state and evidence for 31 decisions in five training meetings.
+Against M01--M10, shared IDs and maximum normalized 8-gram overlap were both zero.
+
+\vspace{2pt}
+\textbf{QLoRA.} Ministral 3 3B Instruct 2512 (BF16 checkpoint), NF4 double quantization, FP16 compute, attention and MLP projections, rank 16, $\alpha=32$, dropout 0.05, 24.7\,M trainable parameters.
+Assistant-only loss, paged AdamW 8-bit, LR $2{\times}10^{-4}$ (cosine), 5\% warm-up, batch $1{\times}8$ accumulation, sequence length 6,144, seed 42.
+Three epochs, 27 steps, 31.9 min on a Tesla T4.
+LoRA merged and exported to Ollama as Q4\_K\_M, the same quantization format as the base.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.335\textwidth}
+\vspace{-8pt}
+\begin{tikzpicture}
+\begin{axis}[
+  width=1.1\linewidth, height=3.25cm,
+  title={\bfseries\fontsize{7.4}{8}\selectfont Training and held-out loss},
+  title style={yshift=-5pt, color=navy},
+  xlabel={Optimizer step}, xlabel style={font=\fontsize{6.3}{7}\selectfont, yshift=5pt},
+  xmin=0, xmax=27.5, ymin=0, ymax=0.46,
+  xtick={0,9,18,27}, ytick={0,0.1,0.2,0.3,0.4},
+  yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=1},
+  tick label style={font=\fontsize{6.2}{7}\selectfont},
+  axis line style={barA}, tick style={barA},
+  ymajorgrids, grid style={lightgrey},
+  legend style={font=\fontsize{6.2}{7}\selectfont, draw=none, fill=none, at={(0.97,0.96)}, anchor=north east},
+  legend columns=2,
+]
+\addplot[teal, line width=0.9pt] coordinates {(1,0.4215) (2,0.4416) (3,0.2687) (4,0.1926) (5,0.1493) (6,0.1354) (7,0.1281) (8,0.1129) (9,0.1309) (10,0.0910) (11,0.0853) (12,0.0666) (13,0.0820) (14,0.0760) (15,0.0792) (16,0.0788) (17,0.0812) (18,0.0711) (19,0.0524) (20,0.0541) (21,0.0511) (22,0.0591) (23,0.0453) (24,0.0429) (25,0.0482) (26,0.0453) (27,0.0560)};
+\addlegendentry{Train}
+\addplot[rust, line width=0.9pt, mark=*, mark size=1.1pt] coordinates {(4,0.1664) (8,0.1121) (12,0.1010) (16,0.1000) (20,0.0993) (24,0.0991) (27,0.0989)};
+\addlegendentry{Held out}
+\end{axis}
+\end{tikzpicture}\par
+\centering{\fontsize{6.8}{8}\selectfont\color{grey} Held-out loss reached 0.099 at step 27.}
+\end{minipage}
+
+% ================= RESULTS =================
+\sect{Four systems and the control: with and without fine-tuning}
+{\small\color{grey}Same ten test meetings M01--M10\sep 347 turns\sep 56 reference decisions and 53 tasks\sep 50 completed runs\sep same evaluator}\par
+\vspace{2pt}
+{\fontsize{7.9}{9.3}\selectfont
+\setlength{\tabcolsep}{3.4pt}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabular*}{\textwidth}{@{\hspace{5pt}}l@{\extracolsep{\fill}}l cc cc cccc@{\hspace{5pt}}}
+\rowbar{navy}{2.5ex}
+\textcolor{white}{\bfseries System} & \textcolor{white}{\bfseries Weights} & \multicolumn{2}{c}{\textcolor{white}{\bfseries Decision F1}} & \multicolumn{2}{c}{\textcolor{white}{\bfseries Task F1}} & \multicolumn{4}{c}{\textcolor{white}{\bfseries Correct decision state}}\\
+& & Text & Strict & Text & Strict & Final/26 & Pending/8 & Rejected/11 & Superseded/11\\
+\thinrule
+Direct prompt (control) & base & 0.565 & 0.478 & 0.766 & 0.336 & 22 & 0 & 0 & 0\\
+\thinrule
+\multicolumn{10}{@{\hspace{5pt}}l}{\textcolor{grey}{\itshape Without fine-tuning}}\\
+D2 / Constrained JSON + tools & base & 0.630 & \textbf{0.611} & 0.766 & 0.206 & \textbf{24} & 4 & 2 & 3\\
+D3 / Agent system (prompt v2) & base & 0.532 & 0.440 & 0.779 & 0.779 & 15 & 4 & 2 & 3\\
+D4 / Agent system (prompt v3) & base & 0.617 & 0.542 & \textbf{0.793} & \textbf{0.793} & 17 & \textbf{6} & 2 & 4\\
+\thinrule
+\multicolumn{10}{@{\hspace{5pt}}l}{\textcolor{grey}{\itshape With fine-tuning}}\\
+\rowbar{tealbg}{2.2ex}
+\textbf{D4 / Agent system (prompt v3)} & \textbf{QLoRA} & \textbf{0.729} & 0.559 & 0.768 & 0.768 & 13 & \textbf{6} & \textbf{5} & \textbf{9}\\
+\thickrule
+\rowbar{lightgrey}{2.2ex}
+\multicolumn{2}{@{\hspace{5pt}}l}{\textbf{Effect of fine-tuning} (QLoRA $-$ base)} & \textcolor{teal}{\bfseries +0.112} & +0.017 & \textcolor{rust}{$-$0.025} & \textcolor{rust}{$-$0.025} & \textcolor{rust}{$-$4} & 0 & \textcolor{teal}{\bfseries +3} & \textcolor{teal}{\bfseries +5}\\
+\thinrule
+\end{tabular*}}\par
+\vspace{2pt}
+{\fontsize{6.9}{8.2}\selectfont\color{grey}Text matches at similarity $\ge 0.55$; strict F1 also requires the correct state. Content was recovered from 9/10 malformed control outputs.
+Both D4 rows share \code{decisions.v3}, the graph, base Tasks and Auditor, and decoding (temperature 0, seed 42): only the Decisions weights differ.
+D2 and D3 were re-run in this harness (commit 06a1e21, Ollama 0.40.19), so they differ from the D3 report.}\par
+
+\vspace{3pt}
+\begin{minipage}[t]{0.635\textwidth}
+\textbf{What the weights achieved that prompting did not.}
+Rewriting the prompt (D3 $\to$ D4 base) moved correct superseded decisions from 3 to 4 of 11 and left rejected at 2; fine-tuning, with the same prompt, raised them to 9/11 and 5/11.
+Correct non-final states rose from 12/30 to 20/30.
+Decision recall rose from 0.589 to 0.768 (33 $\to$ 43 of 56) and precision from 0.647 to 0.694, so decision F1 reached 0.729, the best of the five rows; QLoRA led on decision F1 in 6 of 10 meetings (1 tie).
+
+\vspace{2pt}
+\textbf{What it cost.} Correct plain finals fell from 17 to 13 of 26 and state accuracy on matched decisions from 0.948 to 0.884, so strict F1 rose only 0.017 and D2 keeps the best strict decision F1 (0.611).
+Task F1 fell 0.025, likely because Tasks reads the new decision list.
+On the ten validation meetings the gain is small (decision F1 0.891 $\to$ 0.903; strict 0.874 $\to$ 0.839).
+\end{minipage}\hfill
+\begin{minipage}[t]{0.345\textwidth}
+\vspace{-9pt}
+\begin{tikzpicture}
+\begin{axis}[
+  width=1.1\linewidth, height=3.35cm,
+  ybar, bar width=4pt,
+  title={\bfseries\fontsize{7.4}{8}\selectfont Correct decision states},
+  title style={yshift=-5pt, color=navy},
+  symbolic x coords={Final/26,Pending/8,Rejected/11,Superseded/11},
+  xtick=data, enlarge x limits=0.16,
+  ymin=0, ymax=21, ytick={0,5,10,15,20},
+  tick label style={font=\fontsize{6}{7}\selectfont},
+  axis line style={barA}, tick style={barA},
+  ymajorgrids, grid style={lightgrey},
+  nodes near coords, every node near coord/.append style={font=\fontsize{5.4}{6}\selectfont, color=navy, yshift=-1pt},
+  legend style={font=\fontsize{6}{7}\selectfont, draw=none, fill=none, at={(0.5,-0.3)}, anchor=north, legend columns=3, /tikz/every even column/.append style={column sep=4pt}},
+  legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.2cm,0.1cm);},
+]
+\addplot[fill=barA, draw=none] coordinates {(Final/26,15) (Pending/8,4) (Rejected/11,2) (Superseded/11,3)};
+\addplot[fill=barB, draw=none] coordinates {(Final/26,17) (Pending/8,6) (Rejected/11,2) (Superseded/11,4)};
+\addplot[fill=teal, draw=none] coordinates {(Final/26,13) (Pending/8,6) (Rejected/11,5) (Superseded/11,9)};
+\legend{D3 base, D4 base, D4 QLoRA}
+\end{axis}
+\end{tikzpicture}
+\end{minipage}
+
+% ================= FAILURE =================
+\sect{Remaining failure in M09}
+M09 had the lowest mean strict F1 with QLoRA (0.424 vs.\ 0.556 with base weights).
+The fine-tuned agent recovered the final choices at u17 (first test on Monday) and u24 (daily files, superseding the temporary plan).
+Tasks also cited those turns, so the deterministic Finalizer removed both decisions as overlaps, cutting the Friday-to-Monday chain and leaving the files chain without its final.
+The error now sits in a code rule, not in the weights: the overlap rule should keep a decision that closes a chain.
+Trace: \code{deliverable4/runs/traces/test/ft/M09.jsonl}.
+
+\vfill
+{\color{barA}\hrule height 0.5pt}\vspace{3pt}
+{\small\lnk{\repourl/tree/deliverable-4}{Repository}\sep\lnk{\repourl/blob/deliverable-4/deliverable4/notebooks/D4_Colab.ipynb}{Training notebook}\sep\lnk{\repourl/blob/06a1e21/deliverable3/scripts/run_experiment.py}{Evaluator}\sep\lnk{\repourl/tree/06a1e21/deliverable3/prompts}{Versioned prompts}\sep\lnk{\hfurl}{Hugging Face adapter}\sep\lnk{\videourl}{Video}\hfill
+\color{grey}Run commit \code{06a1e21}\sep Ollama \code{0.40.19}}
+\end{document}

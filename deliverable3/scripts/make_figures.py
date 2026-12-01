@@ -20,7 +20,7 @@ from minutes_agents.experiment import CONDITIONS  # noqa: E402
 
 LABELS = {'baseline': 'Prompt directo', 'd2': 'D2', 'full': 'Agentes', 'no_react': '− ReAct',
           'no_auditor': '− Auditor', 'no_fewshot': '− Few-shot', 'no_cot': '− CoT',
-          'no_guards': '− Barandas'}
+          'no_guards': '− Barandas', 'prompt_only': 'Agentes + prompt v3', 'ft': 'Agentes + afinado'}
 # Textos por idioma: 'es' para el README/notebook, 'en' para el PDF (los números no cambian).
 TEXT = {
     'es': {'labels': LABELS,
@@ -28,7 +28,8 @@ TEXT = {
            'found': '% encontrados', 'cats': {}},
     'en': {'labels': {'baseline': 'Direct prompt', 'd2': 'D2', 'full': 'Agents', 'no_react': '− ReAct',
                       'no_auditor': '− Auditor', 'no_fewshot': '− Few-shot', 'no_cot': '− CoT',
-                      'no_guards': '− Guards'},
+                      'no_guards': '− Guards', 'prompt_only': 'Agents + prompt v3',
+                      'ft': 'Agents + fine-tuned'},
            'series': ('Decisions F1', 'Decisions strict F1', 'Tasks F1', 'Tasks strict F1'),
            'found': '% found',
            'cats': {'D: con condición': 'D: conditional', 'D: final simple': 'D: plain final',

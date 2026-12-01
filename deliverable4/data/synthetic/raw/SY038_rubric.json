@@ -1,0 +1,24 @@
+{
+  "meeting_id": "SY038",
+  "evaluation_notes": [
+    "El copago del cincuenta por ciento (u11) queda abierto con 'por ahora no cerremos esto' en u13 y 14 turnos después se reemplaza de forma implícita por el setenta por ciento (u27). El gimnasio se descarta en u09; el bono de movilización queda pendiente sin condición (u32); u33 ('habría que ver') es vago.",
+    "u15 'queda acordado' (tarde libre de cumpleaños) es final y u16 es la tarea asociada; el compromiso de u28 se repite en u29 y es una sola tarea."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Convenio con gimnasio", "statement": "Firmar un convenio con la cadena SportLife por unos cuatro millones anuales", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u09"},
+    {"id": "d02", "topic": "Tarde libre de cumpleaños", "statement": "Dar a cada trabajador la tarde libre de su cumpleaños desde las dos", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u15"},
+    {"id": "d03", "topic": "Seguro complementario de salud", "statement": "Financiar desde la empresa el cincuenta por ciento de la prima del seguro complementario", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u11"},
+    {"id": "d04", "topic": "Seguro complementario de salud", "statement": "Financiar desde la empresa el setenta por ciento de la prima del seguro desde enero", "state": "final", "condition": null, "supersedes": "d03", "evidence_id": "u27"},
+    {"id": "d05", "topic": "Bono de movilización", "statement": "Otorgar un bono de movilización a los trabajadores de la empresa", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u32"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Redactar el comunicado de la tarde libre de cumpleaños para el diario mural y el correo", "assignee": "Speaker 02", "deadline": "2026-10-12", "condition": null, "state": "final", "evidence_id": "u16"},
+    {"id": "t02", "description": "Armar las bases de la licitación de aseguradoras y enviarlas al equipo", "assignee": "Speaker 03", "deadline": "2026-10-16", "condition": null, "state": "final", "evidence_id": "u28"}
+  ],
+  "topic_plan": [
+    {"topic": "Convenio con gimnasio", "evidence_ids": ["u07", "u08", "u09", "u10"]},
+    {"topic": "Tarde libre de cumpleaños", "evidence_ids": ["u14", "u15", "u16"]},
+    {"topic": "Seguro complementario de salud", "evidence_ids": ["u05", "u06", "u11", "u12", "u13", "u21", "u22", "u23", "u24", "u25", "u26", "u27", "u28", "u29", "u30"]},
+    {"topic": "Bono de movilización", "evidence_ids": ["u31", "u32"]}
+  ]
+}

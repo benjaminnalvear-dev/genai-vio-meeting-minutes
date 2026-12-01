@@ -1,0 +1,29 @@
+{
+  "meeting_id": "SY097",
+  "evaluation_notes": [
+    "La vocería de don Esteban (u04) se reemplaza en u09 por la gerenta de marketing con revisión legal. 'Queda fijado' el plazo de dos horas (u13) va seguido del compromiso de escribir el protocolo (u14): tarea, la decisión no cambia. Borrar comentarios y el chatbot son rechazos explícitos.",
+    "'Habría que ver' y 'eso después lo vemos' (u25-u26) son vagos. La agencia queda pending sin condición. El simulacro queda en 'por ahora no cerremos' (u33) y se cierra en u36; el caso ficticio se compromete en u37 y se resume en u38: una sola tarea."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Vocería en crisis", "statement": "Designar a don Esteban como vocero oficial en todas las crisis", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u04"},
+    {"id": "d02", "topic": "Vocería en crisis", "statement": "Designar a la gerenta de marketing como vocera, con revisión legal previa de cada comunicado", "state": "final", "condition": null, "supersedes": "d01", "evidence_id": "u09"},
+    {"id": "d03", "topic": "Tiempo de primera respuesta", "statement": "Dar la primera respuesta pública en un máximo de dos horas desde la detección", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u13"},
+    {"id": "d04", "topic": "Comentarios negativos", "statement": "Borrar los comentarios negativos de las redes sociales para evitar que se esparzan", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u19"},
+    {"id": "d05", "topic": "Respuesta automática", "statement": "Usar un chatbot que responda automáticamente en Instagram y Facebook durante una crisis", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u24"},
+    {"id": "d06", "topic": "Agencia de monitoreo", "statement": "Contratar la agencia de Paula para monitorear menciones veinticuatro siete por un millón doscientos mensuales", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u31"},
+    {"id": "d07", "topic": "Simulacro de crisis", "statement": "Realizar un simulacro de crisis el martes 21 de julio en la mañana con todo el equipo", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u36"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Escribir el protocolo de crisis paso a paso y subirlo a la carpeta compartida", "assignee": "Speaker 02", "deadline": "2026-07-15", "condition": null, "state": "final", "evidence_id": "u14"},
+    {"id": "t02", "description": "Preparar el caso ficticio del simulacro y enviarlo a la abogada para revisión", "assignee": "Speaker 03", "deadline": "2026-07-17", "condition": null, "state": "final", "evidence_id": "u37"},
+    {"id": "t03", "description": "Avisar a Paula que la contratación de la agencia queda en espera", "assignee": "Speaker 02", "deadline": null, "condition": null, "state": "final", "evidence_id": "u39"}
+  ],
+  "topic_plan": [
+    {"topic": "Vocería en crisis", "evidence_ids": ["u04", "u05", "u06", "u07", "u08", "u09"]},
+    {"topic": "Tiempo de primera respuesta", "evidence_ids": ["u10", "u11", "u12", "u13", "u14", "u15"]},
+    {"topic": "Comentarios negativos", "evidence_ids": ["u16", "u17", "u18", "u19", "u20"]},
+    {"topic": "Respuesta automática", "evidence_ids": ["u22", "u23", "u24"]},
+    {"topic": "Agencia de monitoreo", "evidence_ids": ["u27", "u28", "u29", "u30", "u31", "u39"]},
+    {"topic": "Simulacro de crisis", "evidence_ids": ["u32", "u33", "u34", "u35", "u36", "u37", "u38"]}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "meeting_id": "SY031",
+  "evaluation_notes": [
+    "Cadena de tres proveedores (Pulso -> Andes -> universidad): en u14 se dice 'por ahora no cerremos esto' y recién en u27 se acuerda la universidad; las superseded citan su turno de propuesta (u05, u12). La encuesta en papel se descarta en u10 y la opción de tablets es final sin supersedes.",
+    "u18 'queda fijado' es final y u19 es la tarea asociada; el compromiso de u28 se repite en u29 y es una sola tarea; u33-u34 ('habría que ver', 'después vemos lo otro') son vagos y no se registran."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Proveedor del estudio de clima", "statement": "Contratar a Consultora Pulso para el estudio completo por cuatro millones doscientos", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u05"},
+    {"id": "d02", "topic": "Proveedor del estudio de clima", "statement": "Contratar a Consultora Andes para el estudio de clima por tres millones ochocientos", "state": "superseded", "condition": null, "supersedes": "d01", "evidence_id": "u12"},
+    {"id": "d03", "topic": "Proveedor del estudio de clima", "statement": "Contratar al Centro de Estudios del Trabajo de la universidad por tres millones cien", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u27"},
+    {"id": "d04", "topic": "Modalidad de la encuesta", "statement": "Aplicar la encuesta en papel y tabularla internamente como la vez anterior", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u10"},
+    {"id": "d05", "topic": "Modalidad de la encuesta", "statement": "Aplicar la encuesta en tablets instaladas en el casino de la planta", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u11"},
+    {"id": "d06", "topic": "Fechas de aplicación de la encuesta", "statement": "Aplicar la encuesta del lunes 6 al viernes 17 de abril en todos los turnos", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u18"},
+    {"id": "d07", "topic": "Presentación de resultados al directorio", "statement": "Presentar los resultados del estudio al directorio en la sesión de junio o julio", "state": "pending", "condition": "Hasta tener el informe preliminar del estudio", "supersedes": null, "evidence_id": "u32"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Reservar el casino y pedir las tablets a informática para las dos semanas de encuesta", "assignee": "Speaker 03", "deadline": "2026-03-20", "condition": null, "state": "final", "evidence_id": "u19"},
+    {"id": "t02", "description": "Escribir a la universidad para confirmar el estudio y pedir el contrato", "assignee": "Speaker 02", "deadline": "2026-03-18T18:00", "condition": null, "state": "final", "evidence_id": "u28"}
+  ],
+  "topic_plan": [
+    {"topic": "Proveedor del estudio de clima", "evidence_ids": ["u02", "u05", "u06", "u07", "u12", "u13", "u14", "u24", "u25", "u26", "u27"]},
+    {"topic": "Modalidad de la encuesta", "evidence_ids": ["u08", "u09", "u10", "u11"]},
+    {"topic": "Fechas de aplicación de la encuesta", "evidence_ids": ["u16", "u17", "u18", "u21", "u22"]},
+    {"topic": "Presentación de resultados al directorio", "evidence_ids": ["u31", "u32"]}
+  ]
+}

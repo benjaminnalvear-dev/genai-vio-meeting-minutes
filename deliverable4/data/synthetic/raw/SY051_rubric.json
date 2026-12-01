@@ -1,0 +1,27 @@
+{
+  "meeting_id": "SY051",
+  "evaluation_notes": [
+    "Trampas: 'habría que ver qué dice mantención' (u07) y 'después vemos lo otro' (u36) son vagas; 'queda fijado' del simulacro (u18) es final y el aviso de u19 es tarea; el compromiso de cotizar UPS se repite en u31 y u32 (una sola tarea).",
+    "La lista de circuitos se deja abierta en u22 ('por ahora no cerremos esto') y se cierra en u34; la prueba mensual del generador (u05) es reemplazada en u26 por la quincenal."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Frecuencia de pruebas del generador", "statement": "Realizar las pruebas del generador con carga el primer lunes de cada mes", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u05"},
+    {"id": "d02", "topic": "Frecuencia de pruebas del generador", "statement": "Probar el generador cada quince días y hacer una prueba con carga completa cada trimestre", "state": "final", "condition": null, "supersedes": "d01", "evidence_id": "u26"},
+    {"id": "d03", "topic": "Segundo generador para la torre nueva", "statement": "Comprar un segundo generador para la torre nueva por ciento ochenta millones", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u12"},
+    {"id": "d04", "topic": "Simulacro de corte de luz", "statement": "Realizar un simulacro de corte en el ala B el domingo 12 de abril a las seis", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u18"},
+    {"id": "d05", "topic": "Cambio de los UPS del pabellón 3", "statement": "Cambiar los UPS del pabellón 3 por equipos nuevos", "state": "pending", "condition": "Hasta tener la cotización de los dos proveedores", "supersedes": null, "evidence_id": "u30"},
+    {"id": "d06", "topic": "Lista de circuitos prioritarios", "statement": "Definir como circuitos prioritarios pabellones, UCI, neonatología, diálisis, farmacia y servidores", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u34"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Avisar por correo a los jefes de servicio del ala B sobre el simulacro", "assignee": "Speaker 04", "deadline": "2026-03-20", "condition": null, "state": "final", "evidence_id": "u19"},
+    {"id": "t02", "description": "Pedir las cotizaciones de los UPS a los dos proveedores", "assignee": "Speaker 03", "deadline": "2026-03-25", "condition": null, "state": "final", "evidence_id": "u31"},
+    {"id": "t03", "description": "Actualizar el documento del plan con la lista de circuitos y subirlo a la carpeta compartida", "assignee": "Speaker 02", "deadline": "2026-03-18", "condition": null, "state": "final", "evidence_id": "u35"}
+  ],
+  "topic_plan": [
+    {"topic": "Frecuencia de pruebas del generador", "evidence_ids": ["u03", "u04", "u05", "u06", "u07", "u14", "u23", "u24", "u25", "u26", "u27"]},
+    {"topic": "Segundo generador para la torre nueva", "evidence_ids": ["u08", "u09", "u10", "u11", "u12", "u14"]},
+    {"topic": "Simulacro de corte de luz", "evidence_ids": ["u14", "u15", "u16", "u17", "u18", "u19"]},
+    {"topic": "Cambio de los UPS del pabellón 3", "evidence_ids": ["u28", "u29", "u30", "u31", "u32"]},
+    {"topic": "Lista de circuitos prioritarios", "evidence_ids": ["u20", "u21", "u22", "u33", "u34", "u35"]}
+  ]
+}

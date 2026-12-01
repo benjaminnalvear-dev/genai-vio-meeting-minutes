@@ -83,7 +83,8 @@ def preflight(host: str, model: str = MODEL) -> None:
         tags = requests.get(f'{host}/api/tags', timeout=10).json().get('models', [])
     except (requests.RequestException, ValueError) as exc:
         raise OllamaError(f'Ollama no responde en {host} ({exc}); vuelve a ejecutar la celda 2') from exc
-    if not any(model in (m.get('name'), m.get('model')) for m in tags):
+    names = {n for m in tags for n in (m.get('name'), m.get('model')) if n}
+    if model not in names and f'{model}:latest' not in names:
         raise OllamaError(f'el modelo {model} no está descargado en Ollama; vuelve a ejecutar la celda 2')
     schema = {'type': 'object', 'properties': {'ok': {'type': 'boolean'}}, 'required': ['ok']}
     body = {'model': model, 'stream': False, 'format': schema,

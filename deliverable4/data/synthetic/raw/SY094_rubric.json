@@ -1,0 +1,28 @@
+{
+  "meeting_id": "SY094",
+  "evaluation_notes": [
+    "El número de practicantes queda en 'por ahora no cerremos' (u10) tras la propuesta de ocho (u06) y se cierra en u35 con seis: la de ocho es superseded y cita su propuesta. El bono de doscientos mil (u11) se reemplaza por doscientos cincuenta mil más colación (u14). Seis meses de duración es rechazo explícito.",
+    "'Queda fijado' el seguro complementario (u22) y luego se piden cotizaciones (u23): tarea, la decisión se mantiene. La inducción se compromete en u24 y se repite en u25-u26: una sola tarea. 'Habría que ver si se les paga' (u30) es vago; los mentores quedan pending sin condición."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Número de practicantes", "statement": "Recibir ocho practicantes este año, dos por cada obra", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u06"},
+    {"id": "d02", "topic": "Número de practicantes", "statement": "Recibir seis practicantes, dos por obra, excluyendo la obra de Maipú", "state": "final", "condition": null, "supersedes": "d01", "evidence_id": "u35"},
+    {"id": "d03", "topic": "Remuneración de los practicantes", "statement": "Pagar a cada practicante un bono mensual de doscientos mil pesos", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u11"},
+    {"id": "d04", "topic": "Remuneración de los practicantes", "statement": "Pagar a cada practicante doscientos cincuenta mil pesos mensuales más colación diaria", "state": "final", "condition": null, "supersedes": "d03", "evidence_id": "u14"},
+    {"id": "d05", "topic": "Duración de la práctica", "statement": "Extender la práctica profesional a seis meses de duración", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u19"},
+    {"id": "d06", "topic": "Seguro complementario", "statement": "Contratar un seguro complementario de accidentes para todos los practicantes", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u22"},
+    {"id": "d07", "topic": "Mentores de obra", "statement": "Asignar a cada practicante un mentor de obra, idealmente un ingeniero de terreno", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u32"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Pedir tres cotizaciones del seguro complementario a la corredora de seguros", "assignee": "Speaker 04", "deadline": "2026-03-27", "condition": null, "state": "final", "evidence_id": "u23"},
+    {"id": "t02", "description": "Preparar la charla de inducción de seguridad de dos horas para el primer día", "assignee": "Speaker 03", "deadline": "2026-04-07", "condition": null, "state": "final", "evidence_id": "u24"},
+    {"id": "t03", "description": "Publicar la convocatoria de prácticas en las bolsas de empleo de las universidades", "assignee": "Speaker 04", "deadline": "2026-03-25", "condition": null, "state": "final", "evidence_id": "u36"}
+  ],
+  "topic_plan": [
+    {"topic": "Número de practicantes", "evidence_ids": ["u05", "u06", "u08", "u09", "u10", "u33", "u34", "u35", "u36", "u37"]},
+    {"topic": "Remuneración de los practicantes", "evidence_ids": ["u11", "u12", "u13", "u14", "u15"]},
+    {"topic": "Duración de la práctica", "evidence_ids": ["u16", "u17", "u18", "u19", "u20"]},
+    {"topic": "Seguro complementario", "evidence_ids": ["u21", "u22", "u23"]},
+    {"topic": "Mentores de obra", "evidence_ids": ["u10", "u27", "u28", "u29", "u30", "u31", "u32", "u38"]}
+  ]
+}

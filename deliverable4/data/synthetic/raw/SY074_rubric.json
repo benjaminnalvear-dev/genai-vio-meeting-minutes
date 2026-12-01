@@ -1,0 +1,24 @@
+{
+  "meeting_id": "SY074",
+  "evaluation_notes": [
+    "La temática queda abierta en u12 ('por ahora no cerremos esto') y se cierra en u26 con la automatización de procesos, que reemplaza la temática libre propuesta en u10; u08 fija la fecha y u09 es la tarea derivada.",
+    "u18 ('habría que ver qué opinan los chiquillos') es vago y no se registra; la convocatoria se compromete en u27 y se resume en u30 (una sola tarea)."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Fecha del hackatón", "statement": "Realizar el hackatón el jueves 25 y viernes 26 de junio en el auditorio", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u08"},
+    {"id": "d02", "topic": "Temática del hackatón", "statement": "Dejar la temática del hackatón libre para que cada equipo proponga su proyecto", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u10"},
+    {"id": "d03", "topic": "Temática del hackatón", "statement": "Enfocar el hackatón en la automatización de procesos internos, como la rendición de gastos", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u26"},
+    {"id": "d04", "topic": "Premios del hackatón", "statement": "Premiar al primer lugar con quinientos mil pesos en efectivo", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u17"},
+    {"id": "d05", "topic": "Participación de estudiantes", "statement": "Invitar a estudiantes en práctica de la universidad a participar en el hackatón", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u21"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Reservar el auditorio para el 25 y 26 de junio", "assignee": "Speaker 04", "deadline": "2026-06-02T17:00", "condition": null, "state": "final", "evidence_id": "u09"},
+    {"id": "t02", "description": "Escribir y enviar por correo la convocatoria con la temática e inscripciones hasta el 15 de junio", "assignee": "Speaker 03", "deadline": "2026-06-04", "condition": null, "state": "final", "evidence_id": "u27"}
+  ],
+  "topic_plan": [
+    {"topic": "Fecha del hackatón", "evidence_ids": ["u05", "u06", "u07", "u08", "u09"]},
+    {"topic": "Temática del hackatón", "evidence_ids": ["u10", "u11", "u12", "u22", "u23", "u24", "u25", "u26", "u27", "u29", "u30"]},
+    {"topic": "Premios del hackatón", "evidence_ids": ["u13", "u14", "u15", "u16", "u17", "u18"]},
+    {"topic": "Participación de estudiantes", "evidence_ids": ["u19", "u20", "u21"]}
+  ]
+}

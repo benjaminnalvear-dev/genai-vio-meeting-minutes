@@ -1,0 +1,27 @@
+{
+  "meeting_id": "SY012",
+  "evaluation_notes": [
+    "En u12 se dice 'por ahora no cerremos esto' sobre el sistema de turnos; se retoma en u27 y se cierra de forma implícita en u30 ('vamos con lo de Javiera'), que reemplaza el cuarto turno propuesto en u06. Javiera está ausente y no habla.",
+    "u17 'queda acordado' la entrega de turno y u18 es una tarea relacionada. La solicitud a la dirección se compromete en u37 y se resume en u38 (una tarea). u33 ('habría que ver') es vago. Los reemplazos de julio son finales con condición."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Sistema de turnos del servicio", "statement": "Pasar a todo el servicio a turnos de doce horas en cuarto turno desde mayo", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u06"},
+    {"id": "d02", "topic": "Sistema de turnos del servicio", "statement": "Aplicar desde mayo turnos de doce horas los fines de semana y de ocho en días hábiles", "state": "final", "condition": null, "supersedes": "d01", "evidence_id": "u30"},
+    {"id": "d03", "topic": "Entrega de turno", "statement": "Realizar la entrega de turno con quince minutos de traslape, en la estación de enfermería y con pauta SBAR", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u17"},
+    {"id": "d04", "topic": "Turnos fijos de noche", "statement": "Dejar a algunas colegas fijas en turno de noche sin rotación", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u23"},
+    {"id": "d05", "topic": "Reemplazos para vacaciones de invierno", "statement": "Abrir dos cupos de reemplazo para el servicio durante julio", "state": "final", "condition": "Si la dirección aprueba el presupuesto", "supersedes": null, "evidence_id": "u36"},
+    {"id": "d06", "topic": "Capacitación en el registro clínico", "statement": "Programar la capacitación del equipo en el nuevo sistema de registro clínico", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u41"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Imprimir y plastificar las pautas SBAR para cada estación de enfermería", "assignee": "Speaker 02", "deadline": "2026-04-09", "condition": null, "state": "final", "evidence_id": "u18"},
+    {"id": "t02", "description": "Armar la nueva planilla de turnos mixtos y enviarla a todo el equipo", "assignee": "Speaker 01", "deadline": "2026-04-20", "condition": null, "state": "final", "evidence_id": "u31"},
+    {"id": "t03", "description": "Enviar a la dirección la solicitud de presupuesto para los reemplazos de julio", "assignee": "Speaker 04", "deadline": "2026-04-07", "condition": null, "state": "final", "evidence_id": "u37"}
+  ],
+  "topic_plan": [
+    {"topic": "Sistema de turnos del servicio", "evidence_ids": ["u03", "u04", "u05", "u06", "u07", "u08", "u09", "u10", "u11", "u12", "u27", "u28", "u29", "u30", "u31"]},
+    {"topic": "Entrega de turno", "evidence_ids": ["u13", "u14", "u15", "u16", "u17", "u18", "u26"]},
+    {"topic": "Turnos fijos de noche", "evidence_ids": ["u22", "u23", "u24", "u26"]},
+    {"topic": "Reemplazos para vacaciones de invierno", "evidence_ids": ["u34", "u35", "u36", "u37", "u38", "u39"]},
+    {"topic": "Capacitación en el registro clínico", "evidence_ids": ["u40", "u41", "u42"]}
+  ]
+}

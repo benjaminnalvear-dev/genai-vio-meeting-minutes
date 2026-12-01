@@ -1,0 +1,27 @@
+{
+  "meeting_id": "SY069",
+  "evaluation_notes": [
+    "Tras el 'queda acordado' de la grúa horquilla (u08) viene la tarea del listado de licencias. Las cámaras de detección de casco se descartan en u14. Pintar los pasillos el sábado 31 (u21) se reemplaza implícitamente en u25 por el sábado 7 ('mejor movámoslo'). El prevencionista de planta queda pending en u32.",
+    "La capacitación se deja abierta en u17 ('esperemos un poco antes de cerrarlo') y se cierra en u35 como final con condición. 'Habría que ver lo de la iluminación' (u19) no es decisión. La compra de pintura se dice en u23 y se resume en u24: una sola tarea."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Operación de la grúa horquilla", "statement": "Permitir operar la grúa horquilla solo a trabajadores con licencia clase D vigente", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u08"},
+    {"id": "d02", "topic": "Cámaras de seguridad", "statement": "Instalar cámaras con detección automática de casco por unos doce millones", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u14"},
+    {"id": "d03", "topic": "Señalización de pasillos", "statement": "Pintar las líneas amarillas de los pasillos el sábado 31 de octubre", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u21"},
+    {"id": "d04", "topic": "Señalización de pasillos", "statement": "Pintar las líneas amarillas de los pasillos el sábado 7 de noviembre", "state": "final", "condition": null, "supersedes": "d03", "evidence_id": "u25"},
+    {"id": "d05", "topic": "Prevencionista de riesgos", "statement": "Definir si se contrata un prevencionista de riesgos de planta a jornada completa", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u32"},
+    {"id": "d06", "topic": "Capacitación en primeros auxilios", "statement": "Realizar la capacitación de primeros auxilios para todo el personal el jueves 12 de noviembre", "state": "final", "condition": "Si la mutual confirma el relator", "supersedes": null, "evidence_id": "u35"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Levantar el listado de trabajadores con licencia clase D vigente para pegarlo en la grúa", "assignee": "Speaker 02", "deadline": "2026-10-29", "condition": null, "state": "final", "evidence_id": "u09"},
+    {"id": "t02", "description": "Comprar la pintura de alto tráfico para las líneas de los pasillos", "assignee": "Speaker 03", "deadline": "2026-10-28", "condition": null, "state": "final", "evidence_id": "u23"},
+    {"id": "t03", "description": "Responder a Marta para dejar reservado el día de la capacitación", "assignee": "Speaker 01", "deadline": "2026-10-27", "condition": null, "state": "final", "evidence_id": "u38"}
+  ],
+  "topic_plan": [
+    {"topic": "Operación de la grúa horquilla", "evidence_ids": ["u02", "u05", "u06", "u07", "u08", "u09"]},
+    {"topic": "Cámaras de seguridad", "evidence_ids": ["u10", "u11", "u12", "u13", "u14"]},
+    {"topic": "Capacitación en primeros auxilios", "evidence_ids": ["u15", "u16", "u17", "u18", "u33", "u34", "u35", "u36", "u37", "u38"]},
+    {"topic": "Señalización de pasillos", "evidence_ids": ["u21", "u22", "u23", "u24", "u25", "u26", "u27"]},
+    {"topic": "Prevencionista de riesgos", "evidence_ids": ["u30", "u31", "u32"]}
+  ]
+}

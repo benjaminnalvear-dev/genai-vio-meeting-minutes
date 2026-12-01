@@ -1,0 +1,27 @@
+{
+  "meeting_id": "SY024",
+  "evaluation_notes": [
+    "'Queda fijado' las disciplinas en u12, seguido del formulario de Speaker 04 (u13) como tarea; la fecha se deja abierta en u08 ('por ahora no cerremos') y se acuerda en u30. La sede municipal (u16) se reemplaza en u24 por el club de la mutual, con condición de tarifa.",
+    "Los premios en dinero se descartan en u19; 'habría que ver lo de la locomoción' (u31) es vaga; la cotización de medallas se dice en u20 y se resume en u21, es una sola tarea."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Disciplinas del torneo", "statement": "Realizar el torneo con futbolito y vóleibol mixto como disciplinas", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u12"},
+    {"id": "d02", "topic": "Sede del torneo", "statement": "Arrendar las canchas del complejo deportivo municipal para el torneo", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u16"},
+    {"id": "d03", "topic": "Sede del torneo", "statement": "Usar las canchas del club de la mutual en Peñalolén para el torneo", "state": "final", "condition": "Si la mutual mantiene la tarifa de convenio", "supersedes": "d02", "evidence_id": "u24"},
+    {"id": "d04", "topic": "Premios del torneo", "statement": "Entregar premios en dinero a los equipos ganadores del torneo", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u19"},
+    {"id": "d05", "topic": "Fecha del torneo", "statement": "Realizar el torneo el sábado 27 de junio desde las nueve de la mañana", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u30"},
+    {"id": "d06", "topic": "Participación de familiares", "statement": "Permitir que familiares de los trabajadores se inscriban y jueguen en el torneo", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u35"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Armar el formulario de inscripción por equipos con la regla de mínimo dos mujeres en vóleibol", "assignee": "Speaker 04", "deadline": "2026-06-08", "condition": null, "state": "final", "evidence_id": "u13"},
+    {"id": "t02", "description": "Cotizar medallas y trofeos y enviar las opciones al equipo", "assignee": "Speaker 02", "deadline": "2026-06-05", "condition": null, "state": "final", "evidence_id": "u20"},
+    {"id": "t03", "description": "Llamar a la mutual para confirmar la tarifa de convenio y la disponibilidad del club", "assignee": "Speaker 03", "deadline": "2026-06-04", "condition": null, "state": "final", "evidence_id": "u25"}
+  ],
+  "topic_plan": [
+    {"topic": "Disciplinas del torneo", "evidence_ids": ["u05", "u06", "u09", "u10", "u11", "u12", "u13", "u14", "u15"]},
+    {"topic": "Sede del torneo", "evidence_ids": ["u16", "u17", "u22", "u23", "u24", "u25"]},
+    {"topic": "Premios del torneo", "evidence_ids": ["u18", "u19", "u20", "u21"]},
+    {"topic": "Fecha del torneo", "evidence_ids": ["u07", "u08", "u28", "u29", "u30"]},
+    {"topic": "Participación de familiares", "evidence_ids": ["u33", "u34", "u35"]}
+  ]
+}

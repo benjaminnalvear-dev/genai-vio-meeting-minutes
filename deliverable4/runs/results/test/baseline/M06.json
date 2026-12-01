@@ -1,0 +1,27 @@
+{
+ "raw": "```json\n{\n  \"decisions\": [\n    {\n      \"id\": \"d01\",\n      \"topic\": \"Fecha del traslado inicial\",\n      \"statement\": \"Se descartó el traslado completo el sábado 10 de octubre por restricciones del edificio.\",\n      \"state\": \"rejected\",\n      \"condition\": \"u07\",\n      \"supersedes\": null,\n      \"evidence_id\": \"u07\"\n    },\n    {\n      \"id\": \"d02\",\n      \"topic\": \"División del traslado en días\",\n      \"statement\": \"Se adoptó dividir el traslado en dos días: equipos críticos el lunes 12 de octubre y mobiliario el martes 13 de octubre.\",\n      \"state\": \"final\",\n      \"condition\": \"u25\",\n      \"supersedes\": \"d01\",\n      \"evidence_id\": \"u25\"\n    },\n    {\n      \"id\": \"d03\",\n      \"topic\": \"Equipos críticos y inventario\",\n      \"statement\": \"Speaker 02 se encarga de inventariar los equipos críticos antes del viernes 9 de octubre.\",\n      \"state\": \"final\",\n      \"condition\": \"u14\",\n      \"supersedes\": null,\n      \"evidence_id\": \"u14\"\n    },\n    {\n      \"id\": \"d04\",\n      \"topic\": \"Coordinación de mudanza\",\n      \"statement\": \"Speaker 03 coordina con la empresa de mudanza, solicitando dos cotizaciones antes del jueves 8 de octubre.\",\n      \"state\": \"final\",\n      \"condition\": \"u16\",\n      \"supersedes\": null,\n      \"evidence_id\": \"u16\"\n    },\n    {\n      \"id\": \"d05\",\n      \"topic\": \"Venta de escritorios dañados\",\n      \"statement\": \"Se decide vender los seis escritorios dañados y trasladar los que aún sirven.\",\n      \"state\": \"final\",\n      \"condition\": \"u21\",\n      \"supersedes\": null,\n      \"evidence_id\": \"u21\"\n    }\n  ],\n  \"tasks\": [\n    {\n      \"id\": \"t01\",\n      \"description\": \"Inventariar equipos críticos antes del viernes 9 de octubre.\",\n      \"assignee\": \"Speaker 02\",\n      \"deadline\": \"2026-10-09\",\n      \"condition\": \"u14\",\n      \"state\": \"final\",\n      \"evidence_id\": \"u14\"\n    },\n    {\n      \"id\": \"t02\",\n      \"description\": \"Publicar aviso de venta de escritorios dañados el día siguiente a la reunión (mañana).\",\n      \"assignee\": \"Speaker 02\",\n      \"deadline\": \"2026-10-06\",\n      \"condition\": \"u22\",\n      \"state\": \"final\",\n      \"evidence_id\": \"u22\"\n    },\n    {\n      \"id\": \"t03\",\n      \"description\": \"Publicar aviso de venta de escritorios dañados el miércoles 7 de octubre.\",\n      \"assignee\": \"Speaker 04\",\n      \"deadline\": \"2026-10-07\",\n      \"condition\": \"u23\",\n      \"state\": \"final\",\n      \"evidence_id\": \"u23\"\n    },\n    {\n      \"id\": \"t04\",\n      \"description\": \"Solicitar dos cotizaciones de empresa de mudanza antes del jueves 8 de octubre.\",\n      \"assignee\": \"Speaker 03\",\n      \"deadline\": \"2026-10-08\",\n      \"condition\": \"u15\",\n      \"state\": \"final\",\n      \"evidence_id\": \"u15\"\n    },\n    {\n      \"id\": \"t05\",\n      \"description\": \"Coordinar con la empresa de mudanza según las cotizaciones recibidas (lunes tarde y martes mañana).\",\n      \"assignee\": \"Speaker 03\",\n      \"deadline\": \"2026-10-12\",\n      \"condition\": \"u24\",\n      \"state\": \"pending\",\n      \"evidence_id\": \"u24\"\n    }\n  ]\n}\n```",
+ "parsed": null,
+ "seconds": 17.56,
+ "eval_count": 958,
+ "prompt_eval_count": 1263,
+ "done_reason": "stop",
+ "schema_valid": false,
+ "calls": 1,
+ "prompt_hashes": {
+  "CHANGELOG.md": "0008dc6bfdc935c41bc447d9f01d6a5a69adfa1bf49d7d1c4b4318ea55052197",
+  "auditor.v1.md": "805756e66f0b634f50ca1864e5dd68515d819f2964a3b7ed33b1a0b8625f0ab4",
+  "auditor.v2.md": "101f2048a8a2ec9a2e59c73300a88915eaa66abee98e0c8a46975de2ff5cc2bd",
+  "auditor.v3.md": "ee3099ee7cfaf9829b52255879fde0ab980cc56709b74d26ea790af3b68f7436",
+  "d2_review.v1.md": "2c53a04b7981894b17f75dc4ce362855046f50538945dc7649d5eafc8e0094fa",
+  "d2_system.v1.md": "50cc704dd1b944057796d663c1a9f772f288b8f2c91d5120952705aae469ff9f",
+  "decisions.v1.md": "5971cd326b663057641172c771fa0a00659ab625f3d924c5a56028f5b6be1f12",
+  "decisions.v2.md": "6ea72b68a2e4133974faff0d1d320c75eba703e1a9f0864dc347a8849bc79593",
+  "decisions.v3.md": "34350dcba00014b8417bdf065fff31698e46fcc6671e3a44f9deb41398480bd9",
+  "fewshot/decisions.TR01.md": "2a9e75e24a8dda412bd4fb655c0e0cfa96489cde7a2cf4ca6f74f716c207f5ee",
+  "fewshot/decisions.TR01.v2.md": "045ed02ec7e0810f88c18df3c757495bb7644c9ea03f21e8225ae95bb5a13f7c",
+  "fewshot/tasks.TR01.md": "7b3a461a7b94bdc86c3b312f06e3e85b08cd632cdcab8544cc4977271666e77b",
+  "tasks.v1.md": "7edac483c5c5f355fc73d1ca6e4f2cba34f88c6fdb73f01bee254a27b00f12c3",
+  "tasks.v2.md": "b0e6e6a4a879eb0bd69e96d7d737be00b57cfb41e8601e0c8e54805b78c5eed3"
+ },
+ "run_config": null
+}

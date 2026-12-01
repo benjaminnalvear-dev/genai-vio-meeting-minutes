@@ -1,0 +1,28 @@
+{
+  "meeting_id": "SY075",
+  "evaluation_notes": [
+    "Cadena de tres propuestas sobre herramientas: prohibir todo (u05) → versiones gratuitas sin datos confidenciales (u08) → licencia corporativa (u17); u21 fija la prohibición de datos de clientes y u22 es la tarea derivada.",
+    "La capacitación queda abierta en u25 ('por ahora no cerremos esto') y se cierra en u38; u35 es vago y no se registra; la coordinación del curso se dice en u39 y se resume en u40 (una sola tarea)."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Herramientas de IA autorizadas", "statement": "Prohibir el uso de todas las herramientas de IA generativa externas en la empresa", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u05"},
+    {"id": "d02", "topic": "Herramientas de IA autorizadas", "statement": "Permitir las versiones gratuitas de IA sin ingresar información confidencial", "state": "superseded", "condition": null, "supersedes": "d01", "evidence_id": "u08"},
+    {"id": "d03", "topic": "Herramientas de IA autorizadas", "statement": "Autorizar solo la licencia corporativa de IA, cuyo contrato protege los datos, y excluir las gratuitas", "state": "final", "condition": null, "supersedes": "d02", "evidence_id": "u17"},
+    {"id": "d04", "topic": "Datos de clientes", "statement": "Prohibir ingresar datos personales de clientes en cualquier herramienta de IA", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u21"},
+    {"id": "d05", "topic": "Capacitación obligatoria", "statement": "Exigir un curso online de dos horas antes de activar la cuenta de IA de cada persona", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u38"},
+    {"id": "d06", "topic": "Aprobación de cada uso", "statement": "Exigir aprobación del jefe directo para cada uso de herramientas de IA", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u29"},
+    {"id": "d07", "topic": "IA en selección de personal", "statement": "Usar IA para filtrar currículums en los procesos de selección de personal", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u34"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Redactar el artículo sobre datos de clientes con referencia a la ley y enviarlo a Francisca", "assignee": "Speaker 02", "deadline": "2026-07-17", "condition": null, "state": "final", "evidence_id": "u22"},
+    {"id": "t02", "description": "Coordinar con el proveedor las fechas del curso para la primera semana de agosto", "assignee": "Speaker 04", "deadline": null, "condition": null, "state": "final", "evidence_id": "u39"},
+    {"id": "t03", "description": "Armar el documento consolidado de la política para don Mario", "assignee": "Speaker 01", "deadline": null, "condition": null, "state": "final", "evidence_id": "u41"}
+  ],
+  "topic_plan": [
+    {"topic": "Herramientas de IA autorizadas", "evidence_ids": ["u04", "u05", "u06", "u07", "u08", "u09", "u10", "u11", "u13", "u14", "u15", "u16", "u17"]},
+    {"topic": "Datos de clientes", "evidence_ids": ["u18", "u19", "u20", "u21", "u22"]},
+    {"topic": "Capacitación obligatoria", "evidence_ids": ["u23", "u24", "u25", "u36", "u37", "u38", "u39", "u40"]},
+    {"topic": "Aprobación de cada uso", "evidence_ids": ["u26", "u27", "u28", "u29"]},
+    {"topic": "IA en selección de personal", "evidence_ids": ["u32", "u33", "u34"]}
+  ]
+}

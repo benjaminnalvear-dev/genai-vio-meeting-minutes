@@ -1,0 +1,27 @@
+{
+  "meeting_id": "SY066",
+  "evaluation_notes": [
+    "MedSur se propone en u05 e incluso se acepta en u06, pero en u15 se reemplaza por Distribuidora Andes: MedSur es superseded y cita u05. El monitor reacondicionado se descarta en u13. El autoclave queda pending con condición (aprobación del directorio) en u30.",
+    "La reserva de N95 se deja abierta con 'dejémoslo abierto por ahora' (u09) y se cierra en u27. Tras el 'queda fijado' del pedido quincenal (u23) viene la tarea del inventario. 'Habría que ver lo de las batas' (u25) no es decisión. La orden de compra a Andes se dice en u19 y se resume en u20: una sola tarea."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Proveedor de guantes", "statement": "Comprar los guantes de nitrilo a MedSur a cinco mil doscientos la caja", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u05"},
+    {"id": "d02", "topic": "Proveedor de guantes", "statement": "Comprar los guantes de nitrilo a Distribuidora Andes a cuatro mil cuatrocientos la caja con despacho gratis", "state": "final", "condition": null, "supersedes": "d01", "evidence_id": "u15"},
+    {"id": "d03", "topic": "Monitor multiparámetro", "statement": "Comprar un monitor multiparámetro reacondicionado para la sala de procedimientos", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u13"},
+    {"id": "d04", "topic": "Frecuencia de pedidos", "statement": "Hacer un pedido consolidado de insumos cada quince días, los lunes, salvo urgencias", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u23"},
+    {"id": "d05", "topic": "Reserva de mascarillas", "statement": "Mantener una reserva permanente de dos meses de mascarillas N95 en la bodega chica", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u27"},
+    {"id": "d06", "topic": "Reemplazo del autoclave", "statement": "Comprar un autoclave nuevo de cerca de ocho millones para reemplazar el actual", "state": "pending", "condition": "Hasta que el directorio apruebe el presupuesto de inversión", "supersedes": null, "evidence_id": "u30"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Enviar la orden de compra de guantes a Distribuidora Andes", "assignee": "Speaker 03", "deadline": "2026-08-06T17:00", "condition": null, "state": "final", "evidence_id": "u19"},
+    {"id": "t02", "description": "Hacer el inventario completo de mascarillas y desechables", "assignee": "Speaker 02", "deadline": "2026-08-10", "condition": null, "state": "final", "evidence_id": "u24"},
+    {"id": "t03", "description": "Preparar la presentación del autoclave para la sesión del directorio", "assignee": "Speaker 01", "deadline": "2026-08-20", "condition": null, "state": "final", "evidence_id": "u31"}
+  ],
+  "topic_plan": [
+    {"topic": "Proveedor de guantes", "evidence_ids": ["u03", "u04", "u05", "u06", "u14", "u15", "u16", "u17", "u18", "u19", "u20"]},
+    {"topic": "Reserva de mascarillas", "evidence_ids": ["u07", "u08", "u09", "u26", "u27", "u28"]},
+    {"topic": "Monitor multiparámetro", "evidence_ids": ["u10", "u11", "u12", "u13"]},
+    {"topic": "Frecuencia de pedidos", "evidence_ids": ["u21", "u22", "u23", "u24"]},
+    {"topic": "Reemplazo del autoclave", "evidence_ids": ["u29", "u30", "u31"]}
+  ]
+}

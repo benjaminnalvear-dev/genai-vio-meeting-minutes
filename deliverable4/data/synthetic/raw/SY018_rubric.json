@@ -1,0 +1,27 @@
+{
+  "meeting_id": "SY018",
+  "evaluation_notes": [
+    "La semana de exámenes de cuarto medio propuesta en u07 se deja abierta en u11 ('por ahora no cerremos esto') y se reemplaza en u34, más de veinte turnos después. Hay dos rechazos: dos exámenes el mismo día (u17) y sacar el oral de inglés (u29).",
+    "u24 'queda fijado' el horario y u25 es una tarea relacionada. La actualización de la plataforma se compromete en u37 y se resume en u38 (una tarea). u14 sobre el ensayo PAES es vago y no es decisión."
+  ],
+  "decisions": [
+    {"id": "d01", "topic": "Semana de exámenes de cuarto medio", "statement": "Tomar los exámenes finales de cuarto medio del 16 al 20 de noviembre", "state": "superseded", "condition": null, "supersedes": null, "evidence_id": "u07"},
+    {"id": "d02", "topic": "Semana de exámenes de cuarto medio", "statement": "Adelantar los exámenes finales de cuarto medio a la semana del 9 al 13 de noviembre", "state": "final", "condition": null, "supersedes": "d01", "evidence_id": "u34"},
+    {"id": "d03", "topic": "Exámenes en un mismo día", "statement": "Tomar dos exámenes el mismo día para terminar el período en cuatro días", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u17"},
+    {"id": "d04", "topic": "Horario de los exámenes", "statement": "Tomar todos los exámenes de 8:30 a 10:00 y seguir después con clases normales", "state": "final", "condition": null, "supersedes": null, "evidence_id": "u24"},
+    {"id": "d05", "topic": "Examen oral de inglés", "statement": "Eliminar el examen oral de inglés y dejar solo la prueba escrita", "state": "rejected", "condition": null, "supersedes": null, "evidence_id": "u29"},
+    {"id": "d06", "topic": "Exámenes recuperativos", "statement": "Fijar la fecha de los exámenes recuperativos para estudiantes con licencia médica", "state": "pending", "condition": null, "supersedes": null, "evidence_id": "u41"}
+  ],
+  "tasks": [
+    {"id": "t01", "description": "Redactar y enviar la circular a los apoderados con el horario de exámenes", "assignee": "Speaker 04", "deadline": "2026-10-05", "condition": null, "state": "final", "evidence_id": "u25"},
+    {"id": "t02", "description": "Reservar el gimnasio para los exámenes de cuarto medio del 9 al 13 de noviembre", "assignee": "Speaker 03", "deadline": null, "condition": null, "state": "final", "evidence_id": "u36"},
+    {"id": "t03", "description": "Actualizar el calendario en la plataforma con las nuevas fechas de exámenes", "assignee": "Speaker 02", "deadline": "2026-10-02T17:00", "condition": null, "state": "final", "evidence_id": "u37"}
+  ],
+  "topic_plan": [
+    {"topic": "Semana de exámenes de cuarto medio", "evidence_ids": ["u04", "u05", "u06", "u07", "u08", "u09", "u10", "u11", "u31", "u32", "u33", "u34", "u35", "u36", "u37", "u38", "u39"]},
+    {"topic": "Exámenes en un mismo día", "evidence_ids": ["u13", "u15", "u16", "u17", "u18"]},
+    {"topic": "Horario de los exámenes", "evidence_ids": ["u19", "u20", "u21", "u22", "u24", "u25"]},
+    {"topic": "Examen oral de inglés", "evidence_ids": ["u26", "u27", "u28", "u29", "u30"]},
+    {"topic": "Exámenes recuperativos", "evidence_ids": ["u40", "u41"]}
+  ]
+}
