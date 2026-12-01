@@ -1,0 +1,52 @@
+{
+ "config": {
+  "base_model": "mistralai/Ministral-3-3B-Instruct-2512-BF16",
+  "ollama_base": "ministral-3:3b-instruct-2512-q4_K_M",
+  "ollama_model": "ministral-3-decisions-ft",
+  "quantize": "q4_K_M",
+  "max_len": 6144,
+  "quantization": {
+   "load_in_4bit": true,
+   "bnb_4bit_quant_type": "nf4",
+   "bnb_4bit_use_double_quant": true,
+   "compute_dtype": "float16"
+  },
+  "lora": {
+   "r": 16,
+   "alpha": 32,
+   "dropout": 0.05,
+   "target_modules": ".*\\.language_model\\..*\\.(q_proj|k_proj|v_proj|o_proj|gate_proj|up_proj|down_proj)"
+  },
+  "learning_rate": 0.0002,
+  "lr_scheduler": "cosine",
+  "warmup_ratio": 0.05,
+  "epochs": 3,
+  "batch_size": 1,
+  "grad_accum": 8,
+  "optim": "paged_adamw_8bit",
+  "fp16": true,
+  "gradient_checkpointing": true,
+  "seed": 42
+ },
+ "data": {
+  "train_examples": 72,
+  "eval_examples": 8,
+  "dropped_overlong": [],
+  "tokens_per_example": {
+   "min": 3002,
+   "median": 3594,
+   "max": 4038
+  },
+  "loss_tokens": 59432
+ },
+ "trainable_params": 24707072,
+ "train_seconds": 1914.5,
+ "gpu": "Tesla T4",
+ "python": "3.13.16",
+ "optimizer_steps": 27,
+ "versions": {
+  "torch": "2.14.1+cu130",
+  "transformers": "5.16.1",
+  "peft": "0.21.2"
+ }
+}

@@ -1,0 +1,1388 @@
+{
+ "baseline": {
+  "primary": {
+   "arm": "baseline",
+   "meetings": 10,
+   "seconds_total": 196.8,
+   "json_valid": "0/10",
+   "schema_valid": "0/10",
+   "content_recovered": "9/10",
+   "state_accuracy_matched": 0.597,
+   "assignee_accuracy_matched": 0.976,
+   "deadline_accuracy_matched": 0.415,
+   "evidence_exact_matched": 0.791,
+   "evidence_id_exists": "85/90",
+   "per_meeting": [
+    {
+     "meeting_id": "M01",
+     "seconds": 25.19,
+     "decisions_pred": 7,
+     "tasks_pred": 5
+    },
+    {
+     "meeting_id": "M02",
+     "seconds": 23.72,
+     "decisions_pred": 5,
+     "tasks_pred": 6
+    },
+    {
+     "meeting_id": "M03",
+     "seconds": 32.1,
+     "decisions_pred": 4,
+     "tasks_pred": 10
+    },
+    {
+     "meeting_id": "M04",
+     "seconds": 16.55,
+     "decisions_pred": 4,
+     "tasks_pred": 5
+    },
+    {
+     "meeting_id": "M05",
+     "seconds": 15.49,
+     "decisions_pred": 3,
+     "tasks_pred": 5
+    },
+    {
+     "meeting_id": "M06",
+     "seconds": 17.56,
+     "decisions_pred": 5,
+     "tasks_pred": 5
+    },
+    {
+     "meeting_id": "M07",
+     "seconds": 16.32,
+     "decisions_pred": 0,
+     "tasks_pred": 0
+    },
+    {
+     "meeting_id": "M08",
+     "seconds": 21.81,
+     "decisions_pred": 3,
+     "tasks_pred": 8
+    },
+    {
+     "meeting_id": "M09",
+     "seconds": 11.83,
+     "decisions_pred": 3,
+     "tasks_pred": 3
+    },
+    {
+     "meeting_id": "M10",
+     "seconds": 16.25,
+     "decisions_pred": 2,
+     "tasks_pred": 7
+    }
+   ],
+   "note": "Emparejamiento aproximado automático; revisar errores manualmente.",
+   "decisions": {
+    "matched": 26,
+    "predicted": 36,
+    "gold": 56,
+    "precision": 0.722,
+    "recall": 0.464,
+    "f1": 0.565
+   },
+   "tasks": {
+    "matched": 41,
+    "predicted": 54,
+    "gold": 53,
+    "precision": 0.759,
+    "recall": 0.774,
+    "f1": 0.766
+   }
+  },
+  "extended": {
+   "strict_f1": {
+    "decisions": 0.478,
+    "tasks": 0.336
+   },
+   "per_trap": {
+    "D: con condición": {
+     "gold": 10,
+     "found": 4,
+     "state_ok": 4,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: final simple": {
+     "gold": 16,
+     "found": 13,
+     "state_ok": 13,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: final tras reemplazo": {
+     "gold": 10,
+     "found": 9,
+     "state_ok": 9,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: pending": {
+     "gold": 8,
+     "found": 1,
+     "state_ok": 0,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: rejected": {
+     "gold": 11,
+     "found": 0,
+     "state_ok": 0,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: superseded": {
+     "gold": 11,
+     "found": 3,
+     "state_ok": 0,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "T: con condición": {
+     "gold": 15,
+     "found": 11,
+     "state_ok": 5,
+     "deadline_ok": 3,
+     "assignee_ok": 11
+    },
+    "T: fecha explícita": {
+     "gold": 1,
+     "found": 1,
+     "state_ok": 0,
+     "deadline_ok": 1,
+     "assignee_ok": 1
+    },
+    "T: plazo no está en la cita": {
+     "gold": 1,
+     "found": 0,
+     "state_ok": 0,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "T: relativo (hoy/mañana/día)": {
+     "gold": 29,
+     "found": 25,
+     "state_ok": 13,
+     "deadline_ok": 13,
+     "assignee_ok": 25
+    },
+    "T: sin plazo (null)": {
+     "gold": 22,
+     "found": 15,
+     "state_ok": 5,
+     "deadline_ok": 3,
+     "assignee_ok": 14
+    }
+   },
+   "deadline_errors": {
+    "ok": 17,
+    "dia equivocado": 10,
+    "inventado": 12,
+    "hora mal/falta": 2,
+    "omitido": 0
+   },
+   "task_states_predicted": {
+    "pending": 31,
+    "final": 23
+   },
+   "non_participant_assignees": 2,
+   "per_meeting": {
+    "M01": {
+     "decisions_f1": 0.7142857142857143,
+     "tasks_f1": 0.5,
+     "strict_f1": 0.21428571428571427
+    },
+    "M02": {
+     "decisions_f1": 0.5454545454545454,
+     "tasks_f1": 1.0,
+     "strict_f1": 0.7727272727272727
+    },
+    "M03": {
+     "decisions_f1": 0.8,
+     "tasks_f1": 0.8181818181818182,
+     "strict_f1": 0.3909090909090909
+    },
+    "M04": {
+     "decisions_f1": 0.6666666666666665,
+     "tasks_f1": 0.888888888888889,
+     "strict_f1": 0.22222222222222224
+    },
+    "M05": {
+     "decisions_f1": 0.7499999999999999,
+     "tasks_f1": 0.888888888888889,
+     "strict_f1": 0.37499999999999994
+    },
+    "M06": {
+     "decisions_f1": 0.4000000000000001,
+     "tasks_f1": 0.7499999999999999,
+     "strict_f1": 0.575
+    },
+    "M07": {
+     "decisions_f1": 0.0,
+     "tasks_f1": 0.0,
+     "strict_f1": 0.0
+    },
+    "M08": {
+     "decisions_f1": 0.4444444444444444,
+     "tasks_f1": 0.7692307692307693,
+     "strict_f1": 0.6068376068376069
+    },
+    "M09": {
+     "decisions_f1": 0.5,
+     "tasks_f1": 1.0,
+     "strict_f1": 0.25
+    },
+    "M10": {
+     "decisions_f1": 0.5714285714285715,
+     "tasks_f1": 0.6666666666666666,
+     "strict_f1": 0.45238095238095244
+    }
+   },
+   "calls_total": 10,
+   "tokens_total": 10609,
+   "invalid_steps_total": 0,
+   "tool_calls_total": 0
+  }
+ },
+ "d2": {
+  "primary": {
+   "arm": "d2",
+   "meetings": 10,
+   "seconds_total": 253.8,
+   "json_valid": "10/10",
+   "schema_valid": "10/10",
+   "content_recovered": "10/10",
+   "state_accuracy_matched": 0.587,
+   "assignee_accuracy_matched": 0.927,
+   "deadline_accuracy_matched": 0.39,
+   "evidence_exact_matched": 0.853,
+   "evidence_id_exists": "106/106",
+   "per_meeting": [
+    {
+     "meeting_id": "M01",
+     "seconds": 27.18,
+     "decisions_pred": 6,
+     "tasks_pred": 5
+    },
+    {
+     "meeting_id": "M02",
+     "seconds": 33.03,
+     "decisions_pred": 8,
+     "tasks_pred": 5
+    },
+    {
+     "meeting_id": "M03",
+     "seconds": 37.63,
+     "decisions_pred": 6,
+     "tasks_pred": 9
+    },
+    {
+     "meeting_id": "M04",
+     "seconds": 21.17,
+     "decisions_pred": 5,
+     "tasks_pred": 4
+    },
+    {
+     "meeting_id": "M05",
+     "seconds": 21.17,
+     "decisions_pred": 5,
+     "tasks_pred": 5
+    },
+    {
+     "meeting_id": "M06",
+     "seconds": 25.79,
+     "decisions_pred": 5,
+     "tasks_pred": 5
+    },
+    {
+     "meeting_id": "M07",
+     "seconds": 20.55,
+     "decisions_pred": 6,
+     "tasks_pred": 4
+    },
+    {
+     "meeting_id": "M08",
+     "seconds": 24.69,
+     "decisions_pred": 3,
+     "tasks_pred": 8
+    },
+    {
+     "meeting_id": "M09",
+     "seconds": 16.22,
+     "decisions_pred": 4,
+     "tasks_pred": 3
+    },
+    {
+     "meeting_id": "M10",
+     "seconds": 26.32,
+     "decisions_pred": 4,
+     "tasks_pred": 6
+    }
+   ],
+   "note": "Emparejamiento aproximado automático; revisar errores manualmente.",
+   "decisions": {
+    "matched": 34,
+    "predicted": 52,
+    "gold": 56,
+    "precision": 0.654,
+    "recall": 0.607,
+    "f1": 0.63
+   },
+   "tasks": {
+    "matched": 41,
+    "predicted": 54,
+    "gold": 53,
+    "precision": 0.759,
+    "recall": 0.774,
+    "f1": 0.766
+   }
+  },
+  "extended": {
+   "strict_f1": {
+    "decisions": 0.611,
+    "tasks": 0.206
+   },
+   "per_trap": {
+    "D: con condición": {
+     "gold": 10,
+     "found": 7,
+     "state_ok": 7,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: final simple": {
+     "gold": 16,
+     "found": 15,
+     "state_ok": 15,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: final tras reemplazo": {
+     "gold": 10,
+     "found": 9,
+     "state_ok": 9,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: pending": {
+     "gold": 8,
+     "found": 5,
+     "state_ok": 4,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: rejected": {
+     "gold": 11,
+     "found": 2,
+     "state_ok": 2,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: superseded": {
+     "gold": 11,
+     "found": 3,
+     "state_ok": 3,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "T: con condición": {
+     "gold": 15,
+     "found": 13,
+     "state_ok": 5,
+     "deadline_ok": 3,
+     "assignee_ok": 12
+    },
+    "T: fecha explícita": {
+     "gold": 1,
+     "found": 1,
+     "state_ok": 0,
+     "deadline_ok": 1,
+     "assignee_ok": 1
+    },
+    "T: plazo no está en la cita": {
+     "gold": 1,
+     "found": 1,
+     "state_ok": 0,
+     "deadline_ok": 1,
+     "assignee_ok": 1
+    },
+    "T: relativo (hoy/mañana/día)": {
+     "gold": 29,
+     "found": 23,
+     "state_ok": 6,
+     "deadline_ok": 8,
+     "assignee_ok": 22
+    },
+    "T: sin plazo (null)": {
+     "gold": 22,
+     "found": 16,
+     "state_ok": 5,
+     "deadline_ok": 6,
+     "assignee_ok": 14
+    }
+   },
+   "deadline_errors": {
+    "ok": 16,
+    "dia equivocado": 13,
+    "inventado": 10,
+    "hora mal/falta": 2,
+    "omitido": 0
+   },
+   "task_states_predicted": {
+    "pending": 36,
+    "final": 16,
+    "superseded": 2
+   },
+   "non_participant_assignees": 1,
+   "per_meeting": {
+    "M01": {
+     "decisions_f1": 0.6153846153846153,
+     "tasks_f1": 0.6666666666666666,
+     "strict_f1": 0.30769230769230765
+    },
+    "M02": {
+     "decisions_f1": 0.5714285714285715,
+     "tasks_f1": 0.9090909090909091,
+     "strict_f1": 0.7402597402597403
+    },
+    "M03": {
+     "decisions_f1": 0.5,
+     "tasks_f1": 0.5714285714285715,
+     "strict_f1": 0.25
+    },
+    "M04": {
+     "decisions_f1": 0.6,
+     "tasks_f1": 0.75,
+     "strict_f1": 0.20000000000000004
+    },
+    "M05": {
+     "decisions_f1": 0.8000000000000002,
+     "tasks_f1": 0.888888888888889,
+     "strict_f1": 0.4000000000000001
+    },
+    "M06": {
+     "decisions_f1": 0.6,
+     "tasks_f1": 0.7499999999999999,
+     "strict_f1": 0.3
+    },
+    "M07": {
+     "decisions_f1": 0.8333333333333334,
+     "tasks_f1": 1.0,
+     "strict_f1": 0.4166666666666667
+    },
+    "M08": {
+     "decisions_f1": 0.4444444444444444,
+     "tasks_f1": 0.7692307692307693,
+     "strict_f1": 0.6068376068376069
+    },
+    "M09": {
+     "decisions_f1": 0.4444444444444445,
+     "tasks_f1": 1.0,
+     "strict_f1": 0.22222222222222224
+    },
+    "M10": {
+     "decisions_f1": 0.888888888888889,
+     "tasks_f1": 0.7272727272727272,
+     "strict_f1": 0.5353535353535354
+    }
+   },
+   "calls_total": 20,
+   "tokens_total": 11215,
+   "invalid_steps_total": 0,
+   "tool_calls_total": 0
+  }
+ },
+ "full": {
+  "primary": {
+   "arm": "full",
+   "meetings": 10,
+   "seconds_total": 1501.7,
+   "json_valid": "10/10",
+   "schema_valid": "10/10",
+   "content_recovered": "10/10",
+   "state_accuracy_matched": 0.932,
+   "assignee_accuracy_matched": 0.977,
+   "deadline_accuracy_matched": 0.818,
+   "evidence_exact_matched": 0.89,
+   "evidence_id_exists": "113/113",
+   "per_meeting": [
+    {
+     "meeting_id": "M01",
+     "seconds": 174.52,
+     "decisions_pred": 8,
+     "tasks_pred": 7
+    },
+    {
+     "meeting_id": "M02",
+     "seconds": 173.57,
+     "decisions_pred": 5,
+     "tasks_pred": 7
+    },
+    {
+     "meeting_id": "M03",
+     "seconds": 115.97,
+     "decisions_pred": 7,
+     "tasks_pred": 6
+    },
+    {
+     "meeting_id": "M04",
+     "seconds": 142.93,
+     "decisions_pred": 6,
+     "tasks_pred": 5
+    },
+    {
+     "meeting_id": "M05",
+     "seconds": 63.62,
+     "decisions_pred": 4,
+     "tasks_pred": 4
+    },
+    {
+     "meeting_id": "M06",
+     "seconds": 191.3,
+     "decisions_pred": 3,
+     "tasks_pred": 8
+    },
+    {
+     "meeting_id": "M07",
+     "seconds": 134.04,
+     "decisions_pred": 5,
+     "tasks_pred": 5
+    },
+    {
+     "meeting_id": "M08",
+     "seconds": 185.21,
+     "decisions_pred": 4,
+     "tasks_pred": 6
+    },
+    {
+     "meeting_id": "M09",
+     "seconds": 147.04,
+     "decisions_pred": 4,
+     "tasks_pred": 6
+    },
+    {
+     "meeting_id": "M10",
+     "seconds": 173.52,
+     "decisions_pred": 7,
+     "tasks_pred": 6
+    }
+   ],
+   "note": "Emparejamiento aproximado automático; revisar errores manualmente.",
+   "decisions": {
+    "matched": 29,
+    "predicted": 53,
+    "gold": 56,
+    "precision": 0.547,
+    "recall": 0.518,
+    "f1": 0.532
+   },
+   "tasks": {
+    "matched": 44,
+    "predicted": 60,
+    "gold": 53,
+    "precision": 0.733,
+    "recall": 0.83,
+    "f1": 0.779
+   }
+  },
+  "extended": {
+   "strict_f1": {
+    "decisions": 0.44,
+    "tasks": 0.779
+   },
+   "per_trap": {
+    "D: con condición": {
+     "gold": 10,
+     "found": 3,
+     "state_ok": 3,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: final simple": {
+     "gold": 16,
+     "found": 8,
+     "state_ok": 8,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: final tras reemplazo": {
+     "gold": 10,
+     "found": 8,
+     "state_ok": 7,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: pending": {
+     "gold": 8,
+     "found": 4,
+     "state_ok": 4,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: rejected": {
+     "gold": 11,
+     "found": 5,
+     "state_ok": 2,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: superseded": {
+     "gold": 11,
+     "found": 4,
+     "state_ok": 3,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "T: con condición": {
+     "gold": 15,
+     "found": 14,
+     "state_ok": 14,
+     "deadline_ok": 11,
+     "assignee_ok": 14
+    },
+    "T: fecha explícita": {
+     "gold": 1,
+     "found": 1,
+     "state_ok": 1,
+     "deadline_ok": 1,
+     "assignee_ok": 1
+    },
+    "T: plazo no está en la cita": {
+     "gold": 1,
+     "found": 1,
+     "state_ok": 1,
+     "deadline_ok": 1,
+     "assignee_ok": 1
+    },
+    "T: relativo (hoy/mañana/día)": {
+     "gold": 29,
+     "found": 27,
+     "state_ok": 27,
+     "deadline_ok": 23,
+     "assignee_ok": 27
+    },
+    "T: sin plazo (null)": {
+     "gold": 22,
+     "found": 15,
+     "state_ok": 15,
+     "deadline_ok": 11,
+     "assignee_ok": 14
+    }
+   },
+   "deadline_errors": {
+    "ok": 36,
+    "dia equivocado": 2,
+    "inventado": 4,
+    "hora mal/falta": 2,
+    "omitido": 0
+   },
+   "task_states_predicted": {
+    "final": 59,
+    "pending": 1
+   },
+   "non_participant_assignees": 1,
+   "per_meeting": {
+    "M01": {
+     "decisions_f1": 0.6666666666666666,
+     "tasks_f1": 0.8571428571428571,
+     "strict_f1": 0.7619047619047619
+    },
+    "M02": {
+     "decisions_f1": 0.5454545454545454,
+     "tasks_f1": 0.923076923076923,
+     "strict_f1": 0.6433566433566433
+    },
+    "M03": {
+     "decisions_f1": 0.6153846153846153,
+     "tasks_f1": 0.6666666666666666,
+     "strict_f1": 0.641025641025641
+    },
+    "M04": {
+     "decisions_f1": 0.7272727272727272,
+     "tasks_f1": 0.888888888888889,
+     "strict_f1": 0.6262626262626263
+    },
+    "M05": {
+     "decisions_f1": 0.4444444444444445,
+     "tasks_f1": 0.75,
+     "strict_f1": 0.4861111111111111
+    },
+    "M06": {
+     "decisions_f1": 0.0,
+     "tasks_f1": 0.5454545454545454,
+     "strict_f1": 0.2727272727272727
+    },
+    "M07": {
+     "decisions_f1": 0.5454545454545454,
+     "tasks_f1": 0.888888888888889,
+     "strict_f1": 0.6262626262626263
+    },
+    "M08": {
+     "decisions_f1": 0.6,
+     "tasks_f1": 0.9090909090909091,
+     "strict_f1": 0.7545454545454545
+    },
+    "M09": {
+     "decisions_f1": 0.22222222222222224,
+     "tasks_f1": 0.6666666666666666,
+     "strict_f1": 0.4444444444444444
+    },
+    "M10": {
+     "decisions_f1": 0.6666666666666666,
+     "tasks_f1": 0.7272727272727272,
+     "strict_f1": 0.6969696969696969
+    }
+   },
+   "calls_total": 127,
+   "tokens_total": 70884,
+   "invalid_steps_total": 0,
+   "tool_calls_total": 227
+  }
+ },
+ "prompt_only": {
+  "primary": {
+   "arm": "prompt_only",
+   "meetings": 10,
+   "seconds_total": 1343.6,
+   "json_valid": "10/10",
+   "schema_valid": "10/10",
+   "content_recovered": "10/10",
+   "state_accuracy_matched": 0.948,
+   "assignee_accuracy_matched": 0.977,
+   "deadline_accuracy_matched": 0.795,
+   "evidence_exact_matched": 0.87,
+   "evidence_id_exists": "109/109",
+   "per_meeting": [
+    {
+     "meeting_id": "M01",
+     "seconds": 169.35,
+     "decisions_pred": 5,
+     "tasks_pred": 7
+    },
+    {
+     "meeting_id": "M02",
+     "seconds": 137.09,
+     "decisions_pred": 8,
+     "tasks_pred": 6
+    },
+    {
+     "meeting_id": "M03",
+     "seconds": 148.68,
+     "decisions_pred": 7,
+     "tasks_pred": 7
+    },
+    {
+     "meeting_id": "M04",
+     "seconds": 195.35,
+     "decisions_pred": 2,
+     "tasks_pred": 5
+    },
+    {
+     "meeting_id": "M05",
+     "seconds": 99.16,
+     "decisions_pred": 6,
+     "tasks_pred": 4
+    },
+    {
+     "meeting_id": "M06",
+     "seconds": 158.14,
+     "decisions_pred": 4,
+     "tasks_pred": 5
+    },
+    {
+     "meeting_id": "M07",
+     "seconds": 69.74,
+     "decisions_pred": 4,
+     "tasks_pred": 5
+    },
+    {
+     "meeting_id": "M08",
+     "seconds": 89.91,
+     "decisions_pred": 7,
+     "tasks_pred": 6
+    },
+    {
+     "meeting_id": "M09",
+     "seconds": 135.59,
+     "decisions_pred": 4,
+     "tasks_pred": 6
+    },
+    {
+     "meeting_id": "M10",
+     "seconds": 140.57,
+     "decisions_pred": 4,
+     "tasks_pred": 7
+    }
+   ],
+   "note": "Emparejamiento aproximado automático; revisar errores manualmente.",
+   "decisions": {
+    "matched": 33,
+    "predicted": 51,
+    "gold": 56,
+    "precision": 0.647,
+    "recall": 0.589,
+    "f1": 0.617
+   },
+   "tasks": {
+    "matched": 44,
+    "predicted": 58,
+    "gold": 53,
+    "precision": 0.759,
+    "recall": 0.83,
+    "f1": 0.793
+   }
+  },
+  "extended": {
+   "strict_f1": {
+    "decisions": 0.542,
+    "tasks": 0.793
+   },
+   "per_trap": {
+    "D: con condición": {
+     "gold": 10,
+     "found": 6,
+     "state_ok": 6,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: final simple": {
+     "gold": 16,
+     "found": 12,
+     "state_ok": 11,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: final tras reemplazo": {
+     "gold": 10,
+     "found": 6,
+     "state_ok": 6,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: pending": {
+     "gold": 8,
+     "found": 6,
+     "state_ok": 6,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: rejected": {
+     "gold": 11,
+     "found": 5,
+     "state_ok": 2,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: superseded": {
+     "gold": 11,
+     "found": 4,
+     "state_ok": 4,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "T: con condición": {
+     "gold": 15,
+     "found": 14,
+     "state_ok": 14,
+     "deadline_ok": 11,
+     "assignee_ok": 14
+    },
+    "T: fecha explícita": {
+     "gold": 1,
+     "found": 1,
+     "state_ok": 1,
+     "deadline_ok": 1,
+     "assignee_ok": 1
+    },
+    "T: plazo no está en la cita": {
+     "gold": 1,
+     "found": 1,
+     "state_ok": 1,
+     "deadline_ok": 1,
+     "assignee_ok": 1
+    },
+    "T: relativo (hoy/mañana/día)": {
+     "gold": 29,
+     "found": 26,
+     "state_ok": 26,
+     "deadline_ok": 21,
+     "assignee_ok": 26
+    },
+    "T: sin plazo (null)": {
+     "gold": 22,
+     "found": 16,
+     "state_ok": 16,
+     "deadline_ok": 12,
+     "assignee_ok": 15
+    }
+   },
+   "deadline_errors": {
+    "ok": 35,
+    "dia equivocado": 3,
+    "inventado": 4,
+    "hora mal/falta": 2,
+    "omitido": 0
+   },
+   "task_states_predicted": {
+    "final": 58
+   },
+   "non_participant_assignees": 1,
+   "per_meeting": {
+    "M01": {
+     "decisions_f1": 0.6666666666666666,
+     "tasks_f1": 0.8571428571428571,
+     "strict_f1": 0.7619047619047619
+    },
+    "M02": {
+     "decisions_f1": 0.42857142857142855,
+     "tasks_f1": 1.0,
+     "strict_f1": 0.7142857142857143
+    },
+    "M03": {
+     "decisions_f1": 0.923076923076923,
+     "tasks_f1": 0.7368421052631579,
+     "strict_f1": 0.6761133603238866
+    },
+    "M04": {
+     "decisions_f1": 0.5714285714285715,
+     "tasks_f1": 0.888888888888889,
+     "strict_f1": 0.7301587301587302
+    },
+    "M05": {
+     "decisions_f1": 0.3636363636363636,
+     "tasks_f1": 0.75,
+     "strict_f1": 0.4659090909090909
+    },
+    "M06": {
+     "decisions_f1": 0.4444444444444445,
+     "tasks_f1": 0.5,
+     "strict_f1": 0.4722222222222222
+    },
+    "M07": {
+     "decisions_f1": 0.8,
+     "tasks_f1": 0.888888888888889,
+     "strict_f1": 0.8444444444444446
+    },
+    "M08": {
+     "decisions_f1": 0.7692307692307692,
+     "tasks_f1": 0.9090909090909091,
+     "strict_f1": 0.7622377622377622
+    },
+    "M09": {
+     "decisions_f1": 0.4444444444444445,
+     "tasks_f1": 0.6666666666666666,
+     "strict_f1": 0.5555555555555556
+    },
+    "M10": {
+     "decisions_f1": 0.6666666666666665,
+     "tasks_f1": 0.6666666666666666,
+     "strict_f1": 0.6666666666666665
+    }
+   },
+   "calls_total": 117,
+   "tokens_total": 62796,
+   "invalid_steps_total": 1,
+   "tool_calls_total": 193
+  }
+ },
+ "ft": {
+  "primary": {
+   "arm": "ft",
+   "meetings": 10,
+   "seconds_total": 1547.1,
+   "json_valid": "10/10",
+   "schema_valid": "10/10",
+   "content_recovered": "10/10",
+   "state_accuracy_matched": 0.884,
+   "assignee_accuracy_matched": 0.977,
+   "deadline_accuracy_matched": 0.837,
+   "evidence_exact_matched": 0.826,
+   "evidence_id_exists": "121/121",
+   "per_meeting": [
+    {
+     "meeting_id": "M01",
+     "seconds": 166.41,
+     "decisions_pred": 8,
+     "tasks_pred": 7
+    },
+    {
+     "meeting_id": "M02",
+     "seconds": 179.41,
+     "decisions_pred": 4,
+     "tasks_pred": 7
+    },
+    {
+     "meeting_id": "M03",
+     "seconds": 145.25,
+     "decisions_pred": 8,
+     "tasks_pred": 6
+    },
+    {
+     "meeting_id": "M04",
+     "seconds": 144.2,
+     "decisions_pred": 5,
+     "tasks_pred": 5
+    },
+    {
+     "meeting_id": "M05",
+     "seconds": 141.12,
+     "decisions_pred": 5,
+     "tasks_pred": 4
+    },
+    {
+     "meeting_id": "M06",
+     "seconds": 148.3,
+     "decisions_pred": 4,
+     "tasks_pred": 6
+    },
+    {
+     "meeting_id": "M07",
+     "seconds": 225.57,
+     "decisions_pred": 9,
+     "tasks_pred": 5
+    },
+    {
+     "meeting_id": "M08",
+     "seconds": 138.43,
+     "decisions_pred": 7,
+     "tasks_pred": 7
+    },
+    {
+     "meeting_id": "M09",
+     "seconds": 134.01,
+     "decisions_pred": 6,
+     "tasks_pred": 6
+    },
+    {
+     "meeting_id": "M10",
+     "seconds": 124.38,
+     "decisions_pred": 6,
+     "tasks_pred": 6
+    }
+   ],
+   "note": "Emparejamiento aproximado automático; revisar errores manualmente.",
+   "decisions": {
+    "matched": 43,
+    "predicted": 62,
+    "gold": 56,
+    "precision": 0.694,
+    "recall": 0.768,
+    "f1": 0.729
+   },
+   "tasks": {
+    "matched": 43,
+    "predicted": 59,
+    "gold": 53,
+    "precision": 0.729,
+    "recall": 0.811,
+    "f1": 0.768
+   }
+  },
+  "extended": {
+   "strict_f1": {
+    "decisions": 0.559,
+    "tasks": 0.768
+   },
+   "per_trap": {
+    "D: con condición": {
+     "gold": 10,
+     "found": 7,
+     "state_ok": 6,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: final simple": {
+     "gold": 16,
+     "found": 10,
+     "state_ok": 7,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: final tras reemplazo": {
+     "gold": 10,
+     "found": 7,
+     "state_ok": 6,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: pending": {
+     "gold": 8,
+     "found": 6,
+     "state_ok": 6,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: rejected": {
+     "gold": 11,
+     "found": 10,
+     "state_ok": 5,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "D: superseded": {
+     "gold": 11,
+     "found": 10,
+     "state_ok": 9,
+     "deadline_ok": 0,
+     "assignee_ok": 0
+    },
+    "T: con condición": {
+     "gold": 15,
+     "found": 14,
+     "state_ok": 14,
+     "deadline_ok": 12,
+     "assignee_ok": 14
+    },
+    "T: fecha explícita": {
+     "gold": 1,
+     "found": 1,
+     "state_ok": 1,
+     "deadline_ok": 1,
+     "assignee_ok": 1
+    },
+    "T: plazo no está en la cita": {
+     "gold": 1,
+     "found": 1,
+     "state_ok": 1,
+     "deadline_ok": 1,
+     "assignee_ok": 1
+    },
+    "T: relativo (hoy/mañana/día)": {
+     "gold": 29,
+     "found": 26,
+     "state_ok": 26,
+     "deadline_ok": 22,
+     "assignee_ok": 26
+    },
+    "T: sin plazo (null)": {
+     "gold": 22,
+     "found": 15,
+     "state_ok": 15,
+     "deadline_ok": 12,
+     "assignee_ok": 14
+    }
+   },
+   "deadline_errors": {
+    "ok": 36,
+    "dia equivocado": 2,
+    "inventado": 3,
+    "hora mal/falta": 2,
+    "omitido": 0
+   },
+   "task_states_predicted": {
+    "final": 59
+   },
+   "non_participant_assignees": 1,
+   "per_meeting": {
+    "M01": {
+     "decisions_f1": 0.9333333333333333,
+     "tasks_f1": 0.8571428571428571,
+     "strict_f1": 0.8285714285714285
+    },
+    "M02": {
+     "decisions_f1": 0.6,
+     "tasks_f1": 0.923076923076923,
+     "strict_f1": 0.6615384615384615
+    },
+    "M03": {
+     "decisions_f1": 0.7142857142857143,
+     "tasks_f1": 0.6666666666666666,
+     "strict_f1": 0.6904761904761905
+    },
+    "M04": {
+     "decisions_f1": 0.8000000000000002,
+     "tasks_f1": 0.888888888888889,
+     "strict_f1": 0.6444444444444445
+    },
+    "M05": {
+     "decisions_f1": 0.6,
+     "tasks_f1": 0.75,
+     "strict_f1": 0.5750000000000001
+    },
+    "M06": {
+     "decisions_f1": 0.888888888888889,
+     "tasks_f1": 0.6666666666666666,
+     "strict_f1": 0.6666666666666665
+    },
+    "M07": {
+     "decisions_f1": 0.8,
+     "tasks_f1": 0.888888888888889,
+     "strict_f1": 0.7111111111111111
+    },
+    "M08": {
+     "decisions_f1": 0.6153846153846153,
+     "tasks_f1": 0.6666666666666666,
+     "strict_f1": 0.5641025641025641
+    },
+    "M09": {
+     "decisions_f1": 0.3636363636363636,
+     "tasks_f1": 0.6666666666666666,
+     "strict_f1": 0.4242424242424242
+    },
+    "M10": {
+     "decisions_f1": 0.9090909090909091,
+     "tasks_f1": 0.7272727272727272,
+     "strict_f1": 0.8181818181818181
+    }
+   },
+   "calls_total": 155,
+   "tokens_total": 69514,
+   "invalid_steps_total": 0,
+   "tool_calls_total": 259
+  }
+ },
+ "paired_full_vs_d2": {
+  "decisions_f1": {
+   "wins": 4,
+   "ties": 0,
+   "losses": 6
+  },
+  "tasks_f1": {
+   "wins": 5,
+   "ties": 1,
+   "losses": 4
+  },
+  "strict_f1": {
+   "wins": 8,
+   "ties": 0,
+   "losses": 2
+  }
+ },
+ "meta": {
+  "model": "ministral-3:3b-instruct-2512-q4_K_M",
+  "params": {
+   "temperature": 0,
+   "seed": 42,
+   "num_ctx": 12288,
+   "num_predict": 2400
+  },
+  "ollama_version": "0.40.19",
+  "model_digest": "f04aa1c738f64e13c625b82ae92504fc0260fa6723b509ed1ece0fa188179b1d",
+  "package_commit": "06a1e21",
+  "prompts": {
+   "CHANGELOG.md": "0008dc6bfdc935c41bc447d9f01d6a5a69adfa1bf49d7d1c4b4318ea55052197",
+   "auditor.v1.md": "805756e66f0b634f50ca1864e5dd68515d819f2964a3b7ed33b1a0b8625f0ab4",
+   "auditor.v2.md": "101f2048a8a2ec9a2e59c73300a88915eaa66abee98e0c8a46975de2ff5cc2bd",
+   "auditor.v3.md": "ee3099ee7cfaf9829b52255879fde0ab980cc56709b74d26ea790af3b68f7436",
+   "d2_review.v1.md": "2c53a04b7981894b17f75dc4ce362855046f50538945dc7649d5eafc8e0094fa",
+   "d2_system.v1.md": "50cc704dd1b944057796d663c1a9f772f288b8f2c91d5120952705aae469ff9f",
+   "decisions.v1.md": "5971cd326b663057641172c771fa0a00659ab625f3d924c5a56028f5b6be1f12",
+   "decisions.v2.md": "6ea72b68a2e4133974faff0d1d320c75eba703e1a9f0864dc347a8849bc79593",
+   "decisions.v3.md": "34350dcba00014b8417bdf065fff31698e46fcc6671e3a44f9deb41398480bd9",
+   "fewshot/decisions.TR01.md": "2a9e75e24a8dda412bd4fb655c0e0cfa96489cde7a2cf4ca6f74f716c207f5ee",
+   "fewshot/decisions.TR01.v2.md": "045ed02ec7e0810f88c18df3c757495bb7644c9ea03f21e8225ae95bb5a13f7c",
+   "fewshot/tasks.TR01.md": "7b3a461a7b94bdc86c3b312f06e3e85b08cd632cdcab8544cc4977271666e77b",
+   "tasks.v1.md": "7edac483c5c5f355fc73d1ca6e4f2cba34f88c6fdb73f01bee254a27b00f12c3",
+   "tasks.v2.md": "b0e6e6a4a879eb0bd69e96d7d737be00b57cfb41e8601e0c8e54805b78c5eed3"
+  },
+  "conditions": [
+   "baseline",
+   "d2",
+   "full",
+   "prompt_only",
+   "ft"
+  ],
+  "conditions_run": [
+   "baseline",
+   "d2",
+   "full",
+   "prompt_only",
+   "ft"
+  ],
+  "meeting_ids": [
+   "M01",
+   "M02",
+   "M03",
+   "M04",
+   "M05",
+   "M06",
+   "M07",
+   "M08",
+   "M09",
+   "M10"
+  ],
+  "evaluated_meetings": {
+   "baseline": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07",
+    "M08",
+    "M09",
+    "M10"
+   ],
+   "d2": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07",
+    "M08",
+    "M09",
+    "M10"
+   ],
+   "full": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07",
+    "M08",
+    "M09",
+    "M10"
+   ],
+   "prompt_only": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07",
+    "M08",
+    "M09",
+    "M10"
+   ],
+   "ft": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07",
+    "M08",
+    "M09",
+    "M10"
+   ]
+  },
+  "failed": [],
+  "stale_results": [],
+  "created": "2026-11-30T03:53:15.891810+00:00",
+  "split": "test",
+  "demo": false,
+  "limit": null,
+  "decisions_model_digests": {
+   "ministral-3-decisions-ft": "bff8e971ba8fece2041a4a568397df466b3ec9b495e6612fb5be89a5bfdd45f9"
+  },
+  "ollama_version_by_condition": {
+   "full": "0.40.19",
+   "ft": "0.40.19",
+   "prompt_only": "0.40.19"
+  },
+  "model_digest_by_condition": {
+   "full": "f04aa1c738f64e13c625b82ae92504fc0260fa6723b509ed1ece0fa188179b1d",
+   "ft": "f04aa1c738f64e13c625b82ae92504fc0260fa6723b509ed1ece0fa188179b1d",
+   "prompt_only": "f04aa1c738f64e13c625b82ae92504fc0260fa6723b509ed1ece0fa188179b1d"
+  }
+ }
+}

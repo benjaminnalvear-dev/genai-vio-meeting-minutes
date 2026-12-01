@@ -1,0 +1,515 @@
+{
+ "raw": "{\"decisions\": [\n    {\n        \"id\": \"d01\",\n        \"topic\": \"Formato del informe mensual\",\n        \"statement\": \"Usar una página de indicadores principales y un anexo descargable como formato del informe.\",\n        \"state\": \"final\",\n        \"condition\": null,\n        \"supersedes\": null,\n        \"evidence_id\": \"u09\"\n    },\n    {\n        \"id\": \"d02\",\n        \"topic\": \"Fecha de envío alternativa propuesta\",\n        \"statement\": \"Proponer enviar el informe el último día hábil de cada mes.\",\n        \"state\": \"superseded\",\n        \"condition\": null,\n        \"supersedes\": \"d04\",\n        \"evidence_id\": \"u13\"\n    },\n    {\n        \"id\": \"d03\",\n        \"topic\": \"Fecha de envío del informe (segundo día hábil del mes siguiente)\",\n        \"statement\": \"Enviar el informe el segundo día hábil del mes siguiente (ejemplo: 5 de noviembre para datos de octubre).\",\n        \"state\": \"final\",\n        \"condition\": \"Datos de operaciones deben estar cerrados antes del envío.\",\n        \"supersedes\": \"d02\",\n        \"evidence_id\": \"u16\"\n    },\n    {\n        \"id\": \"d04\",\n        \"topic\": \"Fecha concreta de envío del informe\",\n        \"statement\": \"El informe se enviará el miércoles 4 de noviembre (2026-11-04).\",\n        \"state\": \"final\",\n        \"condition\": null,\n        \"supersedes\": \"d03\",\n        \"evidence_id\": \"u25\"\n    },\n    {\n        \"id\": \"d05\",\n        \"topic\": \"Fuente de datos del informe\",\n        \"statement\": \"La fuente de datos seguirá siendo la planilla validada por cada área.\",\n        \"state\": \"final\",\n        \"condition\": null,\n        \"supersedes\": null,\n        \"evidence_id\": \"u27\"\n    },\n    {\n        \"id\": \"d06\",\n        \"topic\": \"Sección de riesgos\",\n        \"statement\": \"La sección de riesgos queda pendiente por falta de criterio común para su clasificación.\",\n        \"state\": \"pending\",\n        \"condition\": null,\n        \"supersedes\": null,\n        \"evidence_id\": \"u24\"\n    }\n],\n\"tasks\": [\n    {\n        \"id\": \"t01\",\n        \"description\": \"Definir los cinco indicadores principales del informe.\",\n        \"assignee\": \"Speaker 02\",\n        \"deadline\": \"2026-11-01\",\n        \"condition\": null,\n        \"state\": \"pending\",\n        \"evidence_id\": \"u10\"\n    },\n    {\n        \"id\": \"t02\",\n        \"description\": \"Speaker 01 comparte el formato final del informe con el equipo después de esta reunión.\",\n        \"assignee\": \"Speaker 01\",\n        \"deadline\": \"2026-10-31\", \"condition\": null,\n        \"state\": \"pending\",\n        \"evidence_id\": \"u29\"\n    },\n    {\n        \"id\": \"t03\",\n        \"description\": \"Speaker 03 arma el anexo una vez reciba los datos cerrados de operaciones.\",\n        \"assignee\": \"Speaker 03\",\n        \"deadline\": null,\n        \"condition\": \"Recibir datos cerrados de operaciones\",\n        \"state\": \"pending\",\n        \"evidence_id\": \"u19\"\n    },\n    {\n        \"id\": \"t04\",\n        \"description\": \"Speaker 02 revisa la redacción final del informe antes del envío (2026-11-04).\",\n        \"assignee\": \"Speaker 02\",\n        \"deadline\": \"2026-11-04\",\n        \"condition\": null,\n        \"state\": \"pending\",\n        \"evidence_id\": \"u21\"\n    }\n]}",
+ "parsed": {
+  "decisions": [
+   {
+    "id": "d01",
+    "topic": "Formato del informe mensual",
+    "statement": "Usar una página de indicadores principales y un anexo descargable como formato del informe.",
+    "state": "final",
+    "condition": null,
+    "supersedes": null,
+    "evidence_id": "u09"
+   },
+   {
+    "id": "d02",
+    "topic": "Fecha de envío alternativa propuesta",
+    "statement": "Proponer enviar el informe el último día hábil de cada mes.",
+    "state": "superseded",
+    "condition": null,
+    "supersedes": "d04",
+    "evidence_id": "u13"
+   },
+   {
+    "id": "d03",
+    "topic": "Fecha de envío del informe (segundo día hábil del mes siguiente)",
+    "statement": "Enviar el informe el segundo día hábil del mes siguiente (ejemplo: 5 de noviembre para datos de octubre).",
+    "state": "final",
+    "condition": "Datos de operaciones deben estar cerrados antes del envío.",
+    "supersedes": "d02",
+    "evidence_id": "u16"
+   },
+   {
+    "id": "d04",
+    "topic": "Fecha concreta de envío del informe",
+    "statement": "El informe se enviará el miércoles 4 de noviembre (2026-11-04).",
+    "state": "final",
+    "condition": null,
+    "supersedes": "d03",
+    "evidence_id": "u25"
+   },
+   {
+    "id": "d05",
+    "topic": "Fuente de datos del informe",
+    "statement": "La fuente de datos seguirá siendo la planilla validada por cada área.",
+    "state": "final",
+    "condition": null,
+    "supersedes": null,
+    "evidence_id": "u27"
+   },
+   {
+    "id": "d06",
+    "topic": "Sección de riesgos",
+    "statement": "La sección de riesgos queda pendiente por falta de criterio común para su clasificación.",
+    "state": "pending",
+    "condition": null,
+    "supersedes": null,
+    "evidence_id": "u24"
+   }
+  ],
+  "tasks": [
+   {
+    "id": "t01",
+    "description": "Definir los cinco indicadores principales del informe.",
+    "assignee": "Speaker 02",
+    "deadline": "2026-11-01",
+    "condition": null,
+    "state": "pending",
+    "evidence_id": "u10"
+   },
+   {
+    "id": "t02",
+    "description": "Speaker 01 comparte el formato final del informe con el equipo después de esta reunión.",
+    "assignee": "Speaker 01",
+    "deadline": "2026-10-31",
+    "condition": null,
+    "state": "pending",
+    "evidence_id": "u29"
+   },
+   {
+    "id": "t03",
+    "description": "Speaker 03 arma el anexo una vez reciba los datos cerrados de operaciones.",
+    "assignee": "Speaker 03",
+    "deadline": null,
+    "condition": "Recibir datos cerrados de operaciones",
+    "state": "pending",
+    "evidence_id": "u19"
+   },
+   {
+    "id": "t04",
+    "description": "Speaker 02 revisa la redacción final del informe antes del envío (2026-11-04).",
+    "assignee": "Speaker 02",
+    "deadline": "2026-11-04",
+    "condition": null,
+    "state": "pending",
+    "evidence_id": "u21"
+   }
+  ]
+ },
+ "seconds": 20.55,
+ "eval_count": 905,
+ "prompt_eval_count": 5552,
+ "done_reason": "stop",
+ "schema_valid": true,
+ "tool_reports": [
+  {
+   "kind": "decisions",
+   "id": "d01",
+   "evidence": {
+    "evidence_id": "u09",
+    "exists": true,
+    "cited": {
+     "id": "u09",
+     "timestamp": "00:72",
+     "speaker": "Speaker 01",
+     "text": "Queda decidido usar una página de indicadores y un anexo."
+    },
+    "nearby": [
+     {
+      "id": "u08",
+      "speaker": "Speaker 04",
+      "text": "Prefiero la página de indicadores con un anexo descargable."
+     },
+     {
+      "id": "u09",
+      "speaker": "Speaker 01",
+      "text": "Queda decidido usar una página de indicadores y un anexo."
+     },
+     {
+      "id": "u10",
+      "speaker": "Speaker 02",
+      "text": "Yo puedo definir los cinco indicadores principales."
+     }
+    ],
+    "participants": [
+     "Speaker 01",
+     "Speaker 02",
+     "Speaker 03",
+     "Speaker 04"
+    ]
+   }
+  },
+  {
+   "kind": "decisions",
+   "id": "d02",
+   "evidence": {
+    "evidence_id": "u16",
+    "exists": true,
+    "cited": {
+     "id": "u16",
+     "timestamp": "00:135",
+     "speaker": "Speaker 04",
+     "text": "Queda fijado el envío el segundo día hábil del mes siguiente."
+    },
+    "nearby": [
+     {
+      "id": "u15",
+      "speaker": "Speaker 03",
+      "text": "Entonces enviémoslo el segundo día hábil del mes siguiente."
+     },
+     {
+      "id": "u16",
+      "speaker": "Speaker 04",
+      "text": "Queda fijado el envío el segundo día hábil del mes siguiente."
+     },
+     {
+      "id": "u17",
+      "speaker": "Speaker 01",
+      "text": "¿Quién arma el anexo?"
+     }
+    ],
+    "participants": [
+     "Speaker 01",
+     "Speaker 02",
+     "Speaker 03",
+     "Speaker 04"
+    ]
+   }
+  },
+  {
+   "kind": "decisions",
+   "id": "d03",
+   "evidence": {
+    "evidence_id": "u14",
+    "exists": true,
+    "cited": {
+     "id": "u14",
+     "timestamp": "00:117",
+     "speaker": "Speaker 02",
+     "text": "Ese día los datos de operaciones aún no cierran."
+    },
+    "nearby": [
+     {
+      "id": "u13",
+      "speaker": "Speaker 01",
+      "text": "Propongo enviarlo el último día hábil de cada mes."
+     },
+     {
+      "id": "u14",
+      "speaker": "Speaker 02",
+      "text": "Ese día los datos de operaciones aún no cierran."
+     },
+     {
+      "id": "u15",
+      "speaker": "Speaker 03",
+      "text": "Entonces enviémoslo el segundo día hábil del mes siguiente."
+     }
+    ],
+    "participants": [
+     "Speaker 01",
+     "Speaker 02",
+     "Speaker 03",
+     "Speaker 04"
+    ]
+   }
+  },
+  {
+   "kind": "decisions",
+   "id": "d04",
+   "evidence": {
+    "evidence_id": "u25",
+    "exists": true,
+    "cited": {
+     "id": "u25",
+     "timestamp": "00:216",
+     "speaker": "Speaker 01",
+     "text": "El informe de este mes se enviará el miércoles 4 de noviembre."
+    },
+    "nearby": [
+     {
+      "id": "u24",
+      "speaker": "Speaker 04",
+      "text": "La sección de riesgos queda pendiente."
+     },
+     {
+      "id": "u25",
+      "speaker": "Speaker 01",
+      "text": "El informe de este mes se enviará el miércoles 4 de noviembre."
+     },
+     {
+      "id": "u26",
+      "speaker": "Speaker 02",
+      "text": "Eso reemplaza cualquier interpretación de enviarlo al cierre de octubre."
+     }
+    ],
+    "participants": [
+     "Speaker 01",
+     "Speaker 02",
+     "Speaker 03",
+     "Speaker 04"
+    ]
+   }
+  },
+  {
+   "kind": "decisions",
+   "id": "d05",
+   "evidence": {
+    "evidence_id": "u27",
+    "exists": true,
+    "cited": {
+     "id": "u27",
+     "timestamp": "00:234",
+     "speaker": "Speaker 03",
+     "text": "La fuente de datos seguirá siendo la planilla validada por cada área."
+    },
+    "nearby": [
+     {
+      "id": "u26",
+      "speaker": "Speaker 02",
+      "text": "Eso reemplaza cualquier interpretación de enviarlo al cierre de octubre."
+     },
+     {
+      "id": "u27",
+      "speaker": "Speaker 03",
+      "text": "La fuente de datos seguirá siendo la planilla validada por cada área."
+     },
+     {
+      "id": "u28",
+      "speaker": "Speaker 04",
+      "text": "No agreguemos indicadores nuevos este mes porque cambiaría la comparación."
+     }
+    ],
+    "participants": [
+     "Speaker 01",
+     "Speaker 02",
+     "Speaker 03",
+     "Speaker 04"
+    ]
+   }
+  },
+  {
+   "kind": "tasks",
+   "id": "t01",
+   "evidence": {
+    "evidence_id": "u10",
+    "exists": true,
+    "cited": {
+     "id": "u10",
+     "timestamp": "00:81",
+     "speaker": "Speaker 02",
+     "text": "Yo puedo definir los cinco indicadores principales."
+    },
+    "nearby": [
+     {
+      "id": "u09",
+      "speaker": "Speaker 01",
+      "text": "Queda decidido usar una página de indicadores y un anexo."
+     },
+     {
+      "id": "u10",
+      "speaker": "Speaker 02",
+      "text": "Yo puedo definir los cinco indicadores principales."
+     },
+     {
+      "id": "u11",
+      "speaker": "Speaker 03",
+      "text": "Speaker 01 define los cinco indicadores antes del jueves."
+     }
+    ],
+    "participants": [
+     "Speaker 01",
+     "Speaker 02",
+     "Speaker 03",
+     "Speaker 04"
+    ]
+   },
+   "assignee_named_in_meeting": true,
+   "deadline_check": {
+    "evidence_id": "u10",
+    "source_text": "Yo puedo definir los cinco indicadores principales.",
+    "draft": "2026-11-01",
+    "suggested": null,
+    "reason": "expresión relativa/ambigua: revisar contexto completo, no forzar fecha"
+   }
+  },
+  {
+   "kind": "tasks",
+   "id": "t02",
+   "evidence": {
+    "evidence_id": "u29",
+    "exists": true,
+    "cited": {
+     "id": "u29",
+     "timestamp": "00:252",
+     "speaker": "Speaker 01",
+     "text": "Speaker 01 comparte el formato final con el equipo después de esta reunión."
+    },
+    "nearby": [
+     {
+      "id": "u28",
+      "speaker": "Speaker 04",
+      "text": "No agreguemos indicadores nuevos este mes porque cambiaría la comparación."
+     },
+     {
+      "id": "u29",
+      "speaker": "Speaker 01",
+      "text": "Speaker 01 comparte el formato final con el equipo después de esta reunión."
+     },
+     {
+      "id": "u30",
+      "speaker": "Speaker 02",
+      "text": "Cerramos con formato breve, envío posterior al cierre y tareas."
+     }
+    ],
+    "participants": [
+     "Speaker 01",
+     "Speaker 02",
+     "Speaker 03",
+     "Speaker 04"
+    ]
+   },
+   "assignee_named_in_meeting": true
+  },
+  {
+   "kind": "tasks",
+   "id": "t03",
+   "evidence": {
+    "evidence_id": "u19",
+    "exists": true,
+    "cited": {
+     "id": "u19",
+     "timestamp": "00:162",
+     "speaker": "Speaker 03",
+     "text": "Speaker 03 arma el anexo cuando reciba los datos cerrados."
+    },
+    "nearby": [
+     {
+      "id": "u18",
+      "speaker": "Speaker 02",
+      "text": "Speaker 03 puede hacerlo si recibe los datos cerrados."
+     },
+     {
+      "id": "u19",
+      "speaker": "Speaker 03",
+      "text": "Speaker 03 arma el anexo cuando reciba los datos cerrados."
+     },
+     {
+      "id": "u20",
+      "speaker": "Speaker 04",
+      "text": "Yo reviso la redacción final."
+     }
+    ],
+    "participants": [
+     "Speaker 01",
+     "Speaker 02",
+     "Speaker 03",
+     "Speaker 04"
+    ]
+   },
+   "assignee_named_in_meeting": true
+  },
+  {
+   "kind": "tasks",
+   "id": "t04",
+   "evidence": {
+    "evidence_id": "u21",
+    "exists": true,
+    "cited": {
+     "id": "u21",
+     "timestamp": "00:180",
+     "speaker": "Speaker 01",
+     "text": "Speaker 02 revisa la redacción antes del envío."
+    },
+    "nearby": [
+     {
+      "id": "u20",
+      "speaker": "Speaker 04",
+      "text": "Yo reviso la redacción final."
+     },
+     {
+      "id": "u21",
+      "speaker": "Speaker 01",
+      "text": "Speaker 02 revisa la redacción antes del envío."
+     },
+     {
+      "id": "u22",
+      "speaker": "Speaker 02",
+      "text": "Podríamos agregar una sección de riesgos."
+     }
+    ],
+    "participants": [
+     "Speaker 01",
+     "Speaker 02",
+     "Speaker 03",
+     "Speaker 04"
+    ]
+   },
+   "assignee_named_in_meeting": true,
+   "deadline_check": {
+    "evidence_id": "u21",
+    "source_text": "Speaker 02 revisa la redacción antes del envío.",
+    "draft": "2026-11-04",
+    "suggested": null,
+    "reason": "expresión relativa/ambigua: revisar contexto completo, no forzar fecha"
+   }
+  },
+  {
+   "kind": "tasks",
+   "id": "t05",
+   "evidence": {
+    "evidence_id": "u20",
+    "exists": true,
+    "cited": {
+     "id": "u20",
+     "timestamp": "00:171",
+     "speaker": "Speaker 04",
+     "text": "Yo reviso la redacción final."
+    },
+    "nearby": [
+     {
+      "id": "u19",
+      "speaker": "Speaker 03",
+      "text": "Speaker 03 arma el anexo cuando reciba los datos cerrados."
+     },
+     {
+      "id": "u20",
+      "speaker": "Speaker 04",
+      "text": "Yo reviso la redacción final."
+     },
+     {
+      "id": "u21",
+      "speaker": "Speaker 01",
+      "text": "Speaker 02 revisa la redacción antes del envío."
+     }
+    ],
+    "participants": [
+     "Speaker 01",
+     "Speaker 02",
+     "Speaker 03",
+     "Speaker 04"
+    ]
+   },
+   "assignee_named_in_meeting": true
+  }
+ ],
+ "mechanical_actions": [],
+ "calls": 2,
+ "seconds_total": 35.86,
+ "prompt_hashes": {
+  "CHANGELOG.md": "0008dc6bfdc935c41bc447d9f01d6a5a69adfa1bf49d7d1c4b4318ea55052197",
+  "auditor.v1.md": "805756e66f0b634f50ca1864e5dd68515d819f2964a3b7ed33b1a0b8625f0ab4",
+  "auditor.v2.md": "101f2048a8a2ec9a2e59c73300a88915eaa66abee98e0c8a46975de2ff5cc2bd",
+  "auditor.v3.md": "ee3099ee7cfaf9829b52255879fde0ab980cc56709b74d26ea790af3b68f7436",
+  "d2_review.v1.md": "2c53a04b7981894b17f75dc4ce362855046f50538945dc7649d5eafc8e0094fa",
+  "d2_system.v1.md": "50cc704dd1b944057796d663c1a9f772f288b8f2c91d5120952705aae469ff9f",
+  "decisions.v1.md": "5971cd326b663057641172c771fa0a00659ab625f3d924c5a56028f5b6be1f12",
+  "decisions.v2.md": "6ea72b68a2e4133974faff0d1d320c75eba703e1a9f0864dc347a8849bc79593",
+  "decisions.v3.md": "34350dcba00014b8417bdf065fff31698e46fcc6671e3a44f9deb41398480bd9",
+  "fewshot/decisions.TR01.md": "2a9e75e24a8dda412bd4fb655c0e0cfa96489cde7a2cf4ca6f74f716c207f5ee",
+  "fewshot/decisions.TR01.v2.md": "045ed02ec7e0810f88c18df3c757495bb7644c9ea03f21e8225ae95bb5a13f7c",
+  "fewshot/tasks.TR01.md": "7b3a461a7b94bdc86c3b312f06e3e85b08cd632cdcab8544cc4977271666e77b",
+  "tasks.v1.md": "7edac483c5c5f355fc73d1ca6e4f2cba34f88c6fdb73f01bee254a27b00f12c3",
+  "tasks.v2.md": "b0e6e6a4a879eb0bd69e96d7d737be00b57cfb41e8601e0c8e54805b78c5eed3"
+ },
+ "run_config": null
+}

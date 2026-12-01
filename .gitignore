@@ -34,3 +34,6 @@ pruebas/repeticion_*.json
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# D4 one-page paper
+!Deliverable_4.pdf
